@@ -53,6 +53,17 @@ COP31の追加資料は[C31U台帳](../2026-11-13-protection-and-recourse/SOURCE
 | [PW-012](2026-11-13-access-capacity-remedy.ja.md#pw-012) | Ostrom、Nobel講演 | 文脈に即した多中心的制度と監視 | JE-S01と関係する追加閲読。独立した追試ではない |
 | [PW-013](2026-11-13-access-capacity-remedy.ja.md#pw-013) | Braessら、交通計画 | 選択肢追加と個別選択の帰結は別 | 今回は要旨まで。本Repoの均衡検証ではない |
 
+## 2026-11-13追加：希望・意図・行動
+
+2026-11-13の追加閲読：希望・意図・行動の測定は、[COP31の追加資料台帳](../2026-11-13-agency-and-hope/SOURCES.ja.md)に統合した。
+
+| ID | 文献 | 貢献 | 境界 |
+|---|---|---|---|
+| [PW-014](../2026-11-13-agency-and-hope/SOURCES.ja.md#pw-014) | Geiger, Dwyer & Swim (2023) | 測定された希望と介入で喚起する希望の区別 | 演説の効果を推定しない |
+| [PW-015](../2026-11-13-agency-and-hope/SOURCES.ja.md#pw-015) | Sinclairほか (2025) | 介入トーナメントによる意図の比較 | 全方法は未読。行動の実測ではない |
+| [PW-016](../2026-11-13-agency-and-hope/SOURCES.ja.md#pw-016) | Dablanderほか (2025) | 意図を行動へ置換する解釈への批判 | 新しい追試ではない |
+| [PW-017](../2026-11-13-agency-and-hope/SOURCES.ja.md#pw-017) | Sinclairほか、応答 (2025) | 意図の測定を後続検証の基盤として擁護 | 元の介入群の行動効果を追加測定していない |
+
 ## 既存の理論・方法
 
 この節の詳細な出典・閲読範囲は[JE台帳](../../proposals/2026-10-24-joint-executability/SOURCES.ja.md)にある。
