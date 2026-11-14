@@ -84,5 +84,10 @@ class HarnessTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             with patch.object(r.subprocess,'check_output',side_effect=['0'*40,'?? source.py']):
                 with self.assertRaises(ValueError):r.freeze(r.STUDIES[1],Path(d).resolve()/'reg')
+    def test_nested_limits_never_raise_inherited_caps(self):
+        with patch.object(r.platform,'system',return_value='Linux'),patch.object(r.resource,'getrlimit',return_value=(256,256)),patch.object(r.resource,'setrlimit') as setlimit:
+            r.limits(r.module(r.STUDIES[0]).spec())
+            self.assertEqual(len(setlimit.call_args_list),3)
+            self.assertTrue(all(call.args[1]==(256,256) for call in setlimit.call_args_list))
 
 if __name__=='__main__':unittest.main()

@@ -24,7 +24,7 @@ def digest(path):
 
 def main():
     parser=argparse.ArgumentParser();parser.add_argument('--run-id',required=True);args=parser.parse_args()
-    if args.run_id!='20261114':raise ValueError('unregistered campaign id')
+    if args.run_id!='20261114_r2':raise ValueError('unregistered campaign id')
     if platform.system()!='Linux':raise ValueError('Furnace Linux only')
     batch=ROOT/'artifacts/institutional_followups_v01'/('furnace_'+args.run_id)
     batch.mkdir(parents=True,exist_ok=False)

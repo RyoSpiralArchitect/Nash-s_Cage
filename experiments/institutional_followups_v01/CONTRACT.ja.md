@@ -59,3 +59,13 @@ Furnaceで1 CPU process、nice19、GPU/APIなし。2本は同時実行しない�
 順序はsource commit → freeze →専用Furnace checkout→工程テスト→qualify→run→verify/replay→audit。
 実際のcommit・マシン・開始終了・所要時間・hash・失敗履歴は実行後の結果文書へ記載する。
 rootの `make verify` だけではこの新規laneの全検査を代表しない。
+
+## 本列挙前の工程停止と修正（r2）
+
+初回 `20261114` は炉で38テストを通過後、qualifyの資源制限設定時に停止した。
+外側のqualification用ファイル上限256MiBに対し、内側がplan上限2GiBを設定しようとし、
+Linuxが引き上げを拒否した。旧世界照合ループにも本列挙にも入っていない。
+修正は「継承した、より厳しい上限との最小値を取る」ことだけ。grid、方策、主予測、
+出力形式は変更せず、上限を拡張しない。対応する回帰テストを追加する。
+初回のsource commit・登録・停止ログを保持し、`20261114_r2` の新規登録・出力へ進む。
+これは結果を見た条件調整でも自動retryでもない。

@@ -263,9 +263,13 @@ def check_qualification(q,r,reg):
 
 def limits(p):
     if platform.system()=='Linux':
-        resource.setrlimit(resource.RLIMIT_AS,(p['max_memory_mib']*1024**2,)*2)
-        resource.setrlimit(resource.RLIMIT_CPU,(p['max_seconds'],p['max_seconds']+5))
-        resource.setrlimit(resource.RLIMIT_FSIZE,(p['max_output_mib']*1024**2,)*2)
+        for kind,desired in ((resource.RLIMIT_AS,(p['max_memory_mib']*1024**2,)*2),
+                             (resource.RLIMIT_CPU,(p['max_seconds'],p['max_seconds']+5)),
+                             (resource.RLIMIT_FSIZE,(p['max_output_mib']*1024**2,)*2)):
+            inherited=resource.getrlimit(kind)
+            capped=tuple(wanted if prior==resource.RLIM_INFINITY else min(wanted,prior)
+                         for wanted,prior in zip(desired,inherited))
+            resource.setrlimit(kind,(min(capped),capped[1]))
 
 
 def run(study,reg,phase,out,qualification=None):
