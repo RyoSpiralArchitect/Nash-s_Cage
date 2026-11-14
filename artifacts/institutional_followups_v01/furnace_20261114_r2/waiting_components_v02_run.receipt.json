@@ -1,0 +1,31 @@
+{
+  "command": [
+    "timeout",
+    "-k",
+    "10s",
+    "1800s",
+    "/usr/bin/python3",
+    "experiments/institutional_followups_v01/run.py",
+    "run",
+    "--study",
+    "waiting_components_v02",
+    "--registration",
+    "/home/ryospiralarchitect/nash-cage-runs/20261114-followups/repo/artifacts/waiting_components_v02/registration_20261114_r2/registration.json",
+    "--phase",
+    "enumeration",
+    "--out",
+    "/home/ryospiralarchitect/nash-cage-runs/20261114-followups/repo/artifacts/waiting_components_v02/enumeration_20261114_r2",
+    "--qualification",
+    "/home/ryospiralarchitect/nash-cage-runs/20261114-followups/repo/artifacts/institutional_followups_v01/furnace_20261114_r2/qualification.json"
+  ],
+  "disk_free_bytes": 18211692544,
+  "elapsed_seconds": 24.060525,
+  "finished_utc": "2026-11-14T14:15:59.560684+00:00",
+  "log_sha256": "2f6b4b42f76d10fb8bff7a4e8de4e54786fa4178aac3f5c6ed1ab5d7411af649",
+  "max_file_mib": 2048,
+  "max_memory_mib": 2048,
+  "max_seconds": 1800,
+  "returncode": 0,
+  "stage": "waiting_components_v02_run",
+  "started_utc": "2026-11-14T14:15:35.500192+00:00"
+}

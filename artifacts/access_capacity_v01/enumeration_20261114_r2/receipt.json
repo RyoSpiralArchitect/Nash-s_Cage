@@ -1,0 +1,33 @@
+{
+  "format": "institutional-followup-receipt/v1",
+  "inputs": {
+    "docs/research/2026-11-13-access-capacity-study/DESIGN.ja.md": "00b20c1422ca0454b2af5d9d47298e45476023f742e75336720fa8908c0c2d8f",
+    "experiments/access_capacity_v01/model.py": "e847056b52917a497ce9078711069618ff349fb5f81c3d7175beb5b60ca3ee2a",
+    "experiments/access_capacity_v01/plan.json": "41feb4d5721fe663506a959ea065268d814099cc819394e0aa60de238f7c67a7",
+    "experiments/access_capacity_v01/test_model.py": "543f0bc22627d33cc70db26d9cbf5f9b57ce4af815340c8000e110396aee9c0a",
+    "experiments/institutional_followups_v01/CONTRACT.ja.md": "39ff9c9934c74a12806aa26a9661414cb61448e244ca78f40c67f95e81f12840",
+    "experiments/institutional_followups_v01/audit.py": "7935c56d8c8fedaf2faa7cbbfcc95587f3f4a65e00f3ae08afaae1b132fc7c54",
+    "experiments/institutional_followups_v01/execute_furnace.py": "6304511c813adf48c61a8cffa2e90983971cd72f74e772fff1c0245801391a3d",
+    "experiments/institutional_followups_v01/run.py": "fccfbe4201bdecc8741dbcc0a995ab0645209f41b54990a2c353967d242d7c1e",
+    "experiments/institutional_followups_v01/test_harness.py": "f15127b6589a5975f4642498165f598a9c48efdd1ec9ba4d74b40bb57326eb43"
+  },
+  "outputs": {
+    "plan.json": "41feb4d5721fe663506a959ea065268d814099cc819394e0aa60de238f7c67a7",
+    "registration.json": "dd6e77ad0b6b672cd7387ffb42a2f5258995e45e7f345f49db58a1c1539184f3",
+    "summary.json": "f72bfb7c0772ff82eac286ae0c0ec31bb83e8a3f1336241a39f5e42b9afa1337",
+    "witnesses.json": "f73f4e29c5a9c6786b88f9778c93895e6eca4cb0519c01a726f01661ef76e04e",
+    "worlds.jsonl.gz": "987090fb229760fc780703a6c3072d902ee6898d0a2ccff78030311e89aaeecf"
+  },
+  "phase": "enumeration",
+  "runtime": {
+    "elapsed_seconds": 0.062302,
+    "machine": "x86_64",
+    "maxrss_platform_units": 26452,
+    "processes": 1,
+    "python": "3.14.4",
+    "system": "Linux"
+  },
+  "started_utc": "2026-11-14T14:15:35.225487+00:00",
+  "study": "access_capacity_v01",
+  "trust": "Internal consistency and replay, not authenticity, independent world simulation, or real effects."
+}

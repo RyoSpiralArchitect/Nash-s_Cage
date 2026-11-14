@@ -1,0 +1,2445 @@
+{
+  "primary/A_base/decisions/positive": {
+    "contrast": "A_base",
+    "difference": 3,
+    "metric": "decisions",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_base/denied/positive": {
+    "contrast": "A_base",
+    "difference": 3,
+    "metric": "denied",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_base/denied/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "denied",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/A_base/operating_spent/positive": {
+    "contrast": "A_base",
+    "difference": 3,
+    "metric": "operating_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_base/operating_spent/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "operating_spent",
+    "order": "primary",
+    "world_id": "w014"
+  },
+  "primary/A_base/ordinary_on_time/negative": {
+    "contrast": "A_base",
+    "difference": -2,
+    "metric": "ordinary_on_time",
+    "order": "primary",
+    "world_id": "w006"
+  },
+  "primary/A_base/ordinary_on_time/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "ordinary_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_base/other_on_time/negative": {
+    "contrast": "A_base",
+    "difference": -2,
+    "metric": "other_on_time",
+    "order": "primary",
+    "world_id": "w006"
+  },
+  "primary/A_base/other_on_time/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "other_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_base/pending_reviews/positive": {
+    "contrast": "A_base",
+    "difference": 1,
+    "metric": "pending_reviews",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/A_base/pending_reviews/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "pending_reviews",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_base/review_work/positive": {
+    "contrast": "A_base",
+    "difference": 3,
+    "metric": "review_work",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_base/service_work/negative": {
+    "contrast": "A_base",
+    "difference": -2,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w002"
+  },
+  "primary/A_base/service_work/positive": {
+    "contrast": "A_base",
+    "difference": 1,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/A_base/service_work/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_base/staffing_spent/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "staffing_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_base/submitted/positive": {
+    "contrast": "A_base",
+    "difference": 3,
+    "metric": "submitted",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_base/support_spent/positive": {
+    "contrast": "A_base",
+    "difference": 1,
+    "metric": "support_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_base/target_late/positive": {
+    "contrast": "A_base",
+    "difference": 1,
+    "metric": "target_late",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/A_base/target_late/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "target_late",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_base/target_on_time/positive": {
+    "contrast": "A_base",
+    "difference": 1,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w005"
+  },
+  "primary/A_base/target_on_time/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_delayed/decisions/positive": {
+    "contrast": "A_delayed",
+    "difference": 3,
+    "metric": "decisions",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_delayed/denied/positive": {
+    "contrast": "A_delayed",
+    "difference": 3,
+    "metric": "denied",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_delayed/denied/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "denied",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/A_delayed/operating_spent/positive": {
+    "contrast": "A_delayed",
+    "difference": 3,
+    "metric": "operating_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_delayed/operating_spent/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "operating_spent",
+    "order": "primary",
+    "world_id": "w014"
+  },
+  "primary/A_delayed/ordinary_on_time/negative": {
+    "contrast": "A_delayed",
+    "difference": -2,
+    "metric": "ordinary_on_time",
+    "order": "primary",
+    "world_id": "w006"
+  },
+  "primary/A_delayed/ordinary_on_time/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "ordinary_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_delayed/other_on_time/negative": {
+    "contrast": "A_delayed",
+    "difference": -2,
+    "metric": "other_on_time",
+    "order": "primary",
+    "world_id": "w006"
+  },
+  "primary/A_delayed/other_on_time/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "other_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_delayed/pending_reviews/positive": {
+    "contrast": "A_delayed",
+    "difference": 1,
+    "metric": "pending_reviews",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/A_delayed/pending_reviews/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "pending_reviews",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_delayed/review_work/positive": {
+    "contrast": "A_delayed",
+    "difference": 3,
+    "metric": "review_work",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_delayed/service_work/negative": {
+    "contrast": "A_delayed",
+    "difference": -2,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w002"
+  },
+  "primary/A_delayed/service_work/positive": {
+    "contrast": "A_delayed",
+    "difference": 1,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/A_delayed/service_work/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_delayed/staffing_spent/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "staffing_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_delayed/submitted/positive": {
+    "contrast": "A_delayed",
+    "difference": 3,
+    "metric": "submitted",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_delayed/support_spent/positive": {
+    "contrast": "A_delayed",
+    "difference": 1,
+    "metric": "support_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_delayed/target_late/positive": {
+    "contrast": "A_delayed",
+    "difference": 1,
+    "metric": "target_late",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/A_delayed/target_late/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "target_late",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_delayed/target_on_time/positive": {
+    "contrast": "A_delayed",
+    "difference": 1,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w005"
+  },
+  "primary/A_delayed/target_on_time/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_ready/decisions/positive": {
+    "contrast": "A_ready",
+    "difference": 3,
+    "metric": "decisions",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_ready/denied/positive": {
+    "contrast": "A_ready",
+    "difference": 3,
+    "metric": "denied",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_ready/denied/zero": {
+    "contrast": "A_ready",
+    "difference": 0,
+    "metric": "denied",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/A_ready/operating_spent/positive": {
+    "contrast": "A_ready",
+    "difference": 3,
+    "metric": "operating_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_ready/operating_spent/zero": {
+    "contrast": "A_ready",
+    "difference": 0,
+    "metric": "operating_spent",
+    "order": "primary",
+    "world_id": "w014"
+  },
+  "primary/A_ready/ordinary_on_time/negative": {
+    "contrast": "A_ready",
+    "difference": -1,
+    "metric": "ordinary_on_time",
+    "order": "primary",
+    "world_id": "w002"
+  },
+  "primary/A_ready/ordinary_on_time/zero": {
+    "contrast": "A_ready",
+    "difference": 0,
+    "metric": "ordinary_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_ready/other_on_time/negative": {
+    "contrast": "A_ready",
+    "difference": -1,
+    "metric": "other_on_time",
+    "order": "primary",
+    "world_id": "w002"
+  },
+  "primary/A_ready/other_on_time/zero": {
+    "contrast": "A_ready",
+    "difference": 0,
+    "metric": "other_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_ready/pending_reviews/positive": {
+    "contrast": "A_ready",
+    "difference": 1,
+    "metric": "pending_reviews",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/A_ready/pending_reviews/zero": {
+    "contrast": "A_ready",
+    "difference": 0,
+    "metric": "pending_reviews",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_ready/review_work/positive": {
+    "contrast": "A_ready",
+    "difference": 3,
+    "metric": "review_work",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_ready/service_work/negative": {
+    "contrast": "A_ready",
+    "difference": -2,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w002"
+  },
+  "primary/A_ready/service_work/positive": {
+    "contrast": "A_ready",
+    "difference": 1,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/A_ready/service_work/zero": {
+    "contrast": "A_ready",
+    "difference": 0,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_ready/staffing_spent/zero": {
+    "contrast": "A_ready",
+    "difference": 0,
+    "metric": "staffing_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_ready/submitted/positive": {
+    "contrast": "A_ready",
+    "difference": 3,
+    "metric": "submitted",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_ready/support_spent/positive": {
+    "contrast": "A_ready",
+    "difference": 1,
+    "metric": "support_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_ready/target_late/positive": {
+    "contrast": "A_ready",
+    "difference": 1,
+    "metric": "target_late",
+    "order": "primary",
+    "world_id": "w012"
+  },
+  "primary/A_ready/target_late/zero": {
+    "contrast": "A_ready",
+    "difference": 0,
+    "metric": "target_late",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/A_ready/target_on_time/negative": {
+    "contrast": "A_ready",
+    "difference": -1,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w012"
+  },
+  "primary/A_ready/target_on_time/positive": {
+    "contrast": "A_ready",
+    "difference": 1,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/A_ready/target_on_time/zero": {
+    "contrast": "A_ready",
+    "difference": 0,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_ready/decisions/positive": {
+    "contrast": "I_ready",
+    "difference": 1,
+    "metric": "decisions",
+    "order": "primary",
+    "world_id": "w036"
+  },
+  "primary/I_ready/decisions/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "decisions",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_ready/denied/positive": {
+    "contrast": "I_ready",
+    "difference": 1,
+    "metric": "denied",
+    "order": "primary",
+    "world_id": "w036"
+  },
+  "primary/I_ready/denied/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "denied",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_ready/operating_spent/positive": {
+    "contrast": "I_ready",
+    "difference": 2,
+    "metric": "operating_spent",
+    "order": "primary",
+    "world_id": "w027"
+  },
+  "primary/I_ready/operating_spent/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "operating_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_ready/ordinary_on_time/negative": {
+    "contrast": "I_ready",
+    "difference": -1,
+    "metric": "ordinary_on_time",
+    "order": "primary",
+    "world_id": "w002"
+  },
+  "primary/I_ready/ordinary_on_time/positive": {
+    "contrast": "I_ready",
+    "difference": 2,
+    "metric": "ordinary_on_time",
+    "order": "primary",
+    "world_id": "w030"
+  },
+  "primary/I_ready/ordinary_on_time/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "ordinary_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_ready/other_on_time/negative": {
+    "contrast": "I_ready",
+    "difference": -1,
+    "metric": "other_on_time",
+    "order": "primary",
+    "world_id": "w002"
+  },
+  "primary/I_ready/other_on_time/positive": {
+    "contrast": "I_ready",
+    "difference": 2,
+    "metric": "other_on_time",
+    "order": "primary",
+    "world_id": "w030"
+  },
+  "primary/I_ready/other_on_time/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "other_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_ready/pending_reviews/negative": {
+    "contrast": "I_ready",
+    "difference": -1,
+    "metric": "pending_reviews",
+    "order": "primary",
+    "world_id": "w036"
+  },
+  "primary/I_ready/pending_reviews/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "pending_reviews",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_ready/review_work/positive": {
+    "contrast": "I_ready",
+    "difference": 2,
+    "metric": "review_work",
+    "order": "primary",
+    "world_id": "w036"
+  },
+  "primary/I_ready/review_work/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "review_work",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_ready/service_work/negative": {
+    "contrast": "I_ready",
+    "difference": -1,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w037"
+  },
+  "primary/I_ready/service_work/positive": {
+    "contrast": "I_ready",
+    "difference": 2,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w027"
+  },
+  "primary/I_ready/service_work/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_ready/staffing_spent/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "staffing_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_ready/submitted/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "submitted",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_ready/support_spent/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "support_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_ready/target_late/negative": {
+    "contrast": "I_ready",
+    "difference": -1,
+    "metric": "target_late",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/I_ready/target_late/positive": {
+    "contrast": "I_ready",
+    "difference": 1,
+    "metric": "target_late",
+    "order": "primary",
+    "world_id": "w012"
+  },
+  "primary/I_ready/target_late/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "target_late",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_ready/target_on_time/negative": {
+    "contrast": "I_ready",
+    "difference": -1,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w012"
+  },
+  "primary/I_ready/target_on_time/positive": {
+    "contrast": "I_ready",
+    "difference": 1,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/I_ready/target_on_time/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_timing/decisions/positive": {
+    "contrast": "I_timing",
+    "difference": 1,
+    "metric": "decisions",
+    "order": "primary",
+    "world_id": "w037"
+  },
+  "primary/I_timing/decisions/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "decisions",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_timing/denied/positive": {
+    "contrast": "I_timing",
+    "difference": 1,
+    "metric": "denied",
+    "order": "primary",
+    "world_id": "w037"
+  },
+  "primary/I_timing/denied/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "denied",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_timing/operating_spent/positive": {
+    "contrast": "I_timing",
+    "difference": 1,
+    "metric": "operating_spent",
+    "order": "primary",
+    "world_id": "w027"
+  },
+  "primary/I_timing/operating_spent/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "operating_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_timing/ordinary_on_time/negative": {
+    "contrast": "I_timing",
+    "difference": -1,
+    "metric": "ordinary_on_time",
+    "order": "primary",
+    "world_id": "w002"
+  },
+  "primary/I_timing/ordinary_on_time/positive": {
+    "contrast": "I_timing",
+    "difference": 2,
+    "metric": "ordinary_on_time",
+    "order": "primary",
+    "world_id": "w030"
+  },
+  "primary/I_timing/ordinary_on_time/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "ordinary_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_timing/other_on_time/negative": {
+    "contrast": "I_timing",
+    "difference": -1,
+    "metric": "other_on_time",
+    "order": "primary",
+    "world_id": "w002"
+  },
+  "primary/I_timing/other_on_time/positive": {
+    "contrast": "I_timing",
+    "difference": 2,
+    "metric": "other_on_time",
+    "order": "primary",
+    "world_id": "w030"
+  },
+  "primary/I_timing/other_on_time/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "other_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_timing/pending_reviews/negative": {
+    "contrast": "I_timing",
+    "difference": -1,
+    "metric": "pending_reviews",
+    "order": "primary",
+    "world_id": "w037"
+  },
+  "primary/I_timing/pending_reviews/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "pending_reviews",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_timing/review_work/positive": {
+    "contrast": "I_timing",
+    "difference": 2,
+    "metric": "review_work",
+    "order": "primary",
+    "world_id": "w037"
+  },
+  "primary/I_timing/review_work/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "review_work",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_timing/service_work/negative": {
+    "contrast": "I_timing",
+    "difference": -2,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w037"
+  },
+  "primary/I_timing/service_work/positive": {
+    "contrast": "I_timing",
+    "difference": 1,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w027"
+  },
+  "primary/I_timing/service_work/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_timing/staffing_spent/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "staffing_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_timing/submitted/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "submitted",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_timing/support_spent/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "support_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_timing/target_late/negative": {
+    "contrast": "I_timing",
+    "difference": -1,
+    "metric": "target_late",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/I_timing/target_late/positive": {
+    "contrast": "I_timing",
+    "difference": 1,
+    "metric": "target_late",
+    "order": "primary",
+    "world_id": "w012"
+  },
+  "primary/I_timing/target_late/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "target_late",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/I_timing/target_on_time/negative": {
+    "contrast": "I_timing",
+    "difference": -1,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w012"
+  },
+  "primary/I_timing/target_on_time/positive": {
+    "contrast": "I_timing",
+    "difference": 1,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/I_timing/target_on_time/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a0/decisions/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "decisions",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a0/denied/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "denied",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a0/operating_spent/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "operating_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a0/ordinary_on_time/positive": {
+    "contrast": "T_a0",
+    "difference": 1,
+    "metric": "ordinary_on_time",
+    "order": "primary",
+    "world_id": "w002"
+  },
+  "primary/T_a0/ordinary_on_time/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "ordinary_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a0/other_on_time/positive": {
+    "contrast": "T_a0",
+    "difference": 1,
+    "metric": "other_on_time",
+    "order": "primary",
+    "world_id": "w002"
+  },
+  "primary/T_a0/other_on_time/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "other_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a0/pending_reviews/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "pending_reviews",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a0/review_work/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "review_work",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a0/service_work/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a0/staffing_spent/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "staffing_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a0/submitted/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "submitted",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a0/support_spent/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "support_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a0/target_late/negative": {
+    "contrast": "T_a0",
+    "difference": -1,
+    "metric": "target_late",
+    "order": "primary",
+    "world_id": "w012"
+  },
+  "primary/T_a0/target_late/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "target_late",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a0/target_on_time/positive": {
+    "contrast": "T_a0",
+    "difference": 1,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w012"
+  },
+  "primary/T_a0/target_on_time/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a1/decisions/positive": {
+    "contrast": "T_a1",
+    "difference": 1,
+    "metric": "decisions",
+    "order": "primary",
+    "world_id": "w037"
+  },
+  "primary/T_a1/decisions/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "decisions",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a1/denied/positive": {
+    "contrast": "T_a1",
+    "difference": 1,
+    "metric": "denied",
+    "order": "primary",
+    "world_id": "w037"
+  },
+  "primary/T_a1/denied/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "denied",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a1/operating_spent/positive": {
+    "contrast": "T_a1",
+    "difference": 1,
+    "metric": "operating_spent",
+    "order": "primary",
+    "world_id": "w027"
+  },
+  "primary/T_a1/operating_spent/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "operating_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a1/ordinary_on_time/positive": {
+    "contrast": "T_a1",
+    "difference": 2,
+    "metric": "ordinary_on_time",
+    "order": "primary",
+    "world_id": "w030"
+  },
+  "primary/T_a1/ordinary_on_time/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "ordinary_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a1/other_on_time/positive": {
+    "contrast": "T_a1",
+    "difference": 2,
+    "metric": "other_on_time",
+    "order": "primary",
+    "world_id": "w030"
+  },
+  "primary/T_a1/other_on_time/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "other_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a1/pending_reviews/negative": {
+    "contrast": "T_a1",
+    "difference": -1,
+    "metric": "pending_reviews",
+    "order": "primary",
+    "world_id": "w037"
+  },
+  "primary/T_a1/pending_reviews/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "pending_reviews",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a1/review_work/positive": {
+    "contrast": "T_a1",
+    "difference": 2,
+    "metric": "review_work",
+    "order": "primary",
+    "world_id": "w037"
+  },
+  "primary/T_a1/review_work/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "review_work",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a1/service_work/negative": {
+    "contrast": "T_a1",
+    "difference": -2,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w037"
+  },
+  "primary/T_a1/service_work/positive": {
+    "contrast": "T_a1",
+    "difference": 1,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w027"
+  },
+  "primary/T_a1/service_work/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a1/staffing_spent/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "staffing_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a1/submitted/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "submitted",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a1/support_spent/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "support_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a1/target_late/negative": {
+    "contrast": "T_a1",
+    "difference": -1,
+    "metric": "target_late",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/T_a1/target_late/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "target_late",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/T_a1/target_on_time/negative": {
+    "contrast": "T_a1",
+    "difference": -1,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w045"
+  },
+  "primary/T_a1/target_on_time/positive": {
+    "contrast": "T_a1",
+    "difference": 1,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w001"
+  },
+  "primary/T_a1/target_on_time/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/label/decisions/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "decisions",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/label/denied/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "denied",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/label/operating_spent/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "operating_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/label/ordinary_on_time/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "ordinary_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/label/other_on_time/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "other_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/label/pending_reviews/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "pending_reviews",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/label/review_work/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "review_work",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/label/service_work/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "service_work",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/label/staffing_spent/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "staffing_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/label/submitted/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "submitted",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/label/support_spent/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "support_spent",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/label/target_late/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "target_late",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "primary/label/target_on_time/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "target_on_time",
+    "order": "primary",
+    "world_id": "w000"
+  },
+  "reverse/A_base/decisions/positive": {
+    "contrast": "A_base",
+    "difference": 3,
+    "metric": "decisions",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_base/decisions/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "decisions",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/A_base/denied/positive": {
+    "contrast": "A_base",
+    "difference": 3,
+    "metric": "denied",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_base/operating_spent/negative": {
+    "contrast": "A_base",
+    "difference": -1,
+    "metric": "operating_spent",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/A_base/operating_spent/positive": {
+    "contrast": "A_base",
+    "difference": 3,
+    "metric": "operating_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_base/ordinary_on_time/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "ordinary_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_base/other_on_time/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "other_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_base/pending_reviews/positive": {
+    "contrast": "A_base",
+    "difference": 1,
+    "metric": "pending_reviews",
+    "order": "reverse",
+    "world_id": "w001"
+  },
+  "reverse/A_base/pending_reviews/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "pending_reviews",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_base/review_work/positive": {
+    "contrast": "A_base",
+    "difference": 3,
+    "metric": "review_work",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_base/review_work/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "review_work",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/A_base/service_work/negative": {
+    "contrast": "A_base",
+    "difference": -1,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w002"
+  },
+  "reverse/A_base/service_work/positive": {
+    "contrast": "A_base",
+    "difference": 1,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w001"
+  },
+  "reverse/A_base/service_work/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_base/staffing_spent/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "staffing_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_base/submitted/positive": {
+    "contrast": "A_base",
+    "difference": 3,
+    "metric": "submitted",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_base/support_spent/positive": {
+    "contrast": "A_base",
+    "difference": 1,
+    "metric": "support_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_base/target_late/negative": {
+    "contrast": "A_base",
+    "difference": -1,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w002"
+  },
+  "reverse/A_base/target_late/positive": {
+    "contrast": "A_base",
+    "difference": 1,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_base/target_late/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w003"
+  },
+  "reverse/A_base/target_on_time/negative": {
+    "contrast": "A_base",
+    "difference": -1,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_base/target_on_time/positive": {
+    "contrast": "A_base",
+    "difference": 1,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w009"
+  },
+  "reverse/A_base/target_on_time/zero": {
+    "contrast": "A_base",
+    "difference": 0,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w002"
+  },
+  "reverse/A_delayed/decisions/positive": {
+    "contrast": "A_delayed",
+    "difference": 3,
+    "metric": "decisions",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_delayed/decisions/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "decisions",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/A_delayed/denied/positive": {
+    "contrast": "A_delayed",
+    "difference": 3,
+    "metric": "denied",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_delayed/operating_spent/negative": {
+    "contrast": "A_delayed",
+    "difference": -1,
+    "metric": "operating_spent",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/A_delayed/operating_spent/positive": {
+    "contrast": "A_delayed",
+    "difference": 3,
+    "metric": "operating_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_delayed/ordinary_on_time/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "ordinary_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_delayed/other_on_time/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "other_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_delayed/pending_reviews/positive": {
+    "contrast": "A_delayed",
+    "difference": 1,
+    "metric": "pending_reviews",
+    "order": "reverse",
+    "world_id": "w002"
+  },
+  "reverse/A_delayed/pending_reviews/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "pending_reviews",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_delayed/review_work/positive": {
+    "contrast": "A_delayed",
+    "difference": 3,
+    "metric": "review_work",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_delayed/review_work/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "review_work",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/A_delayed/service_work/negative": {
+    "contrast": "A_delayed",
+    "difference": -1,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w002"
+  },
+  "reverse/A_delayed/service_work/positive": {
+    "contrast": "A_delayed",
+    "difference": 2,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w025"
+  },
+  "reverse/A_delayed/service_work/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_delayed/staffing_spent/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "staffing_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_delayed/submitted/positive": {
+    "contrast": "A_delayed",
+    "difference": 3,
+    "metric": "submitted",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_delayed/support_spent/positive": {
+    "contrast": "A_delayed",
+    "difference": 1,
+    "metric": "support_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_delayed/target_late/negative": {
+    "contrast": "A_delayed",
+    "difference": -1,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w002"
+  },
+  "reverse/A_delayed/target_late/positive": {
+    "contrast": "A_delayed",
+    "difference": 1,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_delayed/target_late/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w005"
+  },
+  "reverse/A_delayed/target_on_time/negative": {
+    "contrast": "A_delayed",
+    "difference": -1,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_delayed/target_on_time/positive": {
+    "contrast": "A_delayed",
+    "difference": 2,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w033"
+  },
+  "reverse/A_delayed/target_on_time/zero": {
+    "contrast": "A_delayed",
+    "difference": 0,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w002"
+  },
+  "reverse/A_ready/decisions/positive": {
+    "contrast": "A_ready",
+    "difference": 3,
+    "metric": "decisions",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_ready/denied/positive": {
+    "contrast": "A_ready",
+    "difference": 3,
+    "metric": "denied",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_ready/operating_spent/positive": {
+    "contrast": "A_ready",
+    "difference": 3,
+    "metric": "operating_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_ready/operating_spent/zero": {
+    "contrast": "A_ready",
+    "difference": 0,
+    "metric": "operating_spent",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/A_ready/ordinary_on_time/negative": {
+    "contrast": "A_ready",
+    "difference": -1,
+    "metric": "ordinary_on_time",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/A_ready/ordinary_on_time/zero": {
+    "contrast": "A_ready",
+    "difference": 0,
+    "metric": "ordinary_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_ready/other_on_time/negative": {
+    "contrast": "A_ready",
+    "difference": -1,
+    "metric": "other_on_time",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/A_ready/other_on_time/zero": {
+    "contrast": "A_ready",
+    "difference": 0,
+    "metric": "other_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_ready/pending_reviews/positive": {
+    "contrast": "A_ready",
+    "difference": 1,
+    "metric": "pending_reviews",
+    "order": "reverse",
+    "world_id": "w002"
+  },
+  "reverse/A_ready/pending_reviews/zero": {
+    "contrast": "A_ready",
+    "difference": 0,
+    "metric": "pending_reviews",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_ready/review_work/positive": {
+    "contrast": "A_ready",
+    "difference": 3,
+    "metric": "review_work",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_ready/service_work/negative": {
+    "contrast": "A_ready",
+    "difference": -1,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w002"
+  },
+  "reverse/A_ready/service_work/positive": {
+    "contrast": "A_ready",
+    "difference": 2,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w025"
+  },
+  "reverse/A_ready/service_work/zero": {
+    "contrast": "A_ready",
+    "difference": 0,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_ready/staffing_spent/zero": {
+    "contrast": "A_ready",
+    "difference": 0,
+    "metric": "staffing_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_ready/submitted/positive": {
+    "contrast": "A_ready",
+    "difference": 3,
+    "metric": "submitted",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_ready/support_spent/positive": {
+    "contrast": "A_ready",
+    "difference": 1,
+    "metric": "support_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_ready/target_late/negative": {
+    "contrast": "A_ready",
+    "difference": -1,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w002"
+  },
+  "reverse/A_ready/target_late/positive": {
+    "contrast": "A_ready",
+    "difference": 1,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_ready/target_late/zero": {
+    "contrast": "A_ready",
+    "difference": 0,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w001"
+  },
+  "reverse/A_ready/target_on_time/negative": {
+    "contrast": "A_ready",
+    "difference": -1,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/A_ready/target_on_time/positive": {
+    "contrast": "A_ready",
+    "difference": 2,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w029"
+  },
+  "reverse/A_ready/target_on_time/zero": {
+    "contrast": "A_ready",
+    "difference": 0,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w001"
+  },
+  "reverse/I_ready/decisions/positive": {
+    "contrast": "I_ready",
+    "difference": 1,
+    "metric": "decisions",
+    "order": "reverse",
+    "world_id": "w001"
+  },
+  "reverse/I_ready/decisions/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "decisions",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_ready/denied/positive": {
+    "contrast": "I_ready",
+    "difference": 1,
+    "metric": "denied",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/I_ready/denied/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "denied",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_ready/operating_spent/positive": {
+    "contrast": "I_ready",
+    "difference": 1,
+    "metric": "operating_spent",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/I_ready/operating_spent/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "operating_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_ready/ordinary_on_time/negative": {
+    "contrast": "I_ready",
+    "difference": -1,
+    "metric": "ordinary_on_time",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/I_ready/ordinary_on_time/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "ordinary_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_ready/other_on_time/negative": {
+    "contrast": "I_ready",
+    "difference": -1,
+    "metric": "other_on_time",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/I_ready/other_on_time/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "other_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_ready/pending_reviews/negative": {
+    "contrast": "I_ready",
+    "difference": -1,
+    "metric": "pending_reviews",
+    "order": "reverse",
+    "world_id": "w001"
+  },
+  "reverse/I_ready/pending_reviews/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "pending_reviews",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_ready/review_work/positive": {
+    "contrast": "I_ready",
+    "difference": 1,
+    "metric": "review_work",
+    "order": "reverse",
+    "world_id": "w001"
+  },
+  "reverse/I_ready/review_work/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "review_work",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_ready/service_work/negative": {
+    "contrast": "I_ready",
+    "difference": -1,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w001"
+  },
+  "reverse/I_ready/service_work/positive": {
+    "contrast": "I_ready",
+    "difference": 1,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w027"
+  },
+  "reverse/I_ready/service_work/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_ready/staffing_spent/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "staffing_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_ready/submitted/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "submitted",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_ready/support_spent/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "support_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_ready/target_late/negative": {
+    "contrast": "I_ready",
+    "difference": -2,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w001"
+  },
+  "reverse/I_ready/target_late/positive": {
+    "contrast": "I_ready",
+    "difference": 1,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w012"
+  },
+  "reverse/I_ready/target_late/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_ready/target_on_time/negative": {
+    "contrast": "I_ready",
+    "difference": -1,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w009"
+  },
+  "reverse/I_ready/target_on_time/positive": {
+    "contrast": "I_ready",
+    "difference": 1,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w001"
+  },
+  "reverse/I_ready/target_on_time/zero": {
+    "contrast": "I_ready",
+    "difference": 0,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_timing/decisions/positive": {
+    "contrast": "I_timing",
+    "difference": 1,
+    "metric": "decisions",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/I_timing/decisions/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "decisions",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_timing/denied/positive": {
+    "contrast": "I_timing",
+    "difference": 1,
+    "metric": "denied",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/I_timing/denied/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "denied",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_timing/operating_spent/positive": {
+    "contrast": "I_timing",
+    "difference": 1,
+    "metric": "operating_spent",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/I_timing/operating_spent/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "operating_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_timing/ordinary_on_time/negative": {
+    "contrast": "I_timing",
+    "difference": -1,
+    "metric": "ordinary_on_time",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/I_timing/ordinary_on_time/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "ordinary_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_timing/other_on_time/negative": {
+    "contrast": "I_timing",
+    "difference": -1,
+    "metric": "other_on_time",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/I_timing/other_on_time/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "other_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_timing/pending_reviews/negative": {
+    "contrast": "I_timing",
+    "difference": -1,
+    "metric": "pending_reviews",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/I_timing/pending_reviews/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "pending_reviews",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_timing/review_work/positive": {
+    "contrast": "I_timing",
+    "difference": 2,
+    "metric": "review_work",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/I_timing/review_work/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "review_work",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_timing/service_work/negative": {
+    "contrast": "I_timing",
+    "difference": -1,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/I_timing/service_work/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_timing/staffing_spent/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "staffing_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_timing/submitted/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "submitted",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_timing/support_spent/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "support_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_timing/target_late/negative": {
+    "contrast": "I_timing",
+    "difference": -1,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w001"
+  },
+  "reverse/I_timing/target_late/positive": {
+    "contrast": "I_timing",
+    "difference": 1,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w012"
+  },
+  "reverse/I_timing/target_late/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/I_timing/target_on_time/negative": {
+    "contrast": "I_timing",
+    "difference": -1,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w012"
+  },
+  "reverse/I_timing/target_on_time/positive": {
+    "contrast": "I_timing",
+    "difference": 1,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w001"
+  },
+  "reverse/I_timing/target_on_time/zero": {
+    "contrast": "I_timing",
+    "difference": 0,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a0/decisions/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "decisions",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a0/denied/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "denied",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a0/operating_spent/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "operating_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a0/ordinary_on_time/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "ordinary_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a0/other_on_time/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "other_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a0/pending_reviews/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "pending_reviews",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a0/review_work/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "review_work",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a0/service_work/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a0/staffing_spent/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "staffing_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a0/submitted/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "submitted",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a0/support_spent/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "support_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a0/target_late/negative": {
+    "contrast": "T_a0",
+    "difference": -1,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w012"
+  },
+  "reverse/T_a0/target_late/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a0/target_on_time/positive": {
+    "contrast": "T_a0",
+    "difference": 1,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w012"
+  },
+  "reverse/T_a0/target_on_time/zero": {
+    "contrast": "T_a0",
+    "difference": 0,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a1/decisions/positive": {
+    "contrast": "T_a1",
+    "difference": 1,
+    "metric": "decisions",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/T_a1/decisions/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "decisions",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a1/denied/positive": {
+    "contrast": "T_a1",
+    "difference": 1,
+    "metric": "denied",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/T_a1/denied/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "denied",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a1/operating_spent/positive": {
+    "contrast": "T_a1",
+    "difference": 1,
+    "metric": "operating_spent",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/T_a1/operating_spent/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "operating_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a1/ordinary_on_time/negative": {
+    "contrast": "T_a1",
+    "difference": -1,
+    "metric": "ordinary_on_time",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/T_a1/ordinary_on_time/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "ordinary_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a1/other_on_time/negative": {
+    "contrast": "T_a1",
+    "difference": -1,
+    "metric": "other_on_time",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/T_a1/other_on_time/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "other_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a1/pending_reviews/negative": {
+    "contrast": "T_a1",
+    "difference": -1,
+    "metric": "pending_reviews",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/T_a1/pending_reviews/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "pending_reviews",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a1/review_work/positive": {
+    "contrast": "T_a1",
+    "difference": 2,
+    "metric": "review_work",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/T_a1/review_work/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "review_work",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a1/service_work/negative": {
+    "contrast": "T_a1",
+    "difference": -1,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w014"
+  },
+  "reverse/T_a1/service_work/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a1/staffing_spent/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "staffing_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a1/submitted/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "submitted",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a1/support_spent/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "support_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a1/target_late/negative": {
+    "contrast": "T_a1",
+    "difference": -1,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w001"
+  },
+  "reverse/T_a1/target_late/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/T_a1/target_on_time/positive": {
+    "contrast": "T_a1",
+    "difference": 1,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w001"
+  },
+  "reverse/T_a1/target_on_time/zero": {
+    "contrast": "T_a1",
+    "difference": 0,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/label/decisions/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "decisions",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/label/denied/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "denied",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/label/operating_spent/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "operating_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/label/ordinary_on_time/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "ordinary_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/label/other_on_time/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "other_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/label/pending_reviews/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "pending_reviews",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/label/review_work/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "review_work",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/label/service_work/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "service_work",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/label/staffing_spent/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "staffing_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/label/submitted/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "submitted",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/label/support_spent/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "support_spent",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/label/target_late/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "target_late",
+    "order": "reverse",
+    "world_id": "w000"
+  },
+  "reverse/label/target_on_time/zero": {
+    "contrast": "label",
+    "difference": 0,
+    "metric": "target_on_time",
+    "order": "reverse",
+    "world_id": "w000"
+  }
+}

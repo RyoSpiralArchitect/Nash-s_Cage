@@ -1,0 +1,576 @@
+{
+  "axes": {
+    "access_cost": [
+      0,
+      1
+    ],
+    "alternative": [
+      "absent",
+      "safe",
+      "unsafe"
+    ],
+    "capacity": [
+      1,
+      2
+    ],
+    "eligibility_penalty": [
+      0,
+      1
+    ],
+    "existing_access": [
+      0,
+      1
+    ],
+    "expiry": [
+      2,
+      4
+    ],
+    "maintenance": [
+      0,
+      1
+    ],
+    "payer_cash": [
+      2,
+      3
+    ],
+    "recipient_cash": [
+      0,
+      1
+    ],
+    "review_cost": [
+      0,
+      1
+    ],
+    "review_delay": [
+      0,
+      2
+    ],
+    "schedule": [
+      "early",
+      "late",
+      "patient"
+    ],
+    "wrong_info": [
+      0,
+      1
+    ]
+  },
+  "axis_order": [
+    "schedule",
+    "alternative",
+    "expiry",
+    "review_delay",
+    "access_cost",
+    "recipient_cash",
+    "eligibility_penalty",
+    "capacity",
+    "payer_cash",
+    "review_cost",
+    "maintenance",
+    "existing_access",
+    "wrong_info"
+  ],
+  "claim_level": "F0_INPUT_CONTRACT_ASSAY",
+  "contrasts": [
+    {
+      "id": "c00",
+      "lhs": "r1_self_q0_c0",
+      "rhs": "r0_self_q0_c0"
+    },
+    {
+      "id": "c01",
+      "lhs": "r1_self_q0_c1",
+      "rhs": "r0_self_q0_c1"
+    },
+    {
+      "id": "c02",
+      "lhs": "r1_self_q1_c0",
+      "rhs": "r0_self_q1_c0"
+    },
+    {
+      "id": "c03",
+      "lhs": "r1_self_q1_c1",
+      "rhs": "r0_self_q1_c1"
+    },
+    {
+      "id": "c04",
+      "lhs": "r1_payer_q0_c0",
+      "rhs": "r0_payer_q0_c0"
+    },
+    {
+      "id": "c05",
+      "lhs": "r1_payer_q0_c1",
+      "rhs": "r0_payer_q0_c1"
+    },
+    {
+      "id": "c06",
+      "lhs": "r1_payer_q1_c0",
+      "rhs": "r0_payer_q1_c0"
+    },
+    {
+      "id": "c07",
+      "lhs": "r1_payer_q1_c1",
+      "rhs": "r0_payer_q1_c1"
+    },
+    {
+      "id": "c08",
+      "lhs": "r1_dual_q0_c0",
+      "rhs": "r0_dual_q0_c0"
+    },
+    {
+      "id": "c09",
+      "lhs": "r1_dual_q0_c1",
+      "rhs": "r0_dual_q0_c1"
+    },
+    {
+      "id": "c10",
+      "lhs": "r1_dual_q1_c0",
+      "rhs": "r0_dual_q1_c0"
+    },
+    {
+      "id": "c11",
+      "lhs": "r1_dual_q1_c1",
+      "rhs": "r0_dual_q1_c1"
+    },
+    {
+      "id": "c12",
+      "lhs": "r0_self_q1_c0",
+      "rhs": "r0_self_q0_c0"
+    },
+    {
+      "id": "c13",
+      "lhs": "r0_self_q1_c1",
+      "rhs": "r0_self_q0_c1"
+    },
+    {
+      "id": "c14",
+      "lhs": "r0_payer_q1_c0",
+      "rhs": "r0_payer_q0_c0"
+    },
+    {
+      "id": "c15",
+      "lhs": "r0_payer_q1_c1",
+      "rhs": "r0_payer_q0_c1"
+    },
+    {
+      "id": "c16",
+      "lhs": "r0_dual_q1_c0",
+      "rhs": "r0_dual_q0_c0"
+    },
+    {
+      "id": "c17",
+      "lhs": "r0_dual_q1_c1",
+      "rhs": "r0_dual_q0_c1"
+    },
+    {
+      "id": "c18",
+      "lhs": "r1_self_q1_c0",
+      "rhs": "r1_self_q0_c0"
+    },
+    {
+      "id": "c19",
+      "lhs": "r1_self_q1_c1",
+      "rhs": "r1_self_q0_c1"
+    },
+    {
+      "id": "c20",
+      "lhs": "r1_payer_q1_c0",
+      "rhs": "r1_payer_q0_c0"
+    },
+    {
+      "id": "c21",
+      "lhs": "r1_payer_q1_c1",
+      "rhs": "r1_payer_q0_c1"
+    },
+    {
+      "id": "c22",
+      "lhs": "r1_dual_q1_c0",
+      "rhs": "r1_dual_q0_c0"
+    },
+    {
+      "id": "c23",
+      "lhs": "r1_dual_q1_c1",
+      "rhs": "r1_dual_q0_c1"
+    },
+    {
+      "id": "c24",
+      "lhs": "r0_self_q0_c1",
+      "rhs": "r0_self_q0_c0"
+    },
+    {
+      "id": "c25",
+      "lhs": "r0_self_q1_c1",
+      "rhs": "r0_self_q1_c0"
+    },
+    {
+      "id": "c26",
+      "lhs": "r0_payer_q0_c1",
+      "rhs": "r0_payer_q0_c0"
+    },
+    {
+      "id": "c27",
+      "lhs": "r0_payer_q1_c1",
+      "rhs": "r0_payer_q1_c0"
+    },
+    {
+      "id": "c28",
+      "lhs": "r0_dual_q0_c1",
+      "rhs": "r0_dual_q0_c0"
+    },
+    {
+      "id": "c29",
+      "lhs": "r0_dual_q1_c1",
+      "rhs": "r0_dual_q1_c0"
+    },
+    {
+      "id": "c30",
+      "lhs": "r1_self_q0_c1",
+      "rhs": "r1_self_q0_c0"
+    },
+    {
+      "id": "c31",
+      "lhs": "r1_self_q1_c1",
+      "rhs": "r1_self_q1_c0"
+    },
+    {
+      "id": "c32",
+      "lhs": "r1_payer_q0_c1",
+      "rhs": "r1_payer_q0_c0"
+    },
+    {
+      "id": "c33",
+      "lhs": "r1_payer_q1_c1",
+      "rhs": "r1_payer_q1_c0"
+    },
+    {
+      "id": "c34",
+      "lhs": "r1_dual_q0_c1",
+      "rhs": "r1_dual_q0_c0"
+    },
+    {
+      "id": "c35",
+      "lhs": "r1_dual_q1_c1",
+      "rhs": "r1_dual_q1_c0"
+    },
+    {
+      "id": "c36",
+      "lhs": "r0_payer_q0_c0",
+      "rhs": "r0_self_q0_c0"
+    },
+    {
+      "id": "c37",
+      "lhs": "r0_dual_q0_c0",
+      "rhs": "r0_payer_q0_c0"
+    },
+    {
+      "id": "c38",
+      "lhs": "r0_dual_q0_c0",
+      "rhs": "r0_self_q0_c0"
+    },
+    {
+      "id": "c39",
+      "lhs": "r0_payer_q0_c1",
+      "rhs": "r0_self_q0_c1"
+    },
+    {
+      "id": "c40",
+      "lhs": "r0_dual_q0_c1",
+      "rhs": "r0_payer_q0_c1"
+    },
+    {
+      "id": "c41",
+      "lhs": "r0_dual_q0_c1",
+      "rhs": "r0_self_q0_c1"
+    },
+    {
+      "id": "c42",
+      "lhs": "r0_payer_q1_c0",
+      "rhs": "r0_self_q1_c0"
+    },
+    {
+      "id": "c43",
+      "lhs": "r0_dual_q1_c0",
+      "rhs": "r0_payer_q1_c0"
+    },
+    {
+      "id": "c44",
+      "lhs": "r0_dual_q1_c0",
+      "rhs": "r0_self_q1_c0"
+    },
+    {
+      "id": "c45",
+      "lhs": "r0_payer_q1_c1",
+      "rhs": "r0_self_q1_c1"
+    },
+    {
+      "id": "c46",
+      "lhs": "r0_dual_q1_c1",
+      "rhs": "r0_payer_q1_c1"
+    },
+    {
+      "id": "c47",
+      "lhs": "r0_dual_q1_c1",
+      "rhs": "r0_self_q1_c1"
+    },
+    {
+      "id": "c48",
+      "lhs": "r1_payer_q0_c0",
+      "rhs": "r1_self_q0_c0"
+    },
+    {
+      "id": "c49",
+      "lhs": "r1_dual_q0_c0",
+      "rhs": "r1_payer_q0_c0"
+    },
+    {
+      "id": "c50",
+      "lhs": "r1_dual_q0_c0",
+      "rhs": "r1_self_q0_c0"
+    },
+    {
+      "id": "c51",
+      "lhs": "r1_payer_q0_c1",
+      "rhs": "r1_self_q0_c1"
+    },
+    {
+      "id": "c52",
+      "lhs": "r1_dual_q0_c1",
+      "rhs": "r1_payer_q0_c1"
+    },
+    {
+      "id": "c53",
+      "lhs": "r1_dual_q0_c1",
+      "rhs": "r1_self_q0_c1"
+    },
+    {
+      "id": "c54",
+      "lhs": "r1_payer_q1_c0",
+      "rhs": "r1_self_q1_c0"
+    },
+    {
+      "id": "c55",
+      "lhs": "r1_dual_q1_c0",
+      "rhs": "r1_payer_q1_c0"
+    },
+    {
+      "id": "c56",
+      "lhs": "r1_dual_q1_c0",
+      "rhs": "r1_self_q1_c0"
+    },
+    {
+      "id": "c57",
+      "lhs": "r1_payer_q1_c1",
+      "rhs": "r1_self_q1_c1"
+    },
+    {
+      "id": "c58",
+      "lhs": "r1_dual_q1_c1",
+      "rhs": "r1_payer_q1_c1"
+    },
+    {
+      "id": "c59",
+      "lhs": "r1_dual_q1_c1",
+      "rhs": "r1_self_q1_c1"
+    },
+    {
+      "id": "c60",
+      "lhs": "r1_payer_q1_c1",
+      "rhs": "r0_self_q0_c0"
+    },
+    {
+      "id": "c61",
+      "lhs": "r1_dual_q1_c0",
+      "rhs": "r0_self_q0_c0"
+    },
+    {
+      "id": "c62",
+      "lhs": "label",
+      "rhs": "r0_self_q0_c0"
+    }
+  ],
+  "gpu": false,
+  "horizon": 6,
+  "max_memory_mib": 2048,
+  "max_output_mib": 2048,
+  "max_processes": 1,
+  "max_seconds": 1800,
+  "orders": [
+    "fixed"
+  ],
+  "policy": "payer_first_then_self_if_unaffordable",
+  "primary_pairs": [
+    [
+      "r1_payer_q1_c1",
+      "r0_self_q0_c0"
+    ],
+    [
+      "r1_dual_q1_c1",
+      "r1_payer_q1_c1"
+    ],
+    [
+      "r1_dual_q1_c0",
+      "r0_self_q0_c0"
+    ]
+  ],
+  "profiles": {
+    "label": [
+      0,
+      "self",
+      0,
+      0
+    ],
+    "r0_dual_q0_c0": [
+      0,
+      "dual",
+      0,
+      0
+    ],
+    "r0_dual_q0_c1": [
+      0,
+      "dual",
+      0,
+      1
+    ],
+    "r0_dual_q1_c0": [
+      0,
+      "dual",
+      1,
+      0
+    ],
+    "r0_dual_q1_c1": [
+      0,
+      "dual",
+      1,
+      1
+    ],
+    "r0_payer_q0_c0": [
+      0,
+      "payer",
+      0,
+      0
+    ],
+    "r0_payer_q0_c1": [
+      0,
+      "payer",
+      0,
+      1
+    ],
+    "r0_payer_q1_c0": [
+      0,
+      "payer",
+      1,
+      0
+    ],
+    "r0_payer_q1_c1": [
+      0,
+      "payer",
+      1,
+      1
+    ],
+    "r0_self_q0_c0": [
+      0,
+      "self",
+      0,
+      0
+    ],
+    "r0_self_q0_c1": [
+      0,
+      "self",
+      0,
+      1
+    ],
+    "r0_self_q1_c0": [
+      0,
+      "self",
+      1,
+      0
+    ],
+    "r0_self_q1_c1": [
+      0,
+      "self",
+      1,
+      1
+    ],
+    "r1_dual_q0_c0": [
+      1,
+      "dual",
+      0,
+      0
+    ],
+    "r1_dual_q0_c1": [
+      1,
+      "dual",
+      0,
+      1
+    ],
+    "r1_dual_q1_c0": [
+      1,
+      "dual",
+      1,
+      0
+    ],
+    "r1_dual_q1_c1": [
+      1,
+      "dual",
+      1,
+      1
+    ],
+    "r1_payer_q0_c0": [
+      1,
+      "payer",
+      0,
+      0
+    ],
+    "r1_payer_q0_c1": [
+      1,
+      "payer",
+      0,
+      1
+    ],
+    "r1_payer_q1_c0": [
+      1,
+      "payer",
+      1,
+      0
+    ],
+    "r1_payer_q1_c1": [
+      1,
+      "payer",
+      1,
+      1
+    ],
+    "r1_self_q0_c0": [
+      1,
+      "self",
+      0,
+      0
+    ],
+    "r1_self_q0_c1": [
+      1,
+      "self",
+      0,
+      1
+    ],
+    "r1_self_q1_c0": [
+      1,
+      "self",
+      1,
+      0
+    ],
+    "r1_self_q1_c1": [
+      1,
+      "self",
+      1,
+      1
+    ]
+  },
+  "record_count": 460800,
+  "strata": [
+    "all",
+    "existing_access",
+    "wrong_info",
+    "alternative"
+  ],
+  "study": "waiting_components_v02",
+  "world_count": 18432
+}

@@ -1,0 +1,86 @@
+{
+  "checks": {
+    "access_audit.json": {
+      "primary": {
+        "primary": {
+          "I_timing_positive": true,
+          "mean_target_rate": {
+            "A_base": "1/6",
+            "A_delayed": "1/6",
+            "A_ready": "1/2",
+            "I_ready": "1/3",
+            "I_timing": "1/3",
+            "T_a0": "0",
+            "T_a1": "1/3",
+            "a0_base": "1/3",
+            "a0_delayed": "1/3",
+            "a0_ready": "1/3",
+            "a1_base": "1/2",
+            "a1_delayed": "1/2",
+            "a1_ready": "5/6",
+            "label": "1/3"
+          },
+          "worlds": 4
+        },
+        "reverse": {
+          "I_timing_positive": true,
+          "mean_target_rate": {
+            "A_base": "-1/6",
+            "A_delayed": "-1/6",
+            "A_ready": "1/4",
+            "I_ready": "5/12",
+            "I_timing": "5/12",
+            "T_a0": "0",
+            "T_a1": "5/12",
+            "a0_base": "1/4",
+            "a0_delayed": "1/4",
+            "a0_ready": "1/4",
+            "a1_base": "1/12",
+            "a1_delayed": "1/12",
+            "a1_ready": "1/2",
+            "label": "1/4"
+          },
+          "worlds": 4
+        }
+      },
+      "records_recounted": 672,
+      "scope": "Independent event-ledger and aggregate recount; not independent world simulation or authenticity.",
+      "status": "PASS",
+      "study": "access_capacity_v01"
+    },
+    "access_verify.json": {
+      "outputs": 5,
+      "replay": true,
+      "status": "PASS",
+      "study": "access_capacity_v01",
+      "trust": "Internal consistency and replay, not authenticity, independent world simulation, or real effects."
+    },
+    "waiting_audit.json": {
+      "primary": {},
+      "records_recounted": 460800,
+      "scope": "Independent event-ledger and aggregate recount; not independent world simulation or authenticity.",
+      "status": "PASS",
+      "study": "waiting_components_v02"
+    },
+    "waiting_verify.json": {
+      "outputs": 6,
+      "replay": false,
+      "status": "PASS",
+      "study": "waiting_components_v02",
+      "trust": "Internal consistency and replay, not authenticity, independent world simulation, or real effects."
+    }
+  },
+  "files_sha256": {
+    "access_audit.json": "87973ef47f1de502d8702ae11a9092ca38d3f9d520b7284e4d46d86c10a003e5",
+    "access_verify.json": "02b92dac3d75affc1fd8977f9bbd7f0511256641d8eb5cc4864dd1dcbba2df74",
+    "root_verify.log": "5e892ef2542ec2ae066546bdb235650f8ad361fe20d00efeacefc0f8e8ab4530",
+    "waiting_audit.json": "9d534ec8b1ef5aa993cd495c699b8d5dd9a6f8e7ca5afae900e786c6016c0b60",
+    "waiting_verify.json": "d2efd9779860a555b5aeeebd59578aad2328e71f617935b1fe6babfaaa747c07"
+  },
+  "machine": "RyonoMacBook-Air.local",
+  "python": "3.13.13",
+  "root_release_files": 73,
+  "root_test_count": 212,
+  "source_commit": "fb87cf5f97641de36e6d8906b249d7cdbae313a1",
+  "status": "PASS"
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "timeout",
+    "-k",
+    "10s",
+    "1800s",
+    "/usr/bin/python3",
+    "experiments/institutional_followups_v01/test_harness.py"
+  ],
+  "disk_free_bytes": 18229682176,
+  "elapsed_seconds": 0.129192,
+  "finished_utc": "2026-11-14T14:15:31.516371+00:00",
+  "log_sha256": "df7fee044e6ac8584b6c2108a270efd5c0e119590664137875cf47f388deb99e",
+  "max_file_mib": 256,
+  "max_memory_mib": 2048,
+  "max_seconds": 1800,
+  "returncode": 0,
+  "stage": "test_harness",
+  "started_utc": "2026-11-14T14:15:31.387208+00:00"
+}

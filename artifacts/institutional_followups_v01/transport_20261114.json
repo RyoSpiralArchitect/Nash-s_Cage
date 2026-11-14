@@ -1,0 +1,13 @@
+{
+  "scope": "Observed SHA-256 equality on Mac and Furnace before unpacking; not authenticity proof",
+  "local_source": "/Users/ryohiga/SpiralReality/Nash-s_Cage",
+  "remote_destination": "/home/ryospiralarchitect/nash-cage-runs/20261114-followups",
+  "transport": "spiral push / spiral pull",
+  "capsules": {
+    "source.bundle": "96b27c1811ce73d4ba21615aad664d19ba559d5be9bc04d17a57ac64c31a71c5",
+    "registrations.tar.gz": "131ca85f1e208b4ef8b459fbe7c5098764644a139a02ffd9a0f1ea92512edc77",
+    "source_r2.bundle": "7aeb28455a67c42f4f9aaf86cc9b552885cdc17231a83c2ab762e6d2dbeb5e8e",
+    "registrations_r2.tar.gz": "f0151ce5ea4e3a0ed2d61e743d6180548955413d6de81fe6f96900d21e7e4771"
+  },
+  "unpack_note": "Linux tar ignored macOS com.apple.provenance metadata; registered file bytes matched. No model data was changed."
+}

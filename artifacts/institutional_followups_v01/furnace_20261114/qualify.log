@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/ryospiralarchitect/nash-cage-runs/20261114-followups/repo/experiments/institutional_followups_v01/run.py", line 334, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/ryospiralarchitect/nash-cage-runs/20261114-followups/repo/experiments/institutional_followups_v01/run.py", line 328, in main
+    limits(plan(STUDIES[0]));result=qualify(a.registration,a.out)
+    ~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/ryospiralarchitect/nash-cage-runs/20261114-followups/repo/experiments/institutional_followups_v01/run.py", line 268, in limits
+    resource.setrlimit(resource.RLIMIT_FSIZE,(p['max_output_mib']*1024**2,)*2)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: not allowed to raise maximum limit

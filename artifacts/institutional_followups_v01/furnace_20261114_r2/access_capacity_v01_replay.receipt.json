@@ -1,0 +1,24 @@
+{
+  "command": [
+    "timeout",
+    "-k",
+    "10s",
+    "1800s",
+    "/usr/bin/python3",
+    "experiments/institutional_followups_v01/run.py",
+    "verify",
+    "--out",
+    "/home/ryospiralarchitect/nash-cage-runs/20261114-followups/repo/artifacts/access_capacity_v01/enumeration_20261114_r2",
+    "--replay"
+  ],
+  "disk_free_bytes": 18228826112,
+  "elapsed_seconds": 0.110297,
+  "finished_utc": "2026-11-14T14:15:35.406514+00:00",
+  "log_sha256": "02b92dac3d75affc1fd8977f9bbd7f0511256641d8eb5cc4864dd1dcbba2df74",
+  "max_file_mib": 256,
+  "max_memory_mib": 1024,
+  "max_seconds": 1800,
+  "returncode": 0,
+  "stage": "access_capacity_v01_replay",
+  "started_utc": "2026-11-14T14:15:35.296241+00:00"
+}

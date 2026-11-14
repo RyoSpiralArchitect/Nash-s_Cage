@@ -1,0 +1,7 @@
+{
+  "outputs": 5,
+  "replay": true,
+  "status": "PASS",
+  "study": "access_capacity_v01",
+  "trust": "Internal consistency and replay, not authenticity, independent world simulation, or real effects."
+}

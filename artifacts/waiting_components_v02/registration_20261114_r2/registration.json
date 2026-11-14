@@ -1,0 +1,23 @@
+{
+  "claim_level": "F0_INPUT_CONTRACT_ASSAY",
+  "created_utc": "2026-11-14T14:15:15.215983+00:00",
+  "format": "institutional-followup-freeze/v1",
+  "inputs": {
+    "artifacts/waiting_contestability_twins_v01/enumeration_20261110/receipt.json": "508a3829f1d6528534b5cb1c74e446f0ff8e290552a396b93ea9904826d325ed",
+    "artifacts/waiting_contestability_twins_v01/enumeration_20261110/worlds.jsonl.gz": "9b639717272df5a5df86021b7eaed981740023c9ed28dbc273fddab21359841c",
+    "docs/research/2026-11-10-waiting-components-v02/DESIGN.ja.md": "a11e33eabfecfbd5c15ba0771862e5129b01aef00e78255c64c7d4a7e80fee64",
+    "experiments/institutional_followups_v01/CONTRACT.ja.md": "39ff9c9934c74a12806aa26a9661414cb61448e244ca78f40c67f95e81f12840",
+    "experiments/institutional_followups_v01/audit.py": "7935c56d8c8fedaf2faa7cbbfcc95587f3f4a65e00f3ae08afaae1b132fc7c54",
+    "experiments/institutional_followups_v01/execute_furnace.py": "6304511c813adf48c61a8cffa2e90983971cd72f74e772fff1c0245801391a3d",
+    "experiments/institutional_followups_v01/run.py": "fccfbe4201bdecc8741dbcc0a995ab0645209f41b54990a2c353967d242d7c1e",
+    "experiments/institutional_followups_v01/test_harness.py": "f15127b6589a5975f4642498165f598a9c48efdd1ec9ba4d74b40bb57326eb43",
+    "experiments/waiting_components_v02/model.py": "ec2fb31641d1811fae8fee880ebc6a9ae2428849602dbe13293766c5f1e56a05",
+    "experiments/waiting_components_v02/plan.json": "3143a9a741ee01cdeeace2ef325680ebd2b69d0f33c247df8d93d79c6e65087f",
+    "experiments/waiting_components_v02/test_model.py": "b98283ead7c891895a112ff8c4222da82f16f479df1ac0e83b7f90d8e1891dab",
+    "experiments/waiting_contestability_twins_v01/model.py": "c45b4de3ad90baff65cb27cc1738f6ea6c2c37445c1ed10689ace05c389cc014"
+  },
+  "scope": "Local pre-execution freeze, not third-party preregistration.",
+  "source_commit": "fb87cf5f97641de36e6d8906b249d7cdbae313a1",
+  "study": "waiting_components_v02",
+  "trust": "Internal consistency and replay, not authenticity, independent world simulation, or real effects."
+}
