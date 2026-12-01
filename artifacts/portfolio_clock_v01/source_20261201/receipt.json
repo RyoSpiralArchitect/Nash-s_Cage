@@ -1,0 +1,25 @@
+{
+  "catalog": "https://datacatalog.worldbank.org/search/dataset/0037800/world-bank-projects-operations",
+  "credit": "World Bank, Projects & Operations. This researchers’ filtered and transformed subset is not World Bank advice.",
+  "finished_utc": "2026-12-01T08:56:10.438400+00:00",
+  "license": "CC BY 4.0; https://creativecommons.org/licenses/by/4.0/",
+  "mode": "one-GET",
+  "private_raw": "Not redistributed. Obtain the exact hash-matched bytes to repeat extraction; this live URL can change.",
+  "provider": "World Bank, Projects & Operations",
+  "public_files": {
+    "cohort.jsonl": "d76234679997c3e3cac7480cae62dd640a38bdff176267ad3bfd7372e3d29b5f",
+    "quality.json": "f6b40a46e67cb5f231f0acd69357025a1cfcc3afc44125d11902a207caa5326b"
+  },
+  "rows": 18903,
+  "source": {
+    "bytes": 18446022,
+    "downloaded_utc": "2026-12-01T08:56:08.562938+00:00",
+    "etag": "W/\"18446022-1796065464868\"",
+    "http_status": 200,
+    "last_modified": "Mon, 30 Nov 2026 19:04:24 GMT",
+    "sha256": "77826d11514e0de350d40cc956bf60961c3df4453f454ebbb381c879e7fc37b7",
+    "url": "https://search.worldbank.org/api/v3/projects/all.xlsx"
+  },
+  "started_utc": "2026-12-01T08:56:02.172177+00:00",
+  "status": "COMPLETE"
+}
