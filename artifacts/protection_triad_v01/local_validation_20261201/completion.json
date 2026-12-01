@@ -1,0 +1,110 @@
+{
+  "finished_utc": "2026-12-01T05:58:45.603182+00:00",
+  "platform": "macOS-26.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.13 (v3.13.13:01104ce1beb, Apr  7 2026, 14:43:30) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "stages": [
+    {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "experiments/protection_triad_v01",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "elapsed_seconds": 0.0894762089883443,
+      "log_sha256": "6150c444c1b98b460e078eb78cdd540deb8089c9fced73ec1cee24a534b156b6",
+      "returncode": 0,
+      "stage": "new_tests"
+    },
+    {
+      "command": [
+        "make",
+        "verify"
+      ],
+      "elapsed_seconds": 42.02570816598018,
+      "log_sha256": "6c7172f0f4502fde8750f45d8a390f216443299af4d22fd2e69ea3aec9f697e9",
+      "returncode": 0,
+      "stage": "root_verify"
+    },
+    {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "experiments/protection_triad_v01/run.py",
+        "replay",
+        "--out",
+        "/Users/ryohiga/SpiralReality/Nash-s_Cage/artifacts/protection_triad_v01/20261201_r1/shared_setup"
+      ],
+      "elapsed_seconds": 0.3315116669982672,
+      "log_sha256": "250cfdf8913658368152703995bcf83b1e3ca043a2b2741ce7af7091e16ab288",
+      "returncode": 0,
+      "stage": "shared_setup_replay"
+    },
+    {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "experiments/protection_triad_v01/audit.py",
+        "--out",
+        "/Users/ryohiga/SpiralReality/Nash-s_Cage/artifacts/protection_triad_v01/20261201_r1/shared_setup"
+      ],
+      "elapsed_seconds": 0.11179162500775419,
+      "log_sha256": "17f8826941c8fb643fac872f292e6982894c6c08736fdd781a8d996c8e0c9087",
+      "returncode": 0,
+      "stage": "shared_setup_audit"
+    },
+    {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "experiments/protection_triad_v01/run.py",
+        "replay",
+        "--out",
+        "/Users/ryohiga/SpiralReality/Nash-s_Cage/artifacts/protection_triad_v01/20261201_r1/delivery_reservation"
+      ],
+      "elapsed_seconds": 0.42270337499212474,
+      "log_sha256": "5cd4c7a6df8cb29f31c59691a1593ac9aeecbff5f7e55c88a771217859aa02b6",
+      "returncode": 0,
+      "stage": "delivery_reservation_replay"
+    },
+    {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "experiments/protection_triad_v01/audit.py",
+        "--out",
+        "/Users/ryohiga/SpiralReality/Nash-s_Cage/artifacts/protection_triad_v01/20261201_r1/delivery_reservation"
+      ],
+      "elapsed_seconds": 0.1676977919996716,
+      "log_sha256": "c243847ac1ad77a11ce5a71be9a26f881bae8fad9b069d7eb6afc872868c9820",
+      "returncode": 0,
+      "stage": "delivery_reservation_audit"
+    },
+    {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "experiments/protection_triad_v01/run.py",
+        "replay",
+        "--out",
+        "/Users/ryohiga/SpiralReality/Nash-s_Cage/artifacts/protection_triad_v01/20261201_r1/disagreement_continuity"
+      ],
+      "elapsed_seconds": 1.6917602909961715,
+      "log_sha256": "8bf379772f4ba4ef96a60b8d4c37d05948ca1317f6cd9ad12026834e17573e44",
+      "returncode": 0,
+      "stage": "disagreement_continuity_replay"
+    },
+    {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+        "experiments/protection_triad_v01/audit.py",
+        "--out",
+        "/Users/ryohiga/SpiralReality/Nash-s_Cage/artifacts/protection_triad_v01/20261201_r1/disagreement_continuity"
+      ],
+      "elapsed_seconds": 0.8800060829962604,
+      "log_sha256": "d93bf8128372b82c2aa9dd2089371d9fd9e93b31857ebcf95da2dcf3f0db618a",
+      "returncode": 0,
+      "stage": "disagreement_continuity_audit"
+    }
+  ],
+  "status": "PASS"
+}

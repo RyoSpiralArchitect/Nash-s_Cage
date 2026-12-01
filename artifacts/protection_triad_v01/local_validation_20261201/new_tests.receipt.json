@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "experiments/protection_triad_v01",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "elapsed_seconds": 0.0894762089883443,
+  "log_sha256": "6150c444c1b98b460e078eb78cdd540deb8089c9fced73ec1cee24a534b156b6",
+  "returncode": 0,
+  "stage": "new_tests"
+}

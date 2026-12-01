@@ -1,0 +1,26 @@
+test_cash_rejects_overdraft (__main__.Models.test_cash_rejects_overdraft) ... ok
+test_catalogue_arithmetic (__main__.Models.test_catalogue_arithmetic) ... ok
+test_continuity_future_money_not_spendable (__main__.Models.test_continuity_future_money_not_spendable) ... ok
+test_continuity_idle_reserve_retained (__main__.Models.test_continuity_idle_reserve_retained) ... ok
+test_continuity_immediate_agreement_control (__main__.Models.test_continuity_immediate_agreement_control) ... ok
+test_continuity_no_unauthorized_action (__main__.Models.test_continuity_no_unauthorized_action) ... ok
+test_continuity_unaffordable_split_preserves_old_route (__main__.Models.test_continuity_unaffordable_split_preserves_old_route) ... ok
+test_continuity_zero_authority_control (__main__.Models.test_continuity_zero_authority_control) ... ok
+test_invalid_inputs (__main__.Models.test_invalid_inputs) ... ok
+test_label_control (__main__.Models.test_label_control) ... ok
+test_legacy_baseline_qualification (__main__.Models.test_legacy_baseline_qualification) ... ok
+test_reservation_deny_releases (__main__.Models.test_reservation_deny_releases) ... ok
+test_reservation_hand_trace (__main__.Models.test_reservation_hand_trace) ... ok
+test_reservation_nonanticipation_prefix (__main__.Models.test_reservation_nonanticipation_prefix) ... ok
+test_reservation_ordinary_slots (__main__.Models.test_reservation_ordinary_slots) ... ok
+test_reservation_unsubmitted_in_denominator (__main__.Models.test_reservation_unsubmitted_in_denominator) ... ok
+test_shared_all_payers_gate (__main__.Models.test_shared_all_payers_gate) ... ok
+test_shared_coordination_paid_and_delayed (__main__.Models.test_shared_coordination_paid_and_delayed) ... ok
+test_shared_fractional_cost_no_rounding (__main__.Models.test_shared_fractional_cost_no_rounding) ... ok
+test_shared_pool_cost_incidence_visible (__main__.Models.test_shared_pool_cost_incidence_visible) ... ok
+test_shared_singleton_control (__main__.Models.test_shared_singleton_control) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.048s
+
+OK

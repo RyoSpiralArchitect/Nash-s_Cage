@@ -9,6 +9,7 @@
 - `JE-Sxx`：[2026-10-24理論草案の資料台帳](../../proposals/2026-10-24-joint-executability/SOURCES.ja.md)内の`Sxx`。
 - `XD-Rxx` / `XD-Dxx`：[2026-10-25異分野資料台帳](../2026-10-25-cross-domain-executability/SOURCES.ja.md)内の`Rxx` / `Dxx`。
 - `C31-Sxx`：[2026-11-10 COP31資料台帳](../2026-11-10-cop31-executability/SOURCES.ja.md)内のID。原本の該当箇所を読んだ時点を記録する。
+- `C31U-xx`：[2026-11-13 COP31追加台帳](../2026-11-13-protection-and-recourse/SOURCES.ja.md)内のID。C31-Sの旧閲読記録を上書きしない。
 
 既存台帳の内容・閲読範囲は、その記録日時点のものとして継承する。
 本索引への追加は、全資料の再閲読・制度の現行性の確認・独立した証拠の追加を意味しない。
@@ -36,6 +37,32 @@
 | C31-S05–S07 | UNEP EGR・AGR 2026、UNFCCC NDC統合報告 | 目標の十分性、制度を通じた実施、残余損失 | 報告間の異なる基準年・分母・推計条件を混ぜない |
 | C31-S08–S11 | NCQG決定、GCF報告と追補、FRLD理事会報告 | 資金目標、承認、契約、支出、現場への到達 | 同じ基金の時点更新を独立した効果検証に数えない |
 | C31-S12 | UNCTADによる気候資金の追加性・会計分析 | 支払側の財政努力と他の開発用途への影響 | 重複計上から個別の不正・被害の因果を断定しない |
+
+## 2026-11-13追加：アクセス・処理能力・救済
+
+詳細な版・閲読範囲・未確認は[追加文献記録](2026-11-13-access-capacity-remedy.ja.md)。
+COP31の追加資料は[C31U台帳](../2026-11-13-protection-and-recourse/SOURCES.ja.md)を参照する。
+
+| ID | 文献・制度 | 貢献 | 境界 |
+|---|---|---|---|
+| [PW-007](2026-11-13-access-capacity-remedy.ja.md#pw-007) | Finkelstein & Notowidigdo、SNAP | 情報・申請支援・利用者の構成を分ける | WPと公刊版・紹介の分母を混ぜない |
+| [PW-008](2026-11-13-access-capacity-remedy.ja.md#pw-008) | Deshpande & Li、SSA窓口閉鎖 | 別窓口への移動と混雑を扱う | 閉鎖の効果を新設の効果へ符号反転しない |
+| [PW-009](2026-11-13-access-capacity-remedy.ja.md#pw-009) | OHCHR、国連指導原則 | 救済制度の正当性・アクセス・権利適合性 | 規範を実証効果と混ぜない |
+| [PW-010](2026-11-13-access-capacity-remedy.ja.md#pw-010) | GCF IRM手続・費用規定 | 意味のある参加の費用引受け | 規定と実支出を分ける |
+| [PW-011](2026-11-13-access-capacity-remedy.ja.md#pw-011) | GCF C-0012の合意・履行 | 合意後の生活支援到達と残余損失を区別 | 一件の機関報告。機密・原本の年次不整合を保持 |
+| [PW-012](2026-11-13-access-capacity-remedy.ja.md#pw-012) | Ostrom、Nobel講演 | 文脈に即した多中心的制度と監視 | JE-S01と関係する追加閲読。独立した追試ではない |
+| [PW-013](2026-11-13-access-capacity-remedy.ja.md#pw-013) | Braessら、交通計画 | 選択肢追加と個別選択の帰結は別 | 今回は要旨まで。本Repoの均衡検証ではない |
+
+## 2026-11-13追加：希望・意図・行動
+
+2026-11-13の追加閲読：希望・意図・行動の測定は、[COP31の追加資料台帳](../2026-11-13-agency-and-hope/SOURCES.ja.md)に統合した。
+
+| ID | 文献 | 貢献 | 境界 |
+|---|---|---|---|
+| [PW-014](../2026-11-13-agency-and-hope/SOURCES.ja.md#pw-014) | Geiger, Dwyer & Swim (2023) | 測定された希望と介入で喚起する希望の区別 | 演説の効果を推定しない |
+| [PW-015](../2026-11-13-agency-and-hope/SOURCES.ja.md#pw-015) | Sinclairほか (2025) | 介入トーナメントによる意図の比較 | 全方法は未読。行動の実測ではない |
+| [PW-016](../2026-11-13-agency-and-hope/SOURCES.ja.md#pw-016) | Dablanderほか (2025) | 意図を行動へ置換する解釈への批判 | 新しい追試ではない |
+| [PW-017](../2026-11-13-agency-and-hope/SOURCES.ja.md#pw-017) | Sinclairほか、応答 (2025) | 意図の測定を後続検証の基盤として擁護 | 元の介入群の行動効果を追加測定していない |
 
 ## 既存の理論・方法
 

@@ -1,0 +1,370 @@
+{
+  "claim": "observed source fields only, not time to payout or recipient protection",
+  "data": {
+    "1990-99": {
+      "counts": {
+        "amount_missing": 3114,
+        "amount_zero": 8,
+        "missing_date": 3190,
+        "n": 5800,
+        "negative_lag": 69,
+        "valid_pair": 2541
+      },
+      "median_valid_lag_days": 162
+    },
+    "1990-99/Active": {
+      "counts": {
+        "amount_missing": 1,
+        "amount_zero": 0,
+        "missing_date": 4,
+        "n": 4
+      },
+      "median_valid_lag_days": null
+    },
+    "1990-99/Closed": {
+      "counts": {
+        "amount_missing": 233,
+        "amount_zero": 7,
+        "missing_date": 265,
+        "n": 2874,
+        "negative_lag": 69,
+        "valid_pair": 2540
+      },
+      "median_valid_lag_days": 162.0
+    },
+    "1990-99/Dropped": {
+      "counts": {
+        "amount_missing": 2880,
+        "amount_zero": 1,
+        "missing_date": 2921,
+        "n": 2922,
+        "valid_pair": 1
+      },
+      "median_valid_lag_days": 17
+    },
+    "2000-09": {
+      "counts": {
+        "amount_missing": 67,
+        "amount_zero": 44,
+        "missing_date": 1740,
+        "n": 5455,
+        "negative_lag": 269,
+        "valid_pair": 3446
+      },
+      "median_valid_lag_days": 131.0
+    },
+    "2000-09/Active": {
+      "counts": {
+        "amount_missing": 0,
+        "amount_zero": 1,
+        "missing_date": 6,
+        "n": 8,
+        "valid_pair": 2
+      },
+      "median_valid_lag_days": 13.0
+    },
+    "2000-09/Closed": {
+      "counts": {
+        "amount_missing": 27,
+        "amount_zero": 10,
+        "missing_date": 586,
+        "n": 4258,
+        "negative_lag": 232,
+        "valid_pair": 3440
+      },
+      "median_valid_lag_days": 131.0
+    },
+    "2000-09/Dropped": {
+      "counts": {
+        "amount_missing": 39,
+        "amount_zero": 33,
+        "missing_date": 1146,
+        "n": 1186,
+        "negative_lag": 37,
+        "valid_pair": 3
+      },
+      "median_valid_lag_days": 47
+    },
+    "2000-09/Pipeline": {
+      "counts": {
+        "amount_missing": 1,
+        "amount_zero": 0,
+        "missing_date": 2,
+        "n": 3,
+        "valid_pair": 1
+      },
+      "median_valid_lag_days": 208
+    },
+    "2010-19": {
+      "counts": {
+        "amount_missing": 67,
+        "amount_zero": 8,
+        "missing_date": 1475,
+        "n": 5511,
+        "negative_lag": 111,
+        "valid_pair": 3925
+      },
+      "median_valid_lag_days": 125
+    },
+    "2010-19/Active": {
+      "counts": {
+        "amount_missing": 1,
+        "amount_zero": 0,
+        "missing_date": 24,
+        "n": 215,
+        "negative_lag": 4,
+        "valid_pair": 187
+      },
+      "median_valid_lag_days": 160
+    },
+    "2010-19/Closed": {
+      "counts": {
+        "amount_missing": 49,
+        "amount_zero": 3,
+        "missing_date": 1018,
+        "n": 4851,
+        "negative_lag": 97,
+        "valid_pair": 3736
+      },
+      "median_valid_lag_days": 124.0
+    },
+    "2010-19/Dropped": {
+      "counts": {
+        "amount_missing": 17,
+        "amount_zero": 4,
+        "missing_date": 431,
+        "n": 443,
+        "negative_lag": 10,
+        "valid_pair": 2
+      },
+      "median_valid_lag_days": 50.5
+    },
+    "2010-19/Pipeline": {
+      "counts": {
+        "amount_missing": 0,
+        "amount_zero": 1,
+        "missing_date": 2,
+        "n": 2
+      },
+      "median_valid_lag_days": null
+    },
+    "2020-23": {
+      "counts": {
+        "amount_missing": 12,
+        "amount_zero": 7,
+        "missing_date": 592,
+        "n": 2137,
+        "negative_lag": 6,
+        "valid_pair": 1539
+      },
+      "median_valid_lag_days": 114
+    },
+    "2020-23/Active": {
+      "counts": {
+        "amount_missing": 3,
+        "amount_zero": 3,
+        "missing_date": 252,
+        "n": 1133,
+        "negative_lag": 2,
+        "valid_pair": 879
+      },
+      "median_valid_lag_days": 148
+    },
+    "2020-23/Closed": {
+      "counts": {
+        "amount_missing": 4,
+        "amount_zero": 3,
+        "missing_date": 292,
+        "n": 956,
+        "negative_lag": 4,
+        "valid_pair": 660
+      },
+      "median_valid_lag_days": 57.5
+    },
+    "2020-23/Dropped": {
+      "counts": {
+        "amount_missing": 5,
+        "amount_zero": 1,
+        "missing_date": 46,
+        "n": 46
+      },
+      "median_valid_lag_days": null
+    },
+    "2020-23/Pipeline": {
+      "counts": {
+        "amount_missing": 0,
+        "amount_zero": 0,
+        "missing_date": 2,
+        "n": 2
+      },
+      "median_valid_lag_days": null
+    },
+    "all": {
+      "counts": {
+        "amount_missing": 3260,
+        "amount_zero": 67,
+        "missing_date": 6997,
+        "n": 18903,
+        "negative_lag": 455,
+        "valid_pair": 11451
+      },
+      "median_valid_lag_days": 133
+    },
+    "status:Active": {
+      "counts": {
+        "amount_missing": 5,
+        "amount_zero": 4,
+        "missing_date": 286,
+        "n": 1360,
+        "negative_lag": 6,
+        "valid_pair": 1068
+      },
+      "median_valid_lag_days": 150.5
+    },
+    "status:Closed": {
+      "counts": {
+        "amount_missing": 313,
+        "amount_zero": 23,
+        "missing_date": 2161,
+        "n": 12939,
+        "negative_lag": 402,
+        "valid_pair": 10376
+      },
+      "median_valid_lag_days": 132.0
+    },
+    "status:Dropped": {
+      "counts": {
+        "amount_missing": 2941,
+        "amount_zero": 39,
+        "missing_date": 4544,
+        "n": 4597,
+        "negative_lag": 47,
+        "valid_pair": 6
+      },
+      "median_valid_lag_days": 32.0
+    },
+    "status:Pipeline": {
+      "counts": {
+        "amount_missing": 1,
+        "amount_zero": 1,
+        "missing_date": 6,
+        "n": 7,
+        "valid_pair": 1
+      },
+      "median_valid_lag_days": 208
+    }
+  },
+  "dates": {
+    "1990-99": {
+      "Jul01-07|Closed": 44,
+      "Jul01-07|Dropped": 2,
+      "Jul01-07|all": 46,
+      "Jul01-07|weekend": 0,
+      "Jun23-29|Closed": 185,
+      "Jun23-29|Dropped": 2,
+      "Jun23-29|all": 187,
+      "Jun23-29|weekend": 0,
+      "Jun30|Closed": 22,
+      "Jun30|Dropped": 2881,
+      "Jun30|all": 2903,
+      "Jun30|weekend": 625,
+      "other|Active": 4,
+      "other|Closed": 2623,
+      "other|Dropped": 37,
+      "other|all": 2664,
+      "other|weekend": 6
+    },
+    "2000-09": {
+      "Jul01-07|Closed": 107,
+      "Jul01-07|Dropped": 83,
+      "Jul01-07|all": 190,
+      "Jul01-07|weekend": 15,
+      "Jun23-29|Closed": 256,
+      "Jun23-29|Dropped": 62,
+      "Jun23-29|Pipeline": 1,
+      "Jun23-29|all": 319,
+      "Jun23-29|weekend": 5,
+      "Jun30|Closed": 54,
+      "Jun30|Dropped": 45,
+      "Jun30|all": 99,
+      "Jun30|weekend": 19,
+      "other|Active": 8,
+      "other|Closed": 3841,
+      "other|Dropped": 996,
+      "other|Pipeline": 2,
+      "other|all": 4847,
+      "other|weekend": 116
+    },
+    "2010-19": {
+      "Jul01-07|Active": 2,
+      "Jul01-07|Closed": 97,
+      "Jul01-07|Dropped": 14,
+      "Jul01-07|all": 113,
+      "Jul01-07|weekend": 1,
+      "Jun23-29|Active": 11,
+      "Jun23-29|Closed": 258,
+      "Jun23-29|Dropped": 1,
+      "Jun23-29|all": 270,
+      "Jun23-29|weekend": 3,
+      "Jun30|Active": 2,
+      "Jun30|Closed": 53,
+      "Jun30|Dropped": 2,
+      "Jun30|all": 57,
+      "Jun30|weekend": 0,
+      "other|Active": 200,
+      "other|Closed": 4443,
+      "other|Dropped": 426,
+      "other|Pipeline": 2,
+      "other|all": 5071,
+      "other|weekend": 45
+    },
+    "2020-23": {
+      "Jul01-07|Active": 10,
+      "Jul01-07|Closed": 3,
+      "Jul01-07|all": 13,
+      "Jul01-07|weekend": 0,
+      "Jun23-29|Active": 112,
+      "Jun23-29|Closed": 87,
+      "Jun23-29|all": 199,
+      "Jun23-29|weekend": 1,
+      "Jun30|Active": 17,
+      "Jun30|Closed": 30,
+      "Jun30|all": 47,
+      "Jun30|weekend": 0,
+      "other|Active": 994,
+      "other|Closed": 836,
+      "other|Dropped": 46,
+      "other|Pipeline": 2,
+      "other|all": 1878,
+      "other|weekend": 24
+    },
+    "all": {
+      "Jul01-07|Active": 12,
+      "Jul01-07|Closed": 251,
+      "Jul01-07|Dropped": 99,
+      "Jul01-07|all": 362,
+      "Jul01-07|weekend": 16,
+      "Jun23-29|Active": 123,
+      "Jun23-29|Closed": 786,
+      "Jun23-29|Dropped": 65,
+      "Jun23-29|Pipeline": 1,
+      "Jun23-29|all": 975,
+      "Jun23-29|weekend": 9,
+      "Jun30|Active": 19,
+      "Jun30|Closed": 159,
+      "Jun30|Dropped": 2928,
+      "Jun30|all": 3106,
+      "Jun30|weekend": 644,
+      "other|Active": 1206,
+      "other|Closed": 11743,
+      "other|Dropped": 1505,
+      "other|Pipeline": 6,
+      "other|all": 14460,
+      "other|weekend": 191
+    }
+  },
+  "period_rule": "calendar-year groups, not World Bank fiscal year",
+  "raw_sha256": "77826d11514e0de350d40cc956bf60961c3df4453f454ebbb381c879e7fc37b7",
+  "source_projection_sha256": "d76234679997c3e3cac7480cae62dd640a38bdff176267ad3bfd7372e3d29b5f",
+  "status_as_of": "World Bank Projects, data as of 11/30/2026 14:00:28 EST"
+}

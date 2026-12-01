@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "experiments/protection_triad_v01/audit.py",
+    "--out",
+    "/Users/ryohiga/SpiralReality/Nash-s_Cage/artifacts/protection_triad_v01/20261201_r1/shared_setup"
+  ],
+  "elapsed_seconds": 0.11179162500775419,
+  "log_sha256": "17f8826941c8fb643fac872f292e6982894c6c08736fdd781a8d996c8e0c9087",
+  "returncode": 0,
+  "stage": "shared_setup_audit"
+}

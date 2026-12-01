@@ -1,0 +1,94 @@
+{
+  "axes": {
+    "B": [
+      6,
+      10
+    ],
+    "D": [
+      3,
+      5,
+      7
+    ],
+    "L": [
+      1,
+      3
+    ],
+    "q": [
+      1,
+      3
+    ],
+    "w": [
+      1,
+      2
+    ]
+  },
+  "axis_order": [
+    "B",
+    "w",
+    "D",
+    "L",
+    "q"
+  ],
+  "claim_level": "F0_INPUT_CONTRACT_ASSAY",
+  "decision": "extra_worker_first; affordable_EDD_ID; nonpreemptive; results_at_tick_end",
+  "extra_arrival": {
+    "base": null,
+    "delayed": 6,
+    "ready": 1
+  },
+  "gpu": false,
+  "horizon": 8,
+  "initial_staffing": 2,
+  "initial_support": 1,
+  "max_memory_mib": 1024,
+  "max_output_mib": 256,
+  "max_processes": 1,
+  "max_seconds": 1800,
+  "orders": [
+    "primary",
+    "reverse"
+  ],
+  "prediction": "mean I_timing > 0 in primary order, four input-defined worlds",
+  "primary_class": "q=3 and D<6 and 4*w+q+L<=B and 4*w+q+L>D",
+  "priority": [
+    "T0",
+    "T1",
+    "T2",
+    "T3",
+    "R1",
+    "R2"
+  ],
+  "profiles": {
+    "a0_base": [
+      0,
+      "base"
+    ],
+    "a0_delayed": [
+      0,
+      "delayed"
+    ],
+    "a0_ready": [
+      0,
+      "ready"
+    ],
+    "a1_base": [
+      1,
+      "base"
+    ],
+    "a1_delayed": [
+      1,
+      "delayed"
+    ],
+    "a1_ready": [
+      1,
+      "ready"
+    ],
+    "label": [
+      0,
+      "base"
+    ]
+  },
+  "record_count": 672,
+  "study": "access_capacity_v01",
+  "world_count": 48
+}

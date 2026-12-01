@@ -1,0 +1,636 @@
+{
+  "all_valid_dates_max": "2028-10-31",
+  "all_valid_dates_min": "1947-05-09",
+  "amount": "Current World Bank Total IBRD, IDA and Grant Commitment in nominal USD units, not cash, repayments, costs, or recipient outcomes. Integer or exact decimal string, null if missing/invalid/negative. Not used to schedule.",
+  "by_calendar_year": {
+    "1990": {
+      "included": 431,
+      "missing_amount": 324,
+      "positive_amount": 107
+    },
+    "1991": {
+      "included": 423,
+      "missing_amount": 243,
+      "positive_amount": 180
+    },
+    "1992": {
+      "included": 498,
+      "missing_amount": 229,
+      "positive_amount": 268,
+      "zero_amount": 1
+    },
+    "1993": {
+      "included": 446,
+      "missing_amount": 197,
+      "positive_amount": 248,
+      "zero_amount": 1
+    },
+    "1994": {
+      "included": 467,
+      "missing_amount": 157,
+      "positive_amount": 310
+    },
+    "1995": {
+      "included": 769,
+      "missing_amount": 485,
+      "positive_amount": 283,
+      "zero_amount": 1
+    },
+    "1996": {
+      "fractional_amount": 2,
+      "included": 594,
+      "missing_amount": 271,
+      "positive_amount": 319,
+      "zero_amount": 2
+    },
+    "1997": {
+      "fractional_amount": 1,
+      "included": 649,
+      "missing_amount": 361,
+      "positive_amount": 286,
+      "zero_amount": 1
+    },
+    "1998": {
+      "fractional_amount": 1,
+      "included": 688,
+      "missing_amount": 367,
+      "positive_amount": 320
+    },
+    "1999": {
+      "fractional_amount": 15,
+      "included": 835,
+      "missing_amount": 480,
+      "positive_amount": 338,
+      "zero_amount": 2
+    },
+    "2000": {
+      "fractional_amount": 5,
+      "included": 429,
+      "missing_amount": 6,
+      "positive_amount": 413,
+      "zero_amount": 5
+    },
+    "2001": {
+      "fractional_amount": 9,
+      "included": 517,
+      "missing_amount": 8,
+      "positive_amount": 494,
+      "zero_amount": 6
+    },
+    "2002": {
+      "fractional_amount": 12,
+      "included": 519,
+      "missing_amount": 13,
+      "positive_amount": 487,
+      "zero_amount": 7
+    },
+    "2003": {
+      "fractional_amount": 22,
+      "included": 581,
+      "missing_amount": 14,
+      "positive_amount": 543,
+      "zero_amount": 2
+    },
+    "2004": {
+      "fractional_amount": 21,
+      "included": 568,
+      "missing_amount": 9,
+      "positive_amount": 536,
+      "zero_amount": 2
+    },
+    "2005": {
+      "fractional_amount": 11,
+      "included": 489,
+      "missing_amount": 2,
+      "positive_amount": 472,
+      "zero_amount": 4
+    },
+    "2006": {
+      "fractional_amount": 6,
+      "included": 515,
+      "missing_amount": 8,
+      "positive_amount": 495,
+      "zero_amount": 6
+    },
+    "2007": {
+      "fractional_amount": 8,
+      "included": 599,
+      "missing_amount": 2,
+      "positive_amount": 588,
+      "zero_amount": 1
+    },
+    "2008": {
+      "fractional_amount": 3,
+      "included": 632,
+      "missing_amount": 1,
+      "positive_amount": 622,
+      "zero_amount": 6
+    },
+    "2009": {
+      "fractional_amount": 2,
+      "included": 606,
+      "missing_amount": 4,
+      "positive_amount": 595,
+      "zero_amount": 5
+    },
+    "2010": {
+      "fractional_amount": 1,
+      "included": 703,
+      "missing_amount": 1,
+      "positive_amount": 699,
+      "zero_amount": 2
+    },
+    "2011": {
+      "fractional_amount": 1,
+      "included": 623,
+      "missing_amount": 6,
+      "positive_amount": 616
+    },
+    "2012": {
+      "included": 530,
+      "missing_amount": 4,
+      "positive_amount": 524,
+      "zero_amount": 2
+    },
+    "2013": {
+      "included": 533,
+      "missing_amount": 6,
+      "positive_amount": 526,
+      "zero_amount": 1
+    },
+    "2014": {
+      "fractional_amount": 2,
+      "included": 641,
+      "missing_amount": 11,
+      "positive_amount": 626,
+      "zero_amount": 2
+    },
+    "2015": {
+      "fractional_amount": 2,
+      "included": 520,
+      "missing_amount": 9,
+      "positive_amount": 509
+    },
+    "2016": {
+      "fractional_amount": 1,
+      "included": 481,
+      "missing_amount": 8,
+      "positive_amount": 472
+    },
+    "2017": {
+      "fractional_amount": 1,
+      "included": 579,
+      "missing_amount": 6,
+      "positive_amount": 572
+    },
+    "2018": {
+      "included": 476,
+      "missing_amount": 7,
+      "positive_amount": 468,
+      "zero_amount": 1
+    },
+    "2019": {
+      "included": 425,
+      "missing_amount": 9,
+      "positive_amount": 416
+    },
+    "2020": {
+      "included": 636,
+      "missing_amount": 7,
+      "positive_amount": 626,
+      "zero_amount": 3
+    },
+    "2021": {
+      "included": 548,
+      "positive_amount": 547,
+      "zero_amount": 1
+    },
+    "2022": {
+      "included": 515,
+      "missing_amount": 2,
+      "positive_amount": 512,
+      "zero_amount": 1
+    },
+    "2023": {
+      "included": 438,
+      "missing_amount": 3,
+      "positive_amount": 433,
+      "zero_amount": 2
+    }
+  },
+  "cohort_reported_amount_sum_usd": "1572608515156.74",
+  "cohort_status_counts": {
+    "Active": 1360,
+    "Closed": 12939,
+    "Dropped": 4597,
+    "Pipeline": 7
+  },
+  "country": "One literal source countryshortname grouping (including regional/multi-country labels); empty group becomes per-ID singleton in scheduler.",
+  "dates": "Retrospective source board date, may include scheduled and subsequently dropped projects. Not request/date of service.",
+  "exploratory_loan_effectivity": {
+    "by_board_year": {
+      "1990": {
+        "missing_date": 224,
+        "valid_pair": 207
+      },
+      "1991": {
+        "missing_date": 193,
+        "negative_lag": 1,
+        "valid_pair": 229
+      },
+      "1992": {
+        "missing_date": 247,
+        "negative_lag": 4,
+        "valid_pair": 247
+      },
+      "1993": {
+        "missing_date": 206,
+        "negative_lag": 8,
+        "valid_pair": 232
+      },
+      "1994": {
+        "missing_date": 199,
+        "negative_lag": 9,
+        "valid_pair": 259
+      },
+      "1995": {
+        "missing_date": 499,
+        "negative_lag": 7,
+        "valid_pair": 263
+      },
+      "1996": {
+        "missing_date": 294,
+        "negative_lag": 12,
+        "valid_pair": 288
+      },
+      "1997": {
+        "missing_date": 383,
+        "negative_lag": 10,
+        "valid_pair": 256
+      },
+      "1998": {
+        "missing_date": 392,
+        "negative_lag": 9,
+        "valid_pair": 287
+      },
+      "1999": {
+        "missing_date": 553,
+        "negative_lag": 9,
+        "valid_pair": 273
+      },
+      "2000": {
+        "missing_date": 146,
+        "negative_lag": 10,
+        "valid_pair": 273
+      },
+      "2001": {
+        "missing_date": 218,
+        "negative_lag": 35,
+        "valid_pair": 264
+      },
+      "2002": {
+        "missing_date": 236,
+        "negative_lag": 30,
+        "valid_pair": 253
+      },
+      "2003": {
+        "missing_date": 258,
+        "negative_lag": 27,
+        "valid_pair": 296
+      },
+      "2004": {
+        "missing_date": 164,
+        "negative_lag": 27,
+        "valid_pair": 377
+      },
+      "2005": {
+        "missing_date": 121,
+        "negative_lag": 24,
+        "valid_pair": 344
+      },
+      "2006": {
+        "missing_date": 117,
+        "negative_lag": 32,
+        "valid_pair": 366
+      },
+      "2007": {
+        "missing_date": 173,
+        "negative_lag": 26,
+        "valid_pair": 400
+      },
+      "2008": {
+        "missing_date": 169,
+        "negative_lag": 35,
+        "valid_pair": 428
+      },
+      "2009": {
+        "missing_date": 138,
+        "negative_lag": 23,
+        "valid_pair": 445
+      },
+      "2010": {
+        "missing_date": 187,
+        "negative_lag": 22,
+        "valid_pair": 494
+      },
+      "2011": {
+        "missing_date": 153,
+        "negative_lag": 20,
+        "valid_pair": 450
+      },
+      "2012": {
+        "missing_date": 150,
+        "negative_lag": 16,
+        "valid_pair": 364
+      },
+      "2013": {
+        "missing_date": 132,
+        "negative_lag": 17,
+        "valid_pair": 384
+      },
+      "2014": {
+        "missing_date": 172,
+        "negative_lag": 12,
+        "valid_pair": 457
+      },
+      "2015": {
+        "missing_date": 139,
+        "negative_lag": 5,
+        "valid_pair": 376
+      },
+      "2016": {
+        "missing_date": 138,
+        "negative_lag": 1,
+        "valid_pair": 342
+      },
+      "2017": {
+        "missing_date": 167,
+        "negative_lag": 10,
+        "valid_pair": 402
+      },
+      "2018": {
+        "missing_date": 128,
+        "negative_lag": 2,
+        "valid_pair": 346
+      },
+      "2019": {
+        "missing_date": 109,
+        "negative_lag": 6,
+        "valid_pair": 310
+      },
+      "2020": {
+        "missing_date": 170,
+        "negative_lag": 2,
+        "valid_pair": 464
+      },
+      "2021": {
+        "missing_date": 204,
+        "negative_lag": 3,
+        "valid_pair": 341
+      },
+      "2022": {
+        "missing_date": 121,
+        "negative_lag": 1,
+        "valid_pair": 393
+      },
+      "2023": {
+        "missing_date": 97,
+        "valid_pair": 341
+      }
+    },
+    "counts": {
+      "after_cutoff": 0,
+      "invalid_date": 0,
+      "missing_date": 6997,
+      "negative_lag": 455,
+      "valid_pair": 11451
+    },
+    "cutoff": "2026-12-01 inclusive",
+    "median_days": 133,
+    "note": "Descriptive, not scheduler input. Among date-cohort rows with parseable nonnegative pairs on or before cutoff. Missingness and status mix select the sample; loan effectiveness is not recipient delivery."
+  },
+  "geography_label_counts": {
+    "Afghanistan": 181,
+    "Africa": 198,
+    "Albania": 149,
+    "Algeria": 106,
+    "American Samoa": 1,
+    "Andean Countries": 4,
+    "Angola": 84,
+    "Antigua and Barbuda": 1,
+    "Aral Sea": 4,
+    "Argentina": 295,
+    "Armenia": 141,
+    "Asia": 4,
+    "Azerbaijan": 84,
+    "Bahamas, The": 2,
+    "Bahrain": 1,
+    "Bangladesh": 350,
+    "Barbados": 11,
+    "Belarus": 57,
+    "Belize": 34,
+    "Benin": 132,
+    "Bhutan": 65,
+    "Bolivia": 131,
+    "Bosnia and Herzegovina": 112,
+    "Botswana": 22,
+    "Brazil": 523,
+    "Bulgaria": 76,
+    "Burkina Faso": 160,
+    "Burundi": 112,
+    "Cabo Verde": 68,
+    "Cambodia": 118,
+    "Cameroon": 137,
+    "Caribbean": 29,
+    "Caucasus": 2,
+    "Central Africa": 6,
+    "Central African Republic": 102,
+    "Central America": 14,
+    "Central Asia": 16,
+    "Chad": 100,
+    "Chile": 94,
+    "China": 577,
+    "Colombia": 235,
+    "Comoros": 54,
+    "Congo, Democratic Republic of": 189,
+    "Congo, Republic of": 87,
+    "Costa Rica": 65,
+    "Cote d'Ivoire": 170,
+    "Croatia": 94,
+    "Cyprus": 4,
+    "Czechia": 14,
+    "Czechoslovakia": 11,
+    "DRC - Angola": 1,
+    "Djibouti": 77,
+    "Dominica": 19,
+    "Dominican Republic": 91,
+    "EU Accession Countries": 1,
+    "East Africa I": 1,
+    "East Asia and Pacific": 13,
+    "Eastern and Southern Africa": 102,
+    "Ecuador": 135,
+    "Egypt, Arab Republic of": 158,
+    "El Salvador": 69,
+    "Equatorial Guinea": 15,
+    "Eritrea": 48,
+    "Estonia": 19,
+    "Eswatini": 30,
+    "Ethiopia": 268,
+    "Europe and Central Asia": 24,
+    "Fiji": 27,
+    "Gabon": 41,
+    "Gambia, The": 78,
+    "Georgia": 122,
+    "Ghana": 240,
+    "Grenada": 29,
+    "Guatemala": 82,
+    "Guinea": 120,
+    "Guinea-Bissau": 59,
+    "Guyana": 74,
+    "Haiti": 132,
+    "Honduras": 125,
+    "Horn of Africa": 2,
+    "Hungary": 62,
+    "India": 680,
+    "Indonesia": 547,
+    "Iran, Islamic Republic of": 45,
+    "Iraq": 64,
+    "Jamaica": 90,
+    "Jordan": 141,
+    "Kazakhstan": 92,
+    "Kenya": 216,
+    "Kiribati": 32,
+    "Korea, Republic of": 44,
+    "Kosovo": 71,
+    "Kyrgyz Republic": 152,
+    "Lao People's Democratic Republic": 151,
+    "Latin America and Caribbean": 28,
+    "Latvia": 39,
+    "Lebanon": 100,
+    "Lesotho": 69,
+    "Liberia": 125,
+    "Libya": 1,
+    "Lithuania": 42,
+    "Madagascar": 193,
+    "Malawi": 158,
+    "Malaysia": 41,
+    "Maldives": 43,
+    "Mali": 140,
+    "Marshall Islands": 20,
+    "Mauritania": 105,
+    "Mauritius": 44,
+    "Mercosur": 1,
+    "Mexico": 311,
+    "Micronesia, Federated States of": 13,
+    "Middle East and North Africa": 18,
+    "Moldova": 132,
+    "Mongolia": 110,
+    "Montenegro": 33,
+    "Morocco": 227,
+    "Mozambique": 210,
+    "Multi-Regional": 6,
+    "Myanmar": 53,
+    "Namibia": 19,
+    "Nepal": 188,
+    "Nicaragua": 118,
+    "Niger": 154,
+    "Nigeria": 248,
+    "North Macedonia": 89,
+    "OECS Countries": 28,
+    "Other": 1,
+    "Pacific 1": 1,
+    "Pacific 2": 1,
+    "Pacific Islands": 25,
+    "Pakistan": 388,
+    "Palau": 2,
+    "Panama": 76,
+    "Papua New Guinea": 83,
+    "Paraguay": 72,
+    "Peru": 185,
+    "Philippines": 262,
+    "Poland": 131,
+    "Portugal": 4,
+    "Red Sea and Gulf of Aden": 1,
+    "Romania": 117,
+    "Russian Federation": 163,
+    "Rwanda": 174,
+    "Samoa": 48,
+    "Sao Tome and Principe": 60,
+    "Senegal": 166,
+    "Serbia": 97,
+    "Seychelles": 24,
+    "Sierra Leone": 160,
+    "Slovak Republic": 29,
+    "Slovenia": 16,
+    "Solomon Islands": 59,
+    "Somalia": 24,
+    "Somalia, Federal Republic of": 70,
+    "South Africa": 51,
+    "South Asia": 16,
+    "South Sudan": 56,
+    "Southern Africa": 9,
+    "Southwest Indian Ocean": 1,
+    "Sri Lanka": 178,
+    "St Maarten": 20,
+    "St. Kitts and Nevis": 7,
+    "St. Lucia": 35,
+    "St. Vincent and the Grenadines": 17,
+    "Sudan": 81,
+    "Suriname": 4,
+    "Syrian Arab Republic": 11,
+    "Tajikistan": 140,
+    "Tanzania": 233,
+    "Thailand": 122,
+    "Timor-Leste": 58,
+    "Togo": 100,
+    "Tonga": 44,
+    "Trinidad and Tobago": 37,
+    "Tunisia": 151,
+    "Turkiye": 210,
+    "Turkmenistan": 21,
+    "Tuvalu": 24,
+    "Uganda": 213,
+    "Ukraine": 162,
+    "Uruguay": 86,
+    "Uzbekistan": 105,
+    "Vanuatu": 25,
+    "Venezuela, Republica Bolivariana de": 88,
+    "Viet Nam": 304,
+    "Viet Nam, Cambodia, Laos CMU": 2,
+    "West Bank and Gaza": 172,
+    "Western Balkans": 14,
+    "Western and Central Africa": 143,
+    "World": 125,
+    "Yemen, Republic of": 211,
+    "Yugoslavia, former": 29,
+    "Zambia": 159,
+    "Zimbabwe": 79
+  },
+  "sheet": "World Bank Projects",
+  "source_columns": {
+    "boardapprovaldate": "Board Approval Date",
+    "countryshortname": "Country",
+    "curr_total_commitment": "Total IBRD, IDA and Grant Commitment",
+    "id": "Project ID",
+    "loan_effective_date": "Loan Effective Date",
+    "status": "Project Status"
+  },
+  "source_counts": {
+    "after_window": 1862,
+    "before_window": 6868,
+    "duplicate_ids": 0,
+    "fractional_amount": 126,
+    "included": 18903,
+    "invalid_amount": 0,
+    "invalid_date": 0,
+    "missing_amount": 3260,
+    "missing_date": 642,
+    "missing_geography": 0,
+    "negative_amount": 0,
+    "positive_amount": 15450,
+    "source_projects": 28275,
+    "zero_amount": 67
+  },
+  "status": "Contemporary workbook status of retained IDs only, not historical status at board date; QC only.",
+  "title": "World Bank Projects, data as of 11/30/2026 14:00:28 EST"
+}

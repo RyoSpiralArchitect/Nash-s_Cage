@@ -14,18 +14,22 @@ The catalogue distinguishes prior contributions, study limitations, what we actu
 and this project's interpretations. It includes existing institutional practices and critical
 literature, not only supporting papers. Adding sources does not advance the F0 claim level.
 
-The current [manuscript v0.5](paper/nashs_cage_rvcim_v0_5.pdf)
-integrates the completed waiting-contestability assay: a paid access package improves
-on-time completion in 212 designed worlds, worsens it in 6,370, and leaves it unchanged
-in 11,850. Its large setup cost and replacement of an existing payment route mean this
-is not a test of adding rights alone, nor an estimate of real institutional effects.
-The [source](paper/nashs_cage_rvcim_v0_5.tex),
-[revision and build record](docs/research/2026-11-10-manuscript-v05/README.ja.md),
-and [frozen results](docs/research/2026-11-10-waiting-contestability/RESULTS.ja.md)
-separate normative choices, model outcomes, and still-untested empirical hypotheses.
-Manuscripts v0.1--v0.4 and the pre-execution study design remain preserved.
-The waiting assay has a separate Linux CI replay/recount job; it is not part of
-the root `make verify` closure described below.
+The current [manuscript v0.8](paper/nashs_cage_rvcim_v0_8.pdf) adds a
+[post-conference reading of COP31](docs/research/2026-12-02-manuscript-v08/README.ja.md):
+non-adoption of a cover proposal, existing authority, finance, and actual delivery
+are distinct. It retains the [project-clock assay](docs/research/2026-12-01-portfolio-clock/RESULTS.ja.md).
+Real public project IDs and administrative dates drive a synthetic queue. Reusing
+released delivery slots can advance some cases while delaying reviews for others.
+The [follow-up audit](docs/research/2026-12-01-portfolio-clock/FOLLOWUP.ja.md)
+distinguishes recorded dates, simulated deadline transitions, and the narrower
+hypothesis about staff capacity shared between stages. It estimates neither real
+institutional effects nor actual protection of recipients.
+
+Earlier manuscripts v0.1--v0.7, theory, designs, and frozen outcomes are preserved.
+The [v0.8 source](paper/nashs_cage_rvcim_v0_8.tex) and
+[verification record](docs/research/2026-12-02-manuscript-v08/VALIDATION.ja.md) locate the
+changes. The waiting and project-clock assays have separate CI replay and recount
+jobs, in addition to the root `make verify` release checks.
 
 ## Start in one minute
 

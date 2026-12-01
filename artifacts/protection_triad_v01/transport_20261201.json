@@ -1,0 +1,13 @@
+{
+  "kind": "operator_observed_transport_receipt_not_external_attestation",
+  "date_jst": "2026-12-01",
+  "transport": "spiral push / spiral pull",
+  "source_commit": "45ca4145c398609a6911fbe011f29c9bc5936715",
+  "bundle_sha256_local_and_remote": "ff1939c8c5381b4aa70d55081d7034bfdbb6f4cd0d6c52958afe83092908a8a1",
+  "registration_sha256_local_and_remote": "0d822e64988c269a39004e7fa18329e24be25bf01ab4543a0111d13735900914",
+  "remote_repo": "/home/ryospiralarchitect/nash-cage-runs/20261201-protection-triad/repo",
+  "local_repo": "/Users/ryohiga/SpiralReality/Nash-s_Cage",
+  "artifact_subdirectory": "artifacts/protection_triad_v01/20261201_r1",
+  "old_run_modified": false,
+  "github_push": false
+}

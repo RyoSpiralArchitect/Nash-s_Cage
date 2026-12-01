@@ -1,0 +1,282 @@
+python3 tools/verify_release.py --root . --manifest RELEASE_MANIFEST.json
+OK: verified internal consistency and operational semantics for 73 committed release files; external provenance depends on the reviewed Git commit
+python3 -m py_compile simulation/__init__.py simulation/__main__.py simulation/rvcim_sim.py simulation/feasibility.py simulation/sustained.py
+python3 -m py_compile tools/verify_release.py tools/verify_reference_replay.py tools/run_feasibility.py tools/run_sustained.py tools/run_power_accounting.py
+python3 -m py_compile simulation/tests/test_rvcim_sim.py simulation/tests/test_feasibility.py simulation/tests/test_sustained.py tools/tests/test_verify_release.py tools/tests/test_feasibility_runner.py tools/tests/test_sustained_runner.py tools/tests/test_power_accounting.py
+python3 -m unittest -v simulation.tests.test_rvcim_sim
+test_non_numeric_model_offset_is_rejected (simulation.tests.test_rvcim_sim.ConfigTests.test_non_numeric_model_offset_is_rejected) ... ok
+test_override_is_recorded_in_resolved_config (simulation.tests.test_rvcim_sim.ConfigTests.test_override_is_recorded_in_resolved_config) ... ok
+test_reference_config_is_valid (simulation.tests.test_rvcim_sim.ConfigTests.test_reference_config_is_valid) ... ok
+test_unknown_configuration_key_is_rejected (simulation.tests.test_rvcim_sim.ConfigTests.test_unknown_configuration_key_is_rejected) ... ok
+test_wrong_type_override_is_rejected (simulation.tests.test_rvcim_sim.ConfigTests.test_wrong_type_override_is_rejected) ... ok
+test_deterministic_text_outputs_use_lf_bytes (simulation.tests.test_rvcim_sim.ExperimentTests.test_deterministic_text_outputs_use_lf_bytes) ... ok
+test_four_arms_share_each_episode_environment (simulation.tests.test_rvcim_sim.ExperimentTests.test_four_arms_share_each_episode_environment) ... ok
+test_overwrite_accepts_owned_output_with_stale_input_hash (simulation.tests.test_rvcim_sim.ExperimentTests.test_overwrite_accepts_owned_output_with_stale_input_hash) ... ok
+test_overwrite_refuses_forged_receipt_without_deleting_files (simulation.tests.test_rvcim_sim.ExperimentTests.test_overwrite_refuses_forged_receipt_without_deleting_files) ... ok
+test_overwrite_refuses_protected_repository_root (simulation.tests.test_rvcim_sim.ExperimentTests.test_overwrite_refuses_protected_repository_root) ... ok
+test_overwrite_refuses_unmarked_directory (simulation.tests.test_rvcim_sim.ExperimentTests.test_overwrite_refuses_unmarked_directory) ... ok
+test_overwrite_refuses_without_atomic_directory_exchange (simulation.tests.test_rvcim_sim.ExperimentTests.test_overwrite_refuses_without_atomic_directory_exchange) ... ok
+test_receipt_rejects_different_model_version (simulation.tests.test_rvcim_sim.ExperimentTests.test_receipt_rejects_different_model_version) ... ok
+test_receipt_rejects_empty_hash_map (simulation.tests.test_rvcim_sim.ExperimentTests.test_receipt_rejects_empty_hash_map) ... ok
+test_receipt_rejects_missing_required_hash (simulation.tests.test_rvcim_sim.ExperimentTests.test_receipt_rejects_missing_required_hash) ... ok
+test_receipt_rejects_output_alias_as_input (simulation.tests.test_rvcim_sim.ExperimentTests.test_receipt_rejects_output_alias_as_input) ... ok
+test_receipt_reports_malformed_input_config (simulation.tests.test_rvcim_sim.ExperimentTests.test_receipt_reports_malformed_input_config) ... ok
+test_receipt_uses_absolute_inputs_when_relpath_is_unavailable (simulation.tests.test_rvcim_sim.ExperimentTests.test_receipt_uses_absolute_inputs_when_relpath_is_unavailable) ... ok
+test_receipt_verifies_and_detects_tampering (simulation.tests.test_rvcim_sim.ExperimentTests.test_receipt_verifies_and_detects_tampering) ... ok
+test_repeated_runs_are_byte_reproducible (simulation.tests.test_rvcim_sim.ExperimentTests.test_repeated_runs_are_byte_reproducible) ... ok
+test_result_rows_are_dataclass_serializable (simulation.tests.test_rvcim_sim.ExperimentTests.test_result_rows_are_dataclass_serializable) ... ok
+test_declared_defenses_increase_across_arms (simulation.tests.test_rvcim_sim.MechanismTests.test_declared_defenses_increase_across_arms) ... ok
+test_environment_sampling_is_deterministic (simulation.tests.test_rvcim_sim.MechanismTests.test_environment_sampling_is_deterministic) ... ok
+test_full_rvcim_absorbs_more_capture_than_nominal (simulation.tests.test_rvcim_sim.MechanismTests.test_full_rvcim_absorbs_more_capture_than_nominal) ... ok
+test_negative_reserve_requests_emergency_mode (simulation.tests.test_rvcim_sim.MechanismTests.test_negative_reserve_requests_emergency_mode) ... ok
+test_pending_mode_activates_only_after_declared_delay (simulation.tests.test_rvcim_sim.MechanismTests.test_pending_mode_activates_only_after_declared_delay) ... ok
+test_requested_mode_is_not_reported_as_active_during_delay (simulation.tests.test_rvcim_sim.MechanismTests.test_requested_mode_is_not_reported_as_active_during_delay) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.100s
+
+OK
+python3 -m unittest -v simulation.tests.test_feasibility
+test_actuation_and_physical_delay_are_additive (simulation.tests.test_feasibility.ActuationAndBudgetTests.test_actuation_and_physical_delay_are_additive) ... ok
+test_actuation_delay_has_an_exact_boundary (simulation.tests.test_feasibility.ActuationAndBudgetTests.test_actuation_delay_has_an_exact_boundary) ... ok
+test_budget_shutdown_may_exceed_downward_delivery_slew_but_not_command_slew (simulation.tests.test_feasibility.ActuationAndBudgetTests.test_budget_shutdown_may_exceed_downward_delivery_slew_but_not_command_slew) ... ok
+test_costs_are_actual_delivered_outputs_and_budget_never_goes_negative (simulation.tests.test_feasibility.ActuationAndBudgetTests.test_costs_are_actual_delivered_outputs_and_budget_never_goes_negative) ... ok
+test_effect_delay_has_an_exact_boundary_and_does_not_charge_pending_targets (simulation.tests.test_feasibility.ActuationAndBudgetTests.test_effect_delay_has_an_exact_boundary_and_does_not_charge_pending_targets) ... ok
+test_every_channel_respects_capacity_and_command_slew (simulation.tests.test_feasibility.ActuationAndBudgetTests.test_every_channel_respects_capacity_and_command_slew) ... ok
+test_repeated_unchanged_requests_do_not_reset_the_due_step (simulation.tests.test_feasibility.ActuationAndBudgetTests.test_repeated_unchanged_requests_do_not_reset_the_due_step) ... ok
+test_zero_actuation_delay_activates_on_the_request_tick (simulation.tests.test_feasibility.ActuationAndBudgetTests.test_zero_actuation_delay_activates_on_the_request_tick) ... ok
+test_zero_budget_prevents_all_paid_outputs_even_after_effects_become_due (simulation.tests.test_feasibility.ActuationAndBudgetTests.test_zero_budget_prevents_all_paid_outputs_even_after_effects_become_due) ... ok
+test_zero_capacity_cannot_secretly_deliver_any_output (simulation.tests.test_feasibility.ActuationAndBudgetTests.test_zero_capacity_cannot_secretly_deliver_any_output) ... ok
+test_zero_slew_cannot_move_a_zero_initial_actuator (simulation.tests.test_feasibility.ActuationAndBudgetTests.test_zero_slew_cannot_move_a_zero_initial_actuator) ... ok
+test_experimental_config_is_separate_from_the_legacy_config (simulation.tests.test_feasibility.ConfigTests.test_experimental_config_is_separate_from_the_legacy_config) ... ok
+test_negative_delays_costs_resources_and_slew_are_rejected (simulation.tests.test_feasibility.ConfigTests.test_negative_delays_costs_resources_and_slew_are_rejected) ... ok
+test_nonfinite_configuration_values_are_rejected (simulation.tests.test_feasibility.ConfigTests.test_nonfinite_configuration_values_are_rejected) ... ok
+test_noninteger_or_boolean_step_configuration_is_rejected (simulation.tests.test_feasibility.ConfigTests.test_noninteger_or_boolean_step_configuration_is_rejected) ... ok
+test_release_requires_at_least_one_valid_observation (simulation.tests.test_feasibility.ConfigTests.test_release_requires_at_least_one_valid_observation) ... ok
+test_unknown_configuration_key_is_rejected (simulation.tests.test_feasibility.ConfigTests.test_unknown_configuration_key_is_rejected) ... ok
+test_hysteresis_can_release_directly_to_normal_after_three_normal_samples (simulation.tests.test_feasibility.EvidenceAndReleaseTests.test_hysteresis_can_release_directly_to_normal_after_three_normal_samples) ... ok
+test_hysteresis_cannot_borrow_precaution_evidence_for_normal_release (simulation.tests.test_feasibility.EvidenceAndReleaseTests.test_hysteresis_cannot_borrow_precaution_evidence_for_normal_release) ... ok
+test_hysteresis_emergency_releases_to_precaution_on_third_qualified_sample (simulation.tests.test_feasibility.EvidenceAndReleaseTests.test_hysteresis_emergency_releases_to_precaution_on_third_qualified_sample) ... ok
+test_hysteresis_missing_or_replayed_evidence_resets_both_target_counters (simulation.tests.test_feasibility.EvidenceAndReleaseTests.test_hysteresis_missing_or_replayed_evidence_resets_both_target_counters) ... ok
+test_hysteresis_normal_deadband_does_not_trap_authorized_emergency (simulation.tests.test_feasibility.EvidenceAndReleaseTests.test_hysteresis_normal_deadband_does_not_trap_authorized_emergency) ... ok
+test_hysteresis_preserves_normal_evidence_across_precaution_release (simulation.tests.test_feasibility.EvidenceAndReleaseTests.test_hysteresis_preserves_normal_evidence_across_precaution_release) ... ok
+test_missing_evidence_resets_release_streak (simulation.tests.test_feasibility.EvidenceAndReleaseTests.test_missing_evidence_resets_release_streak) ... ok
+test_missing_nonfinite_and_stale_evidence_cannot_escalate (simulation.tests.test_feasibility.EvidenceAndReleaseTests.test_missing_nonfinite_and_stale_evidence_cannot_escalate) ... ok
+test_observation_at_maximum_age_is_still_usable (simulation.tests.test_feasibility.EvidenceAndReleaseTests.test_observation_at_maximum_age_is_still_usable) ... ok
+test_plain_threshold_can_release_without_a_reserve_certificate (simulation.tests.test_feasibility.EvidenceAndReleaseTests.test_plain_threshold_can_release_without_a_reserve_certificate) ... ok
+test_replaying_a_still_fresh_sample_cannot_advance_release (simulation.tests.test_feasibility.EvidenceAndReleaseTests.test_replaying_a_still_fresh_sample_cannot_advance_release) ... ok
+test_reserve_release_occurs_on_exact_configured_consecutive_observation (simulation.tests.test_feasibility.EvidenceAndReleaseTests.test_reserve_release_occurs_on_exact_configured_consecutive_observation) ... ok
+test_threshold_hysteresis_does_not_release_inside_its_pressure_deadband (simulation.tests.test_feasibility.EvidenceAndReleaseTests.test_threshold_hysteresis_does_not_release_inside_its_pressure_deadband) ... ok
+test_threshold_hysteresis_uses_pressure_margin_not_reserve_release (simulation.tests.test_feasibility.EvidenceAndReleaseTests.test_threshold_hysteresis_uses_pressure_margin_not_reserve_release) ... ok
+test_unattainable_response_is_unknown_not_a_positive_reserve (simulation.tests.test_feasibility.EvidenceAndReleaseTests.test_unattainable_response_is_unknown_not_a_positive_reserve) ... ok
+test_uncertainty_stress_is_visible_as_perpetual_precaution (simulation.tests.test_feasibility.EvidenceAndReleaseTests.test_uncertainty_stress_is_visible_as_perpetual_precaution) ... ok
+test_controller_api_has_only_explicit_public_inputs (simulation.tests.test_feasibility.InformationBoundaryTests.test_controller_api_has_only_explicit_public_inputs) ... ok
+test_controller_never_calls_legacy_truth_evaluators (simulation.tests.test_feasibility.InformationBoundaryTests.test_controller_never_calls_legacy_truth_evaluators) ... ok
+test_identical_public_history_produces_identical_decisions (simulation.tests.test_feasibility.InformationBoundaryTests.test_identical_public_history_produces_identical_decisions) ... ok
+test_mode_label_without_delivery_cannot_change_actor_or_social_outputs (simulation.tests.test_feasibility.InformationBoundaryTests.test_mode_label_without_delivery_cannot_change_actor_or_social_outputs) ... ok
+test_each_trigger_reproduces_its_episode_and_trace (simulation.tests.test_feasibility.ReproducibilityTests.test_each_trigger_reproduces_its_episode_and_trace) ... ok
+test_environment_sampling_is_deterministic (simulation.tests.test_feasibility.ReproducibilityTests.test_environment_sampling_is_deterministic) ... ok
+test_episode_budget_ledger_matches_every_actual_paid_output (simulation.tests.test_feasibility.ReproducibilityTests.test_episode_budget_ledger_matches_every_actual_paid_output) ... ok
+test_far_hidden_boundaries_leave_the_entire_public_trace_unchanged (simulation.tests.test_feasibility.ReproducibilityTests.test_far_hidden_boundaries_leave_the_entire_public_trace_unchanged) ... ok
+test_hidden_boundary_cannot_change_public_feedback_before_physical_crossing (simulation.tests.test_feasibility.ReproducibilityTests.test_hidden_boundary_cannot_change_public_feedback_before_physical_crossing) ... ok
+test_physical_delay_defers_real_pressure_change_not_only_the_reserve_estimate (simulation.tests.test_feasibility.ReproducibilityTests.test_physical_delay_defers_real_pressure_change_not_only_the_reserve_estimate) ... ok
+test_zero_capacity_and_zero_budget_never_count_a_paid_emergency_effect (simulation.tests.test_feasibility.ReproducibilityTests.test_zero_capacity_and_zero_budget_never_count_a_paid_emergency_effect) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 0.057s
+
+OK
+python3 -m unittest -v simulation.tests.test_sustained
+test_boolean_and_string_numeric_values_are_not_accepted (simulation.tests.test_sustained.ConfigContractTests.test_boolean_and_string_numeric_values_are_not_accepted) ... ok
+test_braking_threshold_cannot_admit_positive_final_drift (simulation.tests.test_sustained.ConfigContractTests.test_braking_threshold_cannot_admit_positive_final_drift) ... ok
+test_braking_window_cannot_exceed_projection_horizon (simulation.tests.test_sustained.ConfigContractTests.test_braking_window_cannot_exceed_projection_horizon) ... ok
+test_corrupt_numeric_history_holds_prior_authorization (simulation.tests.test_sustained.ConfigContractTests.test_corrupt_numeric_history_holds_prior_authorization) ... ok
+test_direct_projection_rejects_corrupt_numeric_history (simulation.tests.test_sustained.ConfigContractTests.test_direct_projection_rejects_corrupt_numeric_history) ... ok
+test_finite_inputs_cannot_overflow_into_passing_projection (simulation.tests.test_sustained.ConfigContractTests.test_finite_inputs_cannot_overflow_into_passing_projection) ... ok
+test_horizon_fields_require_real_positive_integers (simulation.tests.test_sustained.ConfigContractTests.test_horizon_fields_require_real_positive_integers) ... ok
+test_malformed_history_counters_and_timestamps_are_rejected (simulation.tests.test_sustained.ConfigContractTests.test_malformed_history_counters_and_timestamps_are_rejected) ... ok
+test_nonfinite_and_negative_assumptions_are_rejected (simulation.tests.test_sustained.ConfigContractTests.test_nonfinite_and_negative_assumptions_are_rejected) ... ok
+test_policy_gain_bounds_must_form_an_interval (simulation.tests.test_sustained.ConfigContractTests.test_policy_gain_bounds_must_form_an_interval) ... ok
+test_resolved_configuration_is_separate_and_strict (simulation.tests.test_sustained.ConfigContractTests.test_resolved_configuration_is_separate_and_strict) ... ok
+test_unknown_and_missing_keys_are_rejected (simulation.tests.test_sustained.ConfigContractTests.test_unknown_and_missing_keys_are_rejected) ... ok
+test_decision_exposes_only_the_first_receding_horizon_request (simulation.tests.test_sustained.DecisionContractTests.test_decision_exposes_only_the_first_receding_horizon_request) ... ok
+test_lowest_passing_plan_at_or_above_base_reserve_is_selected (simulation.tests.test_sustained.DecisionContractTests.test_lowest_passing_plan_at_or_above_base_reserve_is_selected) ... ok
+test_missing_stale_and_replayed_evidence_hold_without_projection (simulation.tests.test_sustained.DecisionContractTests.test_missing_stale_and_replayed_evidence_hold_without_projection) ... ok
+test_no_candidate_uses_emergency_only_as_a_loss_limiting_request (simulation.tests.test_sustained.DecisionContractTests.test_no_candidate_uses_emergency_only_as_a_loss_limiting_request) ... ok
+test_status_vocabulary_never_claims_physical_infeasibility (simulation.tests.test_sustained.DecisionContractTests.test_status_vocabulary_never_claims_physical_infeasibility) ... ok
+test_far_hidden_boundaries_cannot_change_the_public_episode_trace (simulation.tests.test_sustained.EpisodeBoundaryTests.test_far_hidden_boundaries_cannot_change_the_public_episode_trace) ... ok
+test_forecast_error_is_diagnostic_only_not_controller_memory (simulation.tests.test_sustained.EpisodeBoundaryTests.test_forecast_error_is_diagnostic_only_not_controller_memory) ... ok
+test_no_candidate_reason_counts_match_the_visible_emergency_projection (simulation.tests.test_sustained.EpisodeBoundaryTests.test_no_candidate_reason_counts_match_the_visible_emergency_projection) ... ok
+test_paired_episode_replay_is_deterministic (simulation.tests.test_sustained.EpisodeBoundaryTests.test_paired_episode_replay_is_deterministic) ... ok
+test_asymmetric_capacities_are_checked_against_the_matching_channel (simulation.tests.test_sustained.InformationBoundaryTests.test_asymmetric_capacities_are_checked_against_the_matching_channel) ... ok
+test_full_pending_effect_queue_changes_the_projected_delivery (simulation.tests.test_sustained.InformationBoundaryTests.test_full_pending_effect_queue_changes_the_projected_delivery) ... ok
+test_full_pending_transition_changes_projection_and_is_not_postponed (simulation.tests.test_sustained.InformationBoundaryTests.test_full_pending_transition_changes_projection_and_is_not_postponed) ... ok
+test_identical_public_inputs_give_identical_projection_and_decision (simulation.tests.test_sustained.InformationBoundaryTests.test_identical_public_inputs_give_identical_projection_and_decision) ... ok
+test_projection_and_decision_never_call_truth_helpers (simulation.tests.test_sustained.InformationBoundaryTests.test_projection_and_decision_never_call_truth_helpers) ... ok
+test_public_projection_and_decision_signatures_are_exact (simulation.tests.test_sustained.InformationBoundaryTests.test_public_projection_and_decision_signatures_are_exact) ... ok
+test_more_budget_cannot_hurt_an_otherwise_identical_projection (simulation.tests.test_sustained.MonotonicFixtureTests.test_more_budget_cannot_hurt_an_otherwise_identical_projection) ... ok
+test_stronger_mode_cannot_worsen_pressure_in_an_isolated_fixture (simulation.tests.test_sustained.MonotonicFixtureTests.test_stronger_mode_cannot_worsen_pressure_in_an_isolated_fixture) ... ok
+test_a_plan_whose_effect_arrives_only_after_the_horizon_cannot_pass (simulation.tests.test_sustained.ProjectionArithmeticTests.test_a_plan_whose_effect_arrives_only_after_the_horizon_cannot_pass) ... ok
+test_boundary_condition_is_strict_not_nonstrict (simulation.tests.test_sustained.ProjectionArithmeticTests.test_boundary_condition_is_strict_not_nonstrict) ... ok
+test_candidate_requires_the_complete_final_braking_window (simulation.tests.test_sustained.ProjectionArithmeticTests.test_candidate_requires_the_complete_final_braking_window) ... ok
+test_controlled_trend_is_reconstructed_without_double_counting (simulation.tests.test_sustained.ProjectionArithmeticTests.test_controlled_trend_is_reconstructed_without_double_counting) ... ok
+test_terminal_budget_threshold_is_inclusive (simulation.tests.test_sustained.ProjectionArithmeticTests.test_terminal_budget_threshold_is_inclusive) ... ok
+test_zero_budget_and_zero_capacity_have_no_paid_projected_effects (simulation.tests.test_sustained.ProjectionArithmeticTests.test_zero_budget_and_zero_capacity_have_no_paid_projected_effects) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.295s
+
+OK
+python3 -m unittest -v tools.tests.test_verify_release
+test_auto_discovered_test_recipe_fails_even_with_updated_hash (tools.tests.test_verify_release.ReleaseVerificationTests.test_auto_discovered_test_recipe_fails_even_with_updated_hash) ... ok
+test_changed_file_role_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_changed_file_role_fails) ... ok
+test_changed_manuscript_provenance_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_changed_manuscript_provenance_fails) ... ok
+test_changed_reference_command_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_changed_reference_command_fails) ... ok
+test_checkout_policy_semantics_fail_even_with_updated_hash (tools.tests.test_verify_release.ReleaseVerificationTests.test_checkout_policy_semantics_fail_even_with_updated_hash) ... ok
+test_committed_release_verifies (tools.tests.test_verify_release.ReleaseVerificationTests.test_committed_release_verifies) ... ok
+test_crlf_checkout_fails_even_with_updated_hash (tools.tests.test_verify_release.ReleaseVerificationTests.test_crlf_checkout_fails_even_with_updated_hash) ... ok
+test_each_empirical_file_is_required (tools.tests.test_verify_release.ReleaseVerificationTests.test_each_empirical_file_is_required) ... ok
+test_each_research_manuscript_file_is_required (tools.tests.test_verify_release.ReleaseVerificationTests.test_each_research_manuscript_file_is_required) ... ok
+test_each_research_manuscript_hash_is_checked (tools.tests.test_verify_release.ReleaseVerificationTests.test_each_research_manuscript_hash_is_checked) ... ok
+test_each_research_manuscript_manifest_record_is_required (tools.tests.test_verify_release.ReleaseVerificationTests.test_each_research_manuscript_manifest_record_is_required) ... ok
+test_each_sustained_file_removal_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_each_sustained_file_removal_fails) ... ok
+test_each_sustained_manifest_record_removal_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_each_sustained_manifest_record_removal_fails) ... ok
+test_each_windows_native_command_is_required (tools.tests.test_verify_release.ReleaseVerificationTests.test_each_windows_native_command_is_required) ... ok
+test_each_windows_native_exit_check_is_required (tools.tests.test_verify_release.ReleaseVerificationTests.test_each_windows_native_exit_check_is_required) ... ok
+test_empirical_make_safety_and_verify_dependencies (tools.tests.test_verify_release.ReleaseVerificationTests.test_empirical_make_safety_and_verify_dependencies) ... ok
+test_feasibility_cannot_target_committed_fixture_or_overwrite (tools.tests.test_verify_release.ReleaseVerificationTests.test_feasibility_cannot_target_committed_fixture_or_overwrite) ... ok
+test_manifest_symlink_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_manifest_symlink_fails) ... ok
+test_manuscript_make_targets_and_output_destination_are_checked (tools.tests.test_verify_release.ReleaseVerificationTests.test_manuscript_make_targets_and_output_destination_are_checked) ... ok
+test_missing_executable_closure_record_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_missing_executable_closure_record_fails) ... ok
+test_missing_experimental_file_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_missing_experimental_file_fails) ... ok
+test_missing_experimental_manifest_record_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_missing_experimental_manifest_record_fails) ... ok
+test_missing_experimental_verify_dependency_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_missing_experimental_verify_dependency_fails) ... ok
+test_missing_external_trust_model_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_missing_external_trust_model_fails) ... ok
+test_missing_file_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_missing_file_fails) ... ok
+test_missing_sustained_verify_dependency_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_missing_sustained_verify_dependency_fails) ... ok
+test_missing_windows_experimental_replay_is_rejected (tools.tests.test_verify_release.ReleaseVerificationTests.test_missing_windows_experimental_replay_is_rejected) ... ok
+test_missing_windows_sustained_replay_is_rejected (tools.tests.test_verify_release.ReleaseVerificationTests.test_missing_windows_sustained_replay_is_rejected) ... ok
+test_modified_file_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_modified_file_fails) ... ok
+test_normal_experiment_cannot_target_committed_fixture (tools.tests.test_verify_release.ReleaseVerificationTests.test_normal_experiment_cannot_target_committed_fixture) ... ok
+test_reference_replay_rejects_symlink_input (tools.tests.test_verify_release.ReleaseVerificationTests.test_reference_replay_rejects_symlink_input) ... ok
+test_release_closure_has_exactly_seventy_three_records (tools.tests.test_verify_release.ReleaseVerificationTests.test_release_closure_has_exactly_seventy_three_records) ... ok
+test_removed_windows_exit_check_fails_even_with_updated_hash (tools.tests.test_verify_release.ReleaseVerificationTests.test_removed_windows_exit_check_fails_even_with_updated_hash) ... ok
+test_stronger_claim_level_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_stronger_claim_level_fails) ... ok
+test_sustained_cannot_target_committed_fixture_or_overwrite (tools.tests.test_verify_release.ReleaseVerificationTests.test_sustained_cannot_target_committed_fixture_or_overwrite) ... ok
+test_symlink_directory_component_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_symlink_directory_component_fails) ... ok
+test_symlink_file_fails_even_when_bytes_match (tools.tests.test_verify_release.ReleaseVerificationTests.test_symlink_file_fails_even_when_bytes_match) ... ok
+test_unexpected_manifest_record_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_unexpected_manifest_record_fails) ... ok
+test_unmanifested_executable_surface_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_unmanifested_executable_surface_fails) ... ok
+test_unmanifested_feasibility_test_fails (tools.tests.test_verify_release.ReleaseVerificationTests.test_unmanifested_feasibility_test_fails) ... ok
+test_write_enabled_workflow_fails_even_with_updated_hash (tools.tests.test_verify_release.ReleaseVerificationTests.test_write_enabled_workflow_fails_even_with_updated_hash) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 2.768s
+
+OK
+python3 -m unittest -v tools.tests.test_feasibility_runner
+test_existing_directory_is_never_overwritten_even_when_empty (tools.tests.test_feasibility_runner.BundleTests.test_existing_directory_is_never_overwritten_even_when_empty) ... ok
+test_incomplete_bundle_rejected_before_creating_directory (tools.tests.test_feasibility_runner.BundleTests.test_incomplete_bundle_rejected_before_creating_directory) ... ok
+test_input_change_during_computation_refused (tools.tests.test_feasibility_runner.BundleTests.test_input_change_during_computation_refused) ... ok
+test_input_symlink_component_is_rejected (tools.tests.test_feasibility_runner.BundleTests.test_input_symlink_component_is_rejected) ... ok
+test_loaded_code_identity_must_match_disk (tools.tests.test_feasibility_runner.BundleTests.test_loaded_code_identity_must_match_disk) ... ok
+test_missing_extra_or_tampered_output_rejected (tools.tests.test_feasibility_runner.BundleTests.test_missing_extra_or_tampered_output_rejected) ... ok
+test_receipt_and_replay_accept_unchanged_bundle (tools.tests.test_feasibility_runner.BundleTests.test_receipt_and_replay_accept_unchanged_bundle) ... ok
+test_receipt_cannot_upgrade_claim_or_omit_input_hash (tools.tests.test_feasibility_runner.BundleTests.test_receipt_cannot_upgrade_claim_or_omit_input_hash) ... ok
+test_rehashing_fabricated_result_is_not_replay_evidence (tools.tests.test_feasibility_runner.BundleTests.test_rehashing_fabricated_result_is_not_replay_evidence) ... ok
+test_symlink_directory_or_file_rejected (tools.tests.test_feasibility_runner.BundleTests.test_symlink_directory_or_file_rejected) ... ok
+test_committed_plan_valid_and_contains_all_stresses (tools.tests.test_feasibility_runner.PlanTests.test_committed_plan_valid_and_contains_all_stresses) ... ok
+test_counts_reject_bool_zero_negative_and_fraction (tools.tests.test_feasibility_runner.PlanTests.test_counts_reject_bool_zero_negative_and_fraction) ... ok
+test_environment_transform_preserves_every_undeclared_draw (tools.tests.test_feasibility_runner.PlanTests.test_environment_transform_preserves_every_undeclared_draw) ... ok
+test_invalid_scenario_config_rejected_before_running (tools.tests.test_feasibility_runner.PlanTests.test_invalid_scenario_config_rejected_before_running) ... ok
+test_missing_controller_or_duplicate_seed_rejected (tools.tests.test_feasibility_runner.PlanTests.test_missing_controller_or_duplicate_seed_rejected) ... ok
+test_scenario_override_names_and_environment_values_checked (tools.tests.test_feasibility_runner.PlanTests.test_scenario_override_names_and_environment_values_checked) ... ok
+test_unknown_or_missing_plan_keys_rejected (tools.tests.test_feasibility_runner.PlanTests.test_unknown_or_missing_plan_keys_rejected) ... ok
+test_csv_and_json_reject_nonfinite_numbers (tools.tests.test_feasibility_runner.SerializationTests.test_csv_and_json_reject_nonfinite_numbers) ... ok
+test_csv_is_stable_lf_and_preserves_unknown_as_empty (tools.tests.test_feasibility_runner.SerializationTests.test_csv_is_stable_lf_and_preserves_unknown_as_empty) ... ok
+test_declared_numeric_encoding_removes_runtime_last_bit_variation (tools.tests.test_feasibility_runner.SerializationTests.test_declared_numeric_encoding_removes_runtime_last_bit_variation) ... ok
+test_tiny_experiment_replays_identically_and_pairs_all_controllers (tools.tests.test_feasibility_runner.SerializationTests.test_tiny_experiment_replays_identically_and_pairs_all_controllers) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.052s
+
+OK
+python3 -m unittest -v tools.tests.test_sustained_runner
+test_existing_output_is_never_overwritten (tools.tests.test_sustained_runner.BundleTests.test_existing_output_is_never_overwritten) ... ok
+test_incomplete_bundle_is_rejected_before_directory_creation (tools.tests.test_sustained_runner.BundleTests.test_incomplete_bundle_is_rejected_before_directory_creation) ... ok
+test_input_change_during_computation_is_refused (tools.tests.test_sustained_runner.BundleTests.test_input_change_during_computation_is_refused) ... ok
+test_input_symlink_component_is_rejected (tools.tests.test_sustained_runner.BundleTests.test_input_symlink_component_is_rejected) ... ok
+test_loaded_code_identity_must_match_disk (tools.tests.test_sustained_runner.BundleTests.test_loaded_code_identity_must_match_disk) ... ok
+test_missing_extra_tampered_and_symlink_outputs_are_rejected (tools.tests.test_sustained_runner.BundleTests.test_missing_extra_tampered_and_symlink_outputs_are_rejected) ... ok
+test_receipt_and_replay_accept_unchanged_bundle (tools.tests.test_sustained_runner.BundleTests.test_receipt_and_replay_accept_unchanged_bundle) ... ok
+test_receipt_cannot_upgrade_claim_or_omit_input_identity (tools.tests.test_sustained_runner.BundleTests.test_receipt_cannot_upgrade_claim_or_omit_input_identity) ... ok
+test_rehashed_fabrication_fails_deterministic_replay (tools.tests.test_sustained_runner.BundleTests.test_rehashed_fabrication_fails_deterministic_replay) ... ok
+test_symlink_output_directory_is_rejected_for_run_and_verify (tools.tests.test_sustained_runner.BundleTests.test_symlink_output_directory_is_rejected_for_run_and_verify) ... ok
+test_committed_plan_is_fixed_and_contains_both_cohorts (tools.tests.test_sustained_runner.PlanTests.test_committed_plan_is_fixed_and_contains_both_cohorts) ... ok
+test_controller_order_counts_and_unique_phase_seeds_are_enforced (tools.tests.test_sustained_runner.PlanTests.test_controller_order_counts_and_unique_phase_seeds_are_enforced) ... ok
+test_environment_transform_changes_only_declared_fields (tools.tests.test_sustained_runner.PlanTests.test_environment_transform_changes_only_declared_fields) ... ok
+test_frozen_v02_v03_and_fixture_identities_are_checked (tools.tests.test_sustained_runner.PlanTests.test_frozen_v02_v03_and_fixture_identities_are_checked) ... ok
+test_invalid_feasibility_or_sustained_configuration_is_rejected_before_run (tools.tests.test_sustained_runner.PlanTests.test_invalid_feasibility_or_sustained_configuration_is_rejected_before_run) ... ok
+test_prior_failure_case_shape_comparator_reference_and_uniqueness_are_strict (tools.tests.test_sustained_runner.PlanTests.test_prior_failure_case_shape_comparator_reference_and_uniqueness_are_strict) ... ok
+test_scenario_shape_override_names_and_values_are_strict (tools.tests.test_sustained_runner.PlanTests.test_scenario_shape_override_names_and_values_are_strict) ... ok
+test_unknown_or_missing_top_level_fields_are_rejected (tools.tests.test_sustained_runner.PlanTests.test_unknown_or_missing_top_level_fields_are_rejected) ... ok
+test_every_fixed_regression_case_has_all_four_controllers_and_relation_record (tools.tests.test_sustained_runner.SerializationAndComputationTests.test_every_fixed_regression_case_has_all_four_controllers_and_relation_record) ... ok
+test_numeric_export_is_canonical_and_nonfinite_is_rejected (tools.tests.test_sustained_runner.SerializationAndComputationTests.test_numeric_export_is_canonical_and_nonfinite_is_rejected) ... ok
+test_tiny_run_is_deterministic_paired_and_keeps_cohorts_separate (tools.tests.test_sustained_runner.SerializationAndComputationTests.test_tiny_run_is_deterministic_paired_and_keeps_cohorts_separate) ... ok
+test_trace_is_primary_sustained_only (tools.tests.test_sustained_runner.SerializationAndComputationTests.test_trace_is_primary_sustained_only) ... ok
+test_v03_rows_have_explicit_missing_v04_metrics (tools.tests.test_sustained_runner.SerializationAndComputationTests.test_v03_rows_have_explicit_missing_v04_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 2.320s
+
+OK
+python3 -m unittest -v tools.tests.test_power_accounting
+test_all_unknown_coefficients_remain_unknown (tools.tests.test_power_accounting.PowerAccountingTests.test_all_unknown_coefficients_remain_unknown) ... ok
+test_diesel_residual_is_not_silently_repaired (tools.tests.test_power_accounting.PowerAccountingTests.test_diesel_residual_is_not_silently_repaired) ... ok
+test_every_output_tamper_and_missing_file_rejected (tools.tests.test_power_accounting.PowerAccountingTests.test_every_output_tamper_and_missing_file_rejected) ... ok
+test_excel_phonetic_guides_are_not_cell_text (tools.tests.test_power_accounting.PowerAccountingTests.test_excel_phonetic_guides_are_not_cell_text) ... ok
+test_extra_output_rejected (tools.tests.test_power_accounting.PowerAccountingTests.test_extra_output_rejected) ... ok
+test_full_denominator_and_failures_are_retained (tools.tests.test_power_accounting.PowerAccountingTests.test_full_denominator_and_failures_are_retained) ... ok
+test_input_change_during_computation_is_rejected (tools.tests.test_power_accounting.PowerAccountingTests.test_input_change_during_computation_is_rejected) ... ok
+test_invalid_numeric_inputs_and_wrong_sign_rejected (tools.tests.test_power_accounting.PowerAccountingTests.test_invalid_numeric_inputs_and_wrong_sign_rejected) ... ok
+test_loaded_source_change_is_rejected (tools.tests.test_power_accounting.PowerAccountingTests.test_loaded_source_change_is_rejected) ... ok
+test_missing_and_changed_raw_source_rejected (tools.tests.test_power_accounting.PowerAccountingTests.test_missing_and_changed_raw_source_rejected) ... ok
+test_missing_duplicate_and_reordered_fuel_rows_rejected (tools.tests.test_power_accounting.PowerAccountingTests.test_missing_duplicate_and_reordered_fuel_rows_rejected) ... ok
+test_no_aggregate_coefficient_inheritance (tools.tests.test_power_accounting.PowerAccountingTests.test_no_aggregate_coefficient_inheritance) ... ok
+test_oil_coal_lng_one_tj_is_carbon_not_electricity (tools.tests.test_power_accounting.PowerAccountingTests.test_oil_coal_lng_one_tj_is_carbon_not_electricity) ... ok
+test_output_replays_and_is_new_only (tools.tests.test_power_accounting.PowerAccountingTests.test_output_replays_and_is_new_only) ... ok
+test_parent_totals_are_coverage_not_double_counted (tools.tests.test_power_accounting.PowerAccountingTests.test_parent_totals_are_coverage_not_double_counted) ... ok
+test_rich_text_runs_are_preserved (tools.tests.test_power_accounting.PowerAccountingTests.test_rich_text_runs_are_preserved) ... ok
+test_rounding_is_explicit_and_normalizes_negative_zero (tools.tests.test_power_accounting.PowerAccountingTests.test_rounding_is_explicit_and_normalizes_negative_zero) ... ok
+test_symlink_output_parent_rejected (tools.tests.test_power_accounting.PowerAccountingTests.test_symlink_output_parent_rejected) ... ok
+test_wrong_diesel_diagnostic_locator_rejected (tools.tests.test_power_accounting.PowerAccountingTests.test_wrong_diesel_diagnostic_locator_rejected) ... ok
+test_wrong_fuel_or_locator_rejected (tools.tests.test_power_accounting.PowerAccountingTests.test_wrong_fuel_or_locator_rejected) ... ok
+test_wrong_scope_units_basis_or_source_rejected (tools.tests.test_power_accounting.PowerAccountingTests.test_wrong_scope_units_basis_or_source_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.021s
+
+OK
+python3 -m simulation smoke --config "simulation/configs/minimal.json" --episodes 4 --seed 101 --out .tmp/smoke
+Nash's Cage / RVCIM executable reference model (F0)
+arm              R_irr  min_CR   capture_abs  justice  defect  FN   
+---------------  -----  -------  -----------  -------  ------  -----
+weak_coupling    1.000  -16.199  0.212        0.241    0.750   0.764
+nominal_trigger  1.000  -17.370  0.387        0.140    0.673   0.042
+robust_reserve   1.000  -11.581  0.701        0.358    0.408   0.000
+full_rvcim       0.500  4.511    0.776        0.505    0.362   0.000
+
+model_version: 0.2.0
+outputs: .tmp/smoke
+python3 -m simulation verify --receipt .tmp/smoke/receipt.json
+OK: verified .tmp/smoke/receipt.json
+python3 -m simulation verify --receipt artifacts/reference_run/receipt.json
+OK: verified artifacts/reference_run/receipt.json
+python3 tools/verify_reference_replay.py --root . --reference-dir artifacts/reference_run
+OK: replayed and byte-compared 5 reference outputs
+python3 tools/run_feasibility.py verify --out artifacts/feasibility_v03 --replay
+OK: feasibility bundle verified and replayed byte-for-byte
+python3 tools/run_sustained.py verify --out artifacts/sustained_v04 --replay
+OK: sustained bundle verified and replayed byte-for-byte
+python3 tools/run_power_accounting.py verify --out artifacts/power_jp_fy2024 --replay
+PASS: verify; accounting only; action/resource/service remain unverified

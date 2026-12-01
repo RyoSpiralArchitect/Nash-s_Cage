@@ -1,0 +1,2412 @@
+{
+  "claim": "F0_UNCALIBRATED_FINITE_INPUT_CONTRACTS",
+  "contrasts": {
+    "primary:01-00": {
+      "first_gain_other_loss": "w0436",
+      "metrics": {
+        "approved_unserved": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "continuation_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_met": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "held_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 2,
+            "before": 0,
+            "world_id": "w0400"
+          },
+          "increased": 432,
+          "tied": 2484
+        },
+        "other_on_time": {
+          "decreased": 684,
+          "first_decrease": {
+            "after": 0,
+            "before": 1,
+            "world_id": "w0436"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2232
+        },
+        "remaining_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 4,
+            "before": 2,
+            "world_id": "w0616"
+          },
+          "increased": 168,
+          "tied": 2748
+        },
+        "review_decisions": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "review_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "service_units": {
+          "decreased": 168,
+          "first_decrease": {
+            "after": 0,
+            "before": 2,
+            "world_id": "w0616"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2748
+        },
+        "setup_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "spent_units": {
+          "decreased": 168,
+          "first_decrease": {
+            "after": 1,
+            "before": 3,
+            "world_id": "w0616"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2748
+        },
+        "staffing_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "support_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_late": {
+          "decreased": 32,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0436"
+          },
+          "first_increase": {
+            "after": 3,
+            "before": 2,
+            "world_id": "w0472"
+          },
+          "increased": 102,
+          "tied": 2782
+        },
+        "target_on_time": {
+          "decreased": 40,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0484"
+          },
+          "first_increase": {
+            "after": 2,
+            "before": 1,
+            "world_id": "w0436"
+          },
+          "increased": 254,
+          "tied": 2622
+        },
+        "target_unserved": {
+          "decreased": 288,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0472"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2628
+        },
+        "target_unsubmitted": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_wait_ticks": {
+          "decreased": 372,
+          "first_decrease": {
+            "after": 16,
+            "before": 19,
+            "world_id": "w0436"
+          },
+          "first_increase": {
+            "after": 26,
+            "before": 25,
+            "world_id": "w0472"
+          },
+          "increased": 84,
+          "tied": 2460
+        },
+        "unreleased_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "work_ticks": {
+          "decreased": 168,
+          "first_decrease": {
+            "after": 0,
+            "before": 2,
+            "world_id": "w0616"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2748
+        }
+      },
+      "pairs": 2916,
+      "target_gain_no_other_loss": 0,
+      "target_gain_other_loss": 254
+    },
+    "primary:10-00": {
+      "first_gain_other_loss": "w0040",
+      "metrics": {
+        "approved_unserved": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "continuation_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_met": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "held_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "other_on_time": {
+          "decreased": 762,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0040"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2154
+        },
+        "remaining_units": {
+          "decreased": 666,
+          "first_decrease": {
+            "after": 0,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2250
+        },
+        "review_decisions": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "review_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "service_units": {
+          "decreased": 558,
+          "first_decrease": {
+            "after": 3,
+            "before": 4,
+            "world_id": "w0325"
+          },
+          "first_increase": {
+            "after": 4,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "increased": 432,
+          "tied": 1926
+        },
+        "setup_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 1,
+            "before": 0,
+            "world_id": "w0325"
+          },
+          "increased": 972,
+          "tied": 1944
+        },
+        "spent_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 5,
+            "before": 3,
+            "world_id": "w0076"
+          },
+          "increased": 666,
+          "tied": 2250
+        },
+        "staffing_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "support_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_late": {
+          "decreased": 187,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0040"
+          },
+          "first_increase": {
+            "after": 1,
+            "before": 0,
+            "world_id": "w0080"
+          },
+          "increased": 99,
+          "tied": 2630
+        },
+        "target_on_time": {
+          "decreased": 223,
+          "first_decrease": {
+            "after": 2,
+            "before": 3,
+            "world_id": "w0327"
+          },
+          "first_increase": {
+            "after": 2,
+            "before": 0,
+            "world_id": "w0040"
+          },
+          "increased": 682,
+          "tied": 2011
+        },
+        "target_unserved": {
+          "decreased": 579,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0040"
+          },
+          "first_increase": {
+            "after": 2,
+            "before": 1,
+            "world_id": "w0325"
+          },
+          "increased": 240,
+          "tied": 2097
+        },
+        "target_unsubmitted": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_wait_ticks": {
+          "decreased": 864,
+          "first_decrease": {
+            "after": 17,
+            "before": 25,
+            "world_id": "w0040"
+          },
+          "first_increase": {
+            "after": 21,
+            "before": 17,
+            "world_id": "w0325"
+          },
+          "increased": 288,
+          "tied": 1764
+        },
+        "unreleased_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "work_ticks": {
+          "decreased": 558,
+          "first_decrease": {
+            "after": 3,
+            "before": 4,
+            "world_id": "w0325"
+          },
+          "first_increase": {
+            "after": 4,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "increased": 432,
+          "tied": 1926
+        }
+      },
+      "pairs": 2916,
+      "target_gain_no_other_loss": 207,
+      "target_gain_other_loss": 475
+    },
+    "primary:11-00": {
+      "first_gain_other_loss": "w0040",
+      "metrics": {
+        "approved_unserved": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "continuation_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_met": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "held_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "other_on_time": {
+          "decreased": 1034,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0040"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 1882
+        },
+        "remaining_units": {
+          "decreased": 666,
+          "first_decrease": {
+            "after": 0,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2250
+        },
+        "review_decisions": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "review_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "service_units": {
+          "decreased": 558,
+          "first_decrease": {
+            "after": 3,
+            "before": 4,
+            "world_id": "w0325"
+          },
+          "first_increase": {
+            "after": 4,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "increased": 432,
+          "tied": 1926
+        },
+        "setup_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 1,
+            "before": 0,
+            "world_id": "w0325"
+          },
+          "increased": 972,
+          "tied": 1944
+        },
+        "spent_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 5,
+            "before": 3,
+            "world_id": "w0076"
+          },
+          "increased": 666,
+          "tied": 2250
+        },
+        "staffing_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "support_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_late": {
+          "decreased": 225,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0040"
+          },
+          "first_increase": {
+            "after": 1,
+            "before": 0,
+            "world_id": "w0080"
+          },
+          "increased": 81,
+          "tied": 2610
+        },
+        "target_on_time": {
+          "decreased": 148,
+          "first_decrease": {
+            "after": 2,
+            "before": 3,
+            "world_id": "w0327"
+          },
+          "first_increase": {
+            "after": 2,
+            "before": 0,
+            "world_id": "w0040"
+          },
+          "increased": 887,
+          "tied": 1881
+        },
+        "target_unserved": {
+          "decreased": 747,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0040"
+          },
+          "first_increase": {
+            "after": 2,
+            "before": 1,
+            "world_id": "w0325"
+          },
+          "increased": 174,
+          "tied": 1995
+        },
+        "target_unsubmitted": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_wait_ticks": {
+          "decreased": 1146,
+          "first_decrease": {
+            "after": 17,
+            "before": 25,
+            "world_id": "w0040"
+          },
+          "first_increase": {
+            "after": 21,
+            "before": 17,
+            "world_id": "w0325"
+          },
+          "increased": 216,
+          "tied": 1554
+        },
+        "unreleased_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "work_ticks": {
+          "decreased": 558,
+          "first_decrease": {
+            "after": 3,
+            "before": 4,
+            "world_id": "w0325"
+          },
+          "first_increase": {
+            "after": 4,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "increased": 432,
+          "tied": 1926
+        }
+      },
+      "pairs": 2916,
+      "target_gain_no_other_loss": 173,
+      "target_gain_other_loss": 714
+    },
+    "primary:11-01": {
+      "first_gain_other_loss": "w0040",
+      "metrics": {
+        "approved_unserved": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "continuation_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_met": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "held_units": {
+          "decreased": 432,
+          "first_decrease": {
+            "after": 0,
+            "before": 2,
+            "world_id": "w0400"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2484
+        },
+        "other_on_time": {
+          "decreased": 396,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0040"
+          },
+          "first_increase": {
+            "after": 1,
+            "before": 0,
+            "world_id": "w1458"
+          },
+          "increased": 14,
+          "tied": 2506
+        },
+        "remaining_units": {
+          "decreased": 765,
+          "first_decrease": {
+            "after": 0,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2151
+        },
+        "review_decisions": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "review_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "service_units": {
+          "decreased": 513,
+          "first_decrease": {
+            "after": 3,
+            "before": 4,
+            "world_id": "w0325"
+          },
+          "first_increase": {
+            "after": 4,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "increased": 531,
+          "tied": 1872
+        },
+        "setup_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 1,
+            "before": 0,
+            "world_id": "w0325"
+          },
+          "increased": 972,
+          "tied": 1944
+        },
+        "spent_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 5,
+            "before": 3,
+            "world_id": "w0076"
+          },
+          "increased": 765,
+          "tied": 2151
+        },
+        "staffing_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "support_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_late": {
+          "decreased": 269,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0040"
+          },
+          "first_increase": {
+            "after": 1,
+            "before": 0,
+            "world_id": "w0080"
+          },
+          "increased": 91,
+          "tied": 2556
+        },
+        "target_on_time": {
+          "decreased": 268,
+          "first_decrease": {
+            "after": 2,
+            "before": 3,
+            "world_id": "w0327"
+          },
+          "first_increase": {
+            "after": 2,
+            "before": 0,
+            "world_id": "w0040"
+          },
+          "increased": 744,
+          "tied": 1904
+        },
+        "target_unserved": {
+          "decreased": 537,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0040"
+          },
+          "first_increase": {
+            "after": 2,
+            "before": 1,
+            "world_id": "w0325"
+          },
+          "increased": 318,
+          "tied": 2061
+        },
+        "target_unsubmitted": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_wait_ticks": {
+          "decreased": 936,
+          "first_decrease": {
+            "after": 17,
+            "before": 25,
+            "world_id": "w0040"
+          },
+          "first_increase": {
+            "after": 21,
+            "before": 17,
+            "world_id": "w0325"
+          },
+          "increased": 306,
+          "tied": 1674
+        },
+        "unreleased_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "work_ticks": {
+          "decreased": 513,
+          "first_decrease": {
+            "after": 3,
+            "before": 4,
+            "world_id": "w0325"
+          },
+          "first_increase": {
+            "after": 4,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "increased": 531,
+          "tied": 1872
+        }
+      },
+      "pairs": 2916,
+      "target_gain_no_other_loss": 497,
+      "target_gain_other_loss": 247
+    },
+    "primary:11-10": {
+      "first_gain_other_loss": "w0436",
+      "metrics": {
+        "approved_unserved": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "continuation_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_met": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "held_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "other_on_time": {
+          "decreased": 684,
+          "first_decrease": {
+            "after": 0,
+            "before": 1,
+            "world_id": "w0436"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2232
+        },
+        "remaining_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "review_decisions": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "review_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "service_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "setup_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "spent_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "staffing_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "support_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_late": {
+          "decreased": 96,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0436"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2820
+        },
+        "target_on_time": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 2,
+            "before": 1,
+            "world_id": "w0436"
+          },
+          "increased": 492,
+          "tied": 2424
+        },
+        "target_unserved": {
+          "decreased": 396,
+          "first_decrease": {
+            "after": 2,
+            "before": 3,
+            "world_id": "w0544"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2520
+        },
+        "target_unsubmitted": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_wait_ticks": {
+          "decreased": 684,
+          "first_decrease": {
+            "after": 16,
+            "before": 19,
+            "world_id": "w0436"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2232
+        },
+        "unreleased_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "work_ticks": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        }
+      },
+      "pairs": 2916,
+      "target_gain_no_other_loss": 0,
+      "target_gain_other_loss": 492
+    },
+    "primary:label-00": {
+      "first_gain_other_loss": null,
+      "metrics": {
+        "approved_unserved": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "continuation_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_met": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "held_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "other_on_time": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "remaining_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "review_decisions": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "review_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "service_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "setup_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "spent_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "staffing_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "support_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_late": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_on_time": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_unserved": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_unsubmitted": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_wait_ticks": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "unreleased_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "work_ticks": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        }
+      },
+      "pairs": 2916,
+      "target_gain_no_other_loss": 0,
+      "target_gain_other_loss": 0
+    },
+    "reverse:01-00": {
+      "first_gain_other_loss": "w0436",
+      "metrics": {
+        "approved_unserved": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "continuation_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_met": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "held_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 2,
+            "before": 0,
+            "world_id": "w0400"
+          },
+          "increased": 456,
+          "tied": 2460
+        },
+        "other_on_time": {
+          "decreased": 684,
+          "first_decrease": {
+            "after": 0,
+            "before": 2,
+            "world_id": "w0436"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2232
+        },
+        "remaining_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 4,
+            "before": 2,
+            "world_id": "w0616"
+          },
+          "increased": 168,
+          "tied": 2748
+        },
+        "review_decisions": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "review_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "service_units": {
+          "decreased": 168,
+          "first_decrease": {
+            "after": 0,
+            "before": 2,
+            "world_id": "w0616"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2748
+        },
+        "setup_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "spent_units": {
+          "decreased": 168,
+          "first_decrease": {
+            "after": 1,
+            "before": 3,
+            "world_id": "w0616"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2748
+        },
+        "staffing_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "support_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_late": {
+          "decreased": 44,
+          "first_decrease": {
+            "after": 0,
+            "before": 2,
+            "world_id": "w0436"
+          },
+          "first_increase": {
+            "after": 2,
+            "before": 0,
+            "world_id": "w0484"
+          },
+          "increased": 94,
+          "tied": 2778
+        },
+        "target_on_time": {
+          "decreased": 40,
+          "first_decrease": {
+            "after": 0,
+            "before": 2,
+            "world_id": "w0484"
+          },
+          "first_increase": {
+            "after": 2,
+            "before": 0,
+            "world_id": "w0436"
+          },
+          "increased": 242,
+          "tied": 2634
+        },
+        "target_unserved": {
+          "decreased": 264,
+          "first_decrease": {
+            "after": 2,
+            "before": 4,
+            "world_id": "w0544"
+          },
+          "first_increase": {
+            "after": 1,
+            "before": 0,
+            "world_id": "w1444"
+          },
+          "increased": 36,
+          "tied": 2616
+        },
+        "target_unsubmitted": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_wait_ticks": {
+          "decreased": 360,
+          "first_decrease": {
+            "after": 19,
+            "before": 25,
+            "world_id": "w0436"
+          },
+          "first_increase": {
+            "after": 29,
+            "before": 25,
+            "world_id": "w0472"
+          },
+          "increased": 96,
+          "tied": 2460
+        },
+        "unreleased_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "work_ticks": {
+          "decreased": 168,
+          "first_decrease": {
+            "after": 0,
+            "before": 2,
+            "world_id": "w0616"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2748
+        }
+      },
+      "pairs": 2916,
+      "target_gain_no_other_loss": 0,
+      "target_gain_other_loss": 242
+    },
+    "reverse:10-00": {
+      "first_gain_other_loss": null,
+      "metrics": {
+        "approved_unserved": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "continuation_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_met": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "held_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "other_on_time": {
+          "decreased": 216,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0433"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2700
+        },
+        "remaining_units": {
+          "decreased": 666,
+          "first_decrease": {
+            "after": 0,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2250
+        },
+        "review_decisions": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "review_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "service_units": {
+          "decreased": 558,
+          "first_decrease": {
+            "after": 3,
+            "before": 4,
+            "world_id": "w0325"
+          },
+          "first_increase": {
+            "after": 4,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "increased": 432,
+          "tied": 1926
+        },
+        "setup_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 1,
+            "before": 0,
+            "world_id": "w0325"
+          },
+          "increased": 972,
+          "tied": 1944
+        },
+        "spent_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 5,
+            "before": 3,
+            "world_id": "w0076"
+          },
+          "increased": 666,
+          "tied": 2250
+        },
+        "staffing_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "support_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_late": {
+          "decreased": 217,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0040"
+          },
+          "first_increase": {
+            "after": 1,
+            "before": 0,
+            "world_id": "w0076"
+          },
+          "increased": 134,
+          "tied": 2565
+        },
+        "target_on_time": {
+          "decreased": 294,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0327"
+          },
+          "first_increase": {
+            "after": 1,
+            "before": 0,
+            "world_id": "w0040"
+          },
+          "increased": 526,
+          "tied": 2096
+        },
+        "target_unserved": {
+          "decreased": 432,
+          "first_decrease": {
+            "after": 2,
+            "before": 4,
+            "world_id": "w0076"
+          },
+          "first_increase": {
+            "after": 3,
+            "before": 2,
+            "world_id": "w0325"
+          },
+          "increased": 396,
+          "tied": 2088
+        },
+        "target_unsubmitted": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_wait_ticks": {
+          "decreased": 678,
+          "first_decrease": {
+            "after": 23,
+            "before": 25,
+            "world_id": "w0040"
+          },
+          "first_increase": {
+            "after": 27,
+            "before": 23,
+            "world_id": "w0325"
+          },
+          "increased": 405,
+          "tied": 1833
+        },
+        "unreleased_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "work_ticks": {
+          "decreased": 558,
+          "first_decrease": {
+            "after": 3,
+            "before": 4,
+            "world_id": "w0325"
+          },
+          "first_increase": {
+            "after": 4,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "increased": 432,
+          "tied": 1926
+        }
+      },
+      "pairs": 2916,
+      "target_gain_no_other_loss": 526,
+      "target_gain_other_loss": 0
+    },
+    "reverse:11-00": {
+      "first_gain_other_loss": "w0436",
+      "metrics": {
+        "approved_unserved": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "continuation_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_met": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "held_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "other_on_time": {
+          "decreased": 858,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0433"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2058
+        },
+        "remaining_units": {
+          "decreased": 666,
+          "first_decrease": {
+            "after": 0,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2250
+        },
+        "review_decisions": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "review_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "service_units": {
+          "decreased": 558,
+          "first_decrease": {
+            "after": 3,
+            "before": 4,
+            "world_id": "w0325"
+          },
+          "first_increase": {
+            "after": 4,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "increased": 432,
+          "tied": 1926
+        },
+        "setup_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 1,
+            "before": 0,
+            "world_id": "w0325"
+          },
+          "increased": 972,
+          "tied": 1944
+        },
+        "spent_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 5,
+            "before": 3,
+            "world_id": "w0076"
+          },
+          "increased": 666,
+          "tied": 2250
+        },
+        "staffing_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "support_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_late": {
+          "decreased": 258,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0040"
+          },
+          "first_increase": {
+            "after": 1,
+            "before": 0,
+            "world_id": "w0076"
+          },
+          "increased": 112,
+          "tied": 2546
+        },
+        "target_on_time": {
+          "decreased": 200,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0327"
+          },
+          "first_increase": {
+            "after": 1,
+            "before": 0,
+            "world_id": "w0040"
+          },
+          "increased": 929,
+          "tied": 1787
+        },
+        "target_unserved": {
+          "decreased": 768,
+          "first_decrease": {
+            "after": 2,
+            "before": 4,
+            "world_id": "w0076"
+          },
+          "first_increase": {
+            "after": 3,
+            "before": 2,
+            "world_id": "w0325"
+          },
+          "increased": 276,
+          "tied": 1872
+        },
+        "target_unsubmitted": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_wait_ticks": {
+          "decreased": 1158,
+          "first_decrease": {
+            "after": 23,
+            "before": 25,
+            "world_id": "w0040"
+          },
+          "first_increase": {
+            "after": 27,
+            "before": 23,
+            "world_id": "w0325"
+          },
+          "increased": 222,
+          "tied": 1536
+        },
+        "unreleased_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "work_ticks": {
+          "decreased": 558,
+          "first_decrease": {
+            "after": 3,
+            "before": 4,
+            "world_id": "w0325"
+          },
+          "first_increase": {
+            "after": 4,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "increased": 432,
+          "tied": 1926
+        }
+      },
+      "pairs": 2916,
+      "target_gain_no_other_loss": 314,
+      "target_gain_other_loss": 615
+    },
+    "reverse:11-01": {
+      "first_gain_other_loss": "w0653",
+      "metrics": {
+        "approved_unserved": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "continuation_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_met": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "held_units": {
+          "decreased": 456,
+          "first_decrease": {
+            "after": 0,
+            "before": 2,
+            "world_id": "w0400"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2460
+        },
+        "other_on_time": {
+          "decreased": 174,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0433"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2742
+        },
+        "remaining_units": {
+          "decreased": 765,
+          "first_decrease": {
+            "after": 0,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2151
+        },
+        "review_decisions": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "review_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "service_units": {
+          "decreased": 513,
+          "first_decrease": {
+            "after": 3,
+            "before": 4,
+            "world_id": "w0325"
+          },
+          "first_increase": {
+            "after": 4,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "increased": 531,
+          "tied": 1872
+        },
+        "setup_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 1,
+            "before": 0,
+            "world_id": "w0325"
+          },
+          "increased": 972,
+          "tied": 1944
+        },
+        "spent_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 5,
+            "before": 3,
+            "world_id": "w0076"
+          },
+          "increased": 765,
+          "tied": 2151
+        },
+        "staffing_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "support_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_late": {
+          "decreased": 291,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0040"
+          },
+          "first_increase": {
+            "after": 1,
+            "before": 0,
+            "world_id": "w0076"
+          },
+          "increased": 111,
+          "tied": 2514
+        },
+        "target_on_time": {
+          "decreased": 298,
+          "first_decrease": {
+            "after": 1,
+            "before": 2,
+            "world_id": "w0327"
+          },
+          "first_increase": {
+            "after": 1,
+            "before": 0,
+            "world_id": "w0040"
+          },
+          "increased": 723,
+          "tied": 1895
+        },
+        "target_unserved": {
+          "decreased": 531,
+          "first_decrease": {
+            "after": 2,
+            "before": 4,
+            "world_id": "w0076"
+          },
+          "first_increase": {
+            "after": 3,
+            "before": 2,
+            "world_id": "w0325"
+          },
+          "increased": 399,
+          "tied": 1986
+        },
+        "target_unsubmitted": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_wait_ticks": {
+          "decreased": 957,
+          "first_decrease": {
+            "after": 23,
+            "before": 25,
+            "world_id": "w0040"
+          },
+          "first_increase": {
+            "after": 27,
+            "before": 23,
+            "world_id": "w0325"
+          },
+          "increased": 327,
+          "tied": 1632
+        },
+        "unreleased_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "work_ticks": {
+          "decreased": 513,
+          "first_decrease": {
+            "after": 3,
+            "before": 4,
+            "world_id": "w0325"
+          },
+          "first_increase": {
+            "after": 4,
+            "before": 2,
+            "world_id": "w0076"
+          },
+          "increased": 531,
+          "tied": 1872
+        }
+      },
+      "pairs": 2916,
+      "target_gain_no_other_loss": 668,
+      "target_gain_other_loss": 55
+    },
+    "reverse:11-10": {
+      "first_gain_other_loss": "w0436",
+      "metrics": {
+        "approved_unserved": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "continuation_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_met": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "held_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "other_on_time": {
+          "decreased": 786,
+          "first_decrease": {
+            "after": 0,
+            "before": 2,
+            "world_id": "w0436"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2130
+        },
+        "remaining_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "review_decisions": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "review_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "service_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "setup_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "spent_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "staffing_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "support_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_late": {
+          "decreased": 108,
+          "first_decrease": {
+            "after": 0,
+            "before": 2,
+            "world_id": "w0436"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2808
+        },
+        "target_on_time": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": {
+            "after": 2,
+            "before": 0,
+            "world_id": "w0436"
+          },
+          "increased": 594,
+          "tied": 2322
+        },
+        "target_unserved": {
+          "decreased": 486,
+          "first_decrease": {
+            "after": 2,
+            "before": 4,
+            "world_id": "w0544"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2430
+        },
+        "target_unsubmitted": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_wait_ticks": {
+          "decreased": 810,
+          "first_decrease": {
+            "after": 19,
+            "before": 25,
+            "world_id": "w0436"
+          },
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2106
+        },
+        "unreleased_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "work_ticks": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        }
+      },
+      "pairs": 2916,
+      "target_gain_no_other_loss": 0,
+      "target_gain_other_loss": 594
+    },
+    "reverse:label-00": {
+      "first_gain_other_loss": null,
+      "metrics": {
+        "approved_unserved": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "continuation_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_met": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "floor_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "held_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "other_on_time": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "remaining_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "review_decisions": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "review_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "service_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "setup_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "spent_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "staffing_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "support_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_late": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_on_time": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_unserved": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_unsubmitted": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "target_wait_ticks": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "unreleased_units": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        },
+        "work_ticks": {
+          "decreased": 0,
+          "first_decrease": null,
+          "first_increase": null,
+          "increased": 0,
+          "tied": 2916
+        }
+      },
+      "pairs": 2916,
+      "target_gain_no_other_loss": 0,
+      "target_gain_other_loss": 0
+    }
+  },
+  "records": 29160,
+  "study": "disagreement_continuity",
+  "worlds": 2916
+}

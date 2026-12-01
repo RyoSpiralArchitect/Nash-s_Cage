@@ -1,0 +1,27 @@
+{
+  "bounds": {
+    "cpu_seconds": 180,
+    "cpus": 1,
+    "file_mib": 128,
+    "gpu": false,
+    "memory_mib": 512,
+    "min_free_gib": 2,
+    "nice": 19,
+    "total_output_mib": 512,
+    "wall_seconds": 300
+  },
+  "bytes": 146745,
+  "command": [
+    "/usr/bin/python3",
+    "experiments/protection_triad_v01/audit.py",
+    "--out",
+    "/home/ryospiralarchitect/nash-cage-runs/20261201-protection-triad/repo/artifacts/protection_triad_v01/20261201_r1/shared_setup"
+  ],
+  "finished_utc": "2026-12-01T05:55:42.617489+00:00",
+  "log_sha256": "17f8826941c8fb643fac872f292e6982894c6c08736fdd781a8d996c8e0c9087",
+  "returncode": 0,
+  "seconds": 0.204614,
+  "stage": "shared_setup_audit",
+  "started_utc": "2026-12-01T05:55:42.412914+00:00",
+  "stop_reason": null
+}

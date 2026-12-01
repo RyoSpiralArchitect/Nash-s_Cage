@@ -1,0 +1,13 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "experiments/protection_triad_v01/run.py",
+    "replay",
+    "--out",
+    "/Users/ryohiga/SpiralReality/Nash-s_Cage/artifacts/protection_triad_v01/20261201_r1/disagreement_continuity"
+  ],
+  "elapsed_seconds": 1.6917602909961715,
+  "log_sha256": "8bf379772f4ba4ef96a60b8d4c37d05948ca1317f6cd9ad12026834e17573e44",
+  "returncode": 0,
+  "stage": "disagreement_continuity_replay"
+}

@@ -1,0 +1,7 @@
+{
+  "outputs": 6,
+  "replay": true,
+  "status": "PASS",
+  "study": "waiting_components_v02",
+  "trust": "Internal consistency and replay, not authenticity, independent world simulation, or real effects."
+}

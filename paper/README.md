@@ -2,14 +2,13 @@
 
 This directory contains an operator-attested preserved v0.1 manuscript and an operator-attested regenerated v0.2 executability revision. The repository distinguishes those attestations from identities independently anchored in repository history.
 
-The current research manuscript is **v0.5 (10 November 2026)**:
-[`nashs_cage_rvcim_v0_5.pdf`](nashs_cage_rvcim_v0_5.pdf),
-[TeX](nashs_cage_rvcim_v0_5.tex), and [dedicated bibliography](references_v0_5.bib).
-It preserves v0.1--v0.4 and integrates the completed waiting-contestability assay,
-including losses, setup costs, and a missing old-route fallback. It distinguishes
-the implemented paid package from a pure addition of rights. No new experiment is
-run for this revision; real institutional effects remain untested.
-See the [revision and validation record](../docs/research/2026-11-10-manuscript-v05/README.ja.md).
+The current research manuscript is **v0.8 (2 December 2026)**:
+[`nashs_cage_rvcim_v0_8.pdf`](nashs_cage_rvcim_v0_8.pdf),
+[TeX](nashs_cage_rvcim_v0_8.tex), and [dedicated bibliography](references_v0_8.bib).
+It preserves v0.1--v0.7 and the frozen studies, and adds a post-conference reading
+of COP31. Agenda decisions, existing mandates, available resources, and service
+delivery are separate observations. The project-clock assay remains F0. See the
+[revision and source record](../docs/research/2026-12-02-manuscript-v08/README.ja.md).
 The historical provenance discussion below concerns v0.1/v0.2, not a new attestation of their origin.
 
 ## Files
@@ -40,7 +39,7 @@ From the repository root:
 make paper
 ```
 
-This builds v0.5. Use `make paper-v04`, `make paper-v03`, or `make paper-v02` for the preserved research revisions.
+This builds v0.8. Use `make paper-v07`, `make paper-v06`, `make paper-v05`, `make paper-v04`, `make paper-v03`, or `make paper-v02` for the preserved research revisions.
 The direct command below is specifically the historical v0.2 build.
 
 Or directly:

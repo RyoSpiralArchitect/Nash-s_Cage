@@ -1,0 +1,10 @@
+{
+  "command": [
+    "make",
+    "verify"
+  ],
+  "elapsed_seconds": 42.02570816598018,
+  "log_sha256": "6c7172f0f4502fde8750f45d8a390f216443299af4d22fd2e69ea3aec9f697e9",
+  "returncode": 0,
+  "stage": "root_verify"
+}

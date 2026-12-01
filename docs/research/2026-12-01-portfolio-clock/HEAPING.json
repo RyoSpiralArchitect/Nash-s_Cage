@@ -1,0 +1,891 @@
+{
+  "dataset": "https://datacatalog.worldbank.org/search/dataset/0037800/world-bank-projects-operations",
+  "distinct_recorded_dates": 5037,
+  "dropped_by_date": {
+    "june_30": {
+      "dropped": 2928,
+      "other_status": 178,
+      "total": 3106
+    },
+    "other_date": {
+      "dropped": 1669,
+      "other_status": 14128,
+      "total": 15797
+    }
+  },
+  "highest_date_counts": [
+    {
+      "date": "1999-06-30",
+      "n": 488
+    },
+    {
+      "date": "1995-06-30",
+      "n": 483
+    },
+    {
+      "date": "1998-06-30",
+      "n": 374
+    },
+    {
+      "date": "1997-06-30",
+      "n": 359
+    },
+    {
+      "date": "1996-06-30",
+      "n": 266
+    },
+    {
+      "date": "1992-06-30",
+      "n": 227
+    },
+    {
+      "date": "1993-06-30",
+      "n": 195
+    },
+    {
+      "date": "1990-06-30",
+      "n": 193
+    },
+    {
+      "date": "1991-06-30",
+      "n": 166
+    },
+    {
+      "date": "1994-06-30",
+      "n": 152
+    }
+  ],
+  "highest_registered_week_counts": [
+    {
+      "n": 504,
+      "week": 25,
+      "year": 1999
+    },
+    {
+      "n": 498,
+      "week": 25,
+      "year": 1995
+    },
+    {
+      "n": 387,
+      "week": 25,
+      "year": 1998
+    },
+    {
+      "n": 375,
+      "week": 25,
+      "year": 1997
+    },
+    {
+      "n": 283,
+      "week": 25,
+      "year": 1996
+    },
+    {
+      "n": 237,
+      "week": 25,
+      "year": 1992
+    },
+    {
+      "n": 209,
+      "week": 25,
+      "year": 1990
+    },
+    {
+      "n": 205,
+      "week": 25,
+      "year": 1993
+    },
+    {
+      "n": 191,
+      "week": 25,
+      "year": 1991
+    },
+    {
+      "n": 165,
+      "week": 25,
+      "year": 1994
+    }
+  ],
+  "june_30_ids": 3106,
+  "labels": "Current workbook status, not status at reported board date. Dates are administrative, not dates of demand, service, or harm.",
+  "n_projects": 18903,
+  "policy_reruns": 0,
+  "projected_cohort_sha256": "d76234679997c3e3cac7480cae62dd640a38bdff176267ad3bfd7372e3d29b5f",
+  "scope": "The pre-registered 1990–2023 board-date cohort with no status exclusions. June 30 was selected after inspecting the stored dates. This is not a held-out hypothesis; reporting conventions, scheduled dates and status mix are possible explanations, not identified causes.",
+  "status": "POSTHOC_OBSERVED_DATE_AUDIT",
+  "status_by_date": {
+    "Active": {
+      "all": 1360,
+      "june_30": 19,
+      "other_date": 1341
+    },
+    "Closed": {
+      "all": 12939,
+      "june_30": 159,
+      "other_date": 12780
+    },
+    "Dropped": {
+      "all": 4597,
+      "june_30": 2928,
+      "other_date": 1669
+    },
+    "Pipeline": {
+      "all": 7,
+      "june_30": 0,
+      "other_date": 7
+    }
+  },
+  "status_by_date_by_year": {
+    "1990": {
+      "Active": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      },
+      "Closed": {
+        "all": 238,
+        "june_30": 0,
+        "other_date": 238
+      },
+      "Dropped": {
+        "all": 193,
+        "june_30": 193,
+        "other_date": 0
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "1991": {
+      "Active": {
+        "all": 1,
+        "june_30": 0,
+        "other_date": 1
+      },
+      "Closed": {
+        "all": 256,
+        "june_30": 0,
+        "other_date": 256
+      },
+      "Dropped": {
+        "all": 166,
+        "june_30": 166,
+        "other_date": 0
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "1992": {
+      "Active": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      },
+      "Closed": {
+        "all": 274,
+        "june_30": 4,
+        "other_date": 270
+      },
+      "Dropped": {
+        "all": 224,
+        "june_30": 223,
+        "other_date": 1
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "1993": {
+      "Active": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      },
+      "Closed": {
+        "all": 249,
+        "june_30": 0,
+        "other_date": 249
+      },
+      "Dropped": {
+        "all": 197,
+        "june_30": 195,
+        "other_date": 2
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "1994": {
+      "Active": {
+        "all": 1,
+        "june_30": 0,
+        "other_date": 1
+      },
+      "Closed": {
+        "all": 312,
+        "june_30": 1,
+        "other_date": 311
+      },
+      "Dropped": {
+        "all": 154,
+        "june_30": 151,
+        "other_date": 3
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "1995": {
+      "Active": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      },
+      "Closed": {
+        "all": 284,
+        "june_30": 1,
+        "other_date": 283
+      },
+      "Dropped": {
+        "all": 485,
+        "june_30": 482,
+        "other_date": 3
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "1996": {
+      "Active": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      },
+      "Closed": {
+        "all": 326,
+        "june_30": 0,
+        "other_date": 326
+      },
+      "Dropped": {
+        "all": 268,
+        "june_30": 266,
+        "other_date": 2
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "1997": {
+      "Active": {
+        "all": 1,
+        "june_30": 0,
+        "other_date": 1
+      },
+      "Closed": {
+        "all": 292,
+        "june_30": 4,
+        "other_date": 288
+      },
+      "Dropped": {
+        "all": 356,
+        "june_30": 355,
+        "other_date": 1
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "1998": {
+      "Active": {
+        "all": 1,
+        "june_30": 0,
+        "other_date": 1
+      },
+      "Closed": {
+        "all": 313,
+        "june_30": 11,
+        "other_date": 302
+      },
+      "Dropped": {
+        "all": 374,
+        "june_30": 363,
+        "other_date": 11
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "1999": {
+      "Active": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      },
+      "Closed": {
+        "all": 330,
+        "june_30": 1,
+        "other_date": 329
+      },
+      "Dropped": {
+        "all": 505,
+        "june_30": 487,
+        "other_date": 18
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "2000": {
+      "Active": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      },
+      "Closed": {
+        "all": 321,
+        "june_30": 7,
+        "other_date": 314
+      },
+      "Dropped": {
+        "all": 108,
+        "june_30": 9,
+        "other_date": 99
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "2001": {
+      "Active": {
+        "all": 1,
+        "june_30": 0,
+        "other_date": 1
+      },
+      "Closed": {
+        "all": 338,
+        "june_30": 0,
+        "other_date": 338
+      },
+      "Dropped": {
+        "all": 177,
+        "june_30": 7,
+        "other_date": 170
+      },
+      "Pipeline": {
+        "all": 1,
+        "june_30": 0,
+        "other_date": 1
+      }
+    },
+    "2002": {
+      "Active": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      },
+      "Closed": {
+        "all": 311,
+        "june_30": 0,
+        "other_date": 311
+      },
+      "Dropped": {
+        "all": 207,
+        "june_30": 10,
+        "other_date": 197
+      },
+      "Pipeline": {
+        "all": 1,
+        "june_30": 0,
+        "other_date": 1
+      }
+    },
+    "2003": {
+      "Active": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      },
+      "Closed": {
+        "all": 356,
+        "june_30": 3,
+        "other_date": 353
+      },
+      "Dropped": {
+        "all": 224,
+        "june_30": 7,
+        "other_date": 217
+      },
+      "Pipeline": {
+        "all": 1,
+        "june_30": 0,
+        "other_date": 1
+      }
+    },
+    "2004": {
+      "Active": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      },
+      "Closed": {
+        "all": 432,
+        "june_30": 3,
+        "other_date": 429
+      },
+      "Dropped": {
+        "all": 136,
+        "june_30": 1,
+        "other_date": 135
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "2005": {
+      "Active": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      },
+      "Closed": {
+        "all": 416,
+        "june_30": 15,
+        "other_date": 401
+      },
+      "Dropped": {
+        "all": 73,
+        "june_30": 6,
+        "other_date": 67
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "2006": {
+      "Active": {
+        "all": 2,
+        "june_30": 0,
+        "other_date": 2
+      },
+      "Closed": {
+        "all": 439,
+        "june_30": 6,
+        "other_date": 433
+      },
+      "Dropped": {
+        "all": 74,
+        "june_30": 3,
+        "other_date": 71
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "2007": {
+      "Active": {
+        "all": 4,
+        "june_30": 0,
+        "other_date": 4
+      },
+      "Closed": {
+        "all": 528,
+        "june_30": 1,
+        "other_date": 527
+      },
+      "Dropped": {
+        "all": 67,
+        "june_30": 1,
+        "other_date": 66
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "2008": {
+      "Active": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      },
+      "Closed": {
+        "all": 554,
+        "june_30": 6,
+        "other_date": 548
+      },
+      "Dropped": {
+        "all": 78,
+        "june_30": 1,
+        "other_date": 77
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "2009": {
+      "Active": {
+        "all": 1,
+        "june_30": 0,
+        "other_date": 1
+      },
+      "Closed": {
+        "all": 563,
+        "june_30": 13,
+        "other_date": 550
+      },
+      "Dropped": {
+        "all": 42,
+        "june_30": 0,
+        "other_date": 42
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "2010": {
+      "Active": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      },
+      "Closed": {
+        "all": 647,
+        "june_30": 4,
+        "other_date": 643
+      },
+      "Dropped": {
+        "all": 56,
+        "june_30": 0,
+        "other_date": 56
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "2011": {
+      "Active": {
+        "all": 2,
+        "june_30": 1,
+        "other_date": 1
+      },
+      "Closed": {
+        "all": 570,
+        "june_30": 10,
+        "other_date": 560
+      },
+      "Dropped": {
+        "all": 51,
+        "june_30": 0,
+        "other_date": 51
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "2012": {
+      "Active": {
+        "all": 2,
+        "june_30": 0,
+        "other_date": 2
+      },
+      "Closed": {
+        "all": 466,
+        "june_30": 0,
+        "other_date": 466
+      },
+      "Dropped": {
+        "all": 61,
+        "june_30": 0,
+        "other_date": 61
+      },
+      "Pipeline": {
+        "all": 1,
+        "june_30": 0,
+        "other_date": 1
+      }
+    },
+    "2013": {
+      "Active": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      },
+      "Closed": {
+        "all": 487,
+        "june_30": 0,
+        "other_date": 487
+      },
+      "Dropped": {
+        "all": 46,
+        "june_30": 0,
+        "other_date": 46
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "2014": {
+      "Active": {
+        "all": 13,
+        "june_30": 0,
+        "other_date": 13
+      },
+      "Closed": {
+        "all": 572,
+        "june_30": 7,
+        "other_date": 565
+      },
+      "Dropped": {
+        "all": 56,
+        "june_30": 1,
+        "other_date": 55
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "2015": {
+      "Active": {
+        "all": 6,
+        "june_30": 0,
+        "other_date": 6
+      },
+      "Closed": {
+        "all": 470,
+        "june_30": 15,
+        "other_date": 455
+      },
+      "Dropped": {
+        "all": 44,
+        "june_30": 0,
+        "other_date": 44
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "2016": {
+      "Active": {
+        "all": 11,
+        "june_30": 0,
+        "other_date": 11
+      },
+      "Closed": {
+        "all": 432,
+        "june_30": 11,
+        "other_date": 421
+      },
+      "Dropped": {
+        "all": 38,
+        "june_30": 0,
+        "other_date": 38
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "2017": {
+      "Active": {
+        "all": 31,
+        "june_30": 1,
+        "other_date": 30
+      },
+      "Closed": {
+        "all": 510,
+        "june_30": 6,
+        "other_date": 504
+      },
+      "Dropped": {
+        "all": 38,
+        "june_30": 1,
+        "other_date": 37
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "2018": {
+      "Active": {
+        "all": 56,
+        "june_30": 0,
+        "other_date": 56
+      },
+      "Closed": {
+        "all": 396,
+        "june_30": 0,
+        "other_date": 396
+      },
+      "Dropped": {
+        "all": 24,
+        "june_30": 0,
+        "other_date": 24
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "2019": {
+      "Active": {
+        "all": 94,
+        "june_30": 0,
+        "other_date": 94
+      },
+      "Closed": {
+        "all": 301,
+        "june_30": 0,
+        "other_date": 301
+      },
+      "Dropped": {
+        "all": 29,
+        "june_30": 0,
+        "other_date": 29
+      },
+      "Pipeline": {
+        "all": 1,
+        "june_30": 0,
+        "other_date": 1
+      }
+    },
+    "2020": {
+      "Active": {
+        "all": 192,
+        "june_30": 4,
+        "other_date": 188
+      },
+      "Closed": {
+        "all": 425,
+        "june_30": 10,
+        "other_date": 415
+      },
+      "Dropped": {
+        "all": 18,
+        "june_30": 0,
+        "other_date": 18
+      },
+      "Pipeline": {
+        "all": 1,
+        "june_30": 0,
+        "other_date": 1
+      }
+    },
+    "2021": {
+      "Active": {
+        "all": 267,
+        "june_30": 4,
+        "other_date": 263
+      },
+      "Closed": {
+        "all": 265,
+        "june_30": 10,
+        "other_date": 255
+      },
+      "Dropped": {
+        "all": 15,
+        "june_30": 0,
+        "other_date": 15
+      },
+      "Pipeline": {
+        "all": 1,
+        "june_30": 0,
+        "other_date": 1
+      }
+    },
+    "2022": {
+      "Active": {
+        "all": 345,
+        "june_30": 6,
+        "other_date": 339
+      },
+      "Closed": {
+        "all": 161,
+        "june_30": 5,
+        "other_date": 156
+      },
+      "Dropped": {
+        "all": 9,
+        "june_30": 0,
+        "other_date": 9
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    },
+    "2023": {
+      "Active": {
+        "all": 329,
+        "june_30": 3,
+        "other_date": 326
+      },
+      "Closed": {
+        "all": 105,
+        "june_30": 5,
+        "other_date": 100
+      },
+      "Dropped": {
+        "all": 4,
+        "june_30": 0,
+        "other_date": 4
+      },
+      "Pipeline": {
+        "all": 0,
+        "june_30": 0,
+        "other_date": 0
+      }
+    }
+  },
+  "unique_board_years": 34,
+  "workbook_sha256": "77826d11514e0de350d40cc956bf60961c3df4453f454ebbb381c879e7fc37b7"
+}

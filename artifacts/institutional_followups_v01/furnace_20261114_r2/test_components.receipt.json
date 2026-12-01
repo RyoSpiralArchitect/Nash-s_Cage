@@ -1,0 +1,20 @@
+{
+  "command": [
+    "timeout",
+    "-k",
+    "10s",
+    "1800s",
+    "/usr/bin/python3",
+    "experiments/waiting_components_v02/test_model.py"
+  ],
+  "disk_free_bytes": 18229698560,
+  "elapsed_seconds": 0.054131,
+  "finished_utc": "2026-11-14T14:15:31.349432+00:00",
+  "log_sha256": "cb911b310ccb3daadcab815b43af6edf4c098f9348c2c9dd39e6de244666d0ae",
+  "max_file_mib": 256,
+  "max_memory_mib": 2048,
+  "max_seconds": 1800,
+  "returncode": 0,
+  "stage": "test_components",
+  "started_utc": "2026-11-14T14:15:31.295306+00:00"
+}

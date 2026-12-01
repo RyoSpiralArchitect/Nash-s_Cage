@@ -1,0 +1,5 @@
+{
+  "no_automatic_retry": true,
+  "returncode": 1,
+  "stage": "qualify"
+}

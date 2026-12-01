@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "experiments/protection_triad_v01/audit.py",
+    "--out",
+    "/Users/ryohiga/SpiralReality/Nash-s_Cage/artifacts/protection_triad_v01/20261201_r1/disagreement_continuity"
+  ],
+  "elapsed_seconds": 0.8800060829962604,
+  "log_sha256": "d93bf8128372b82c2aa9dd2089371d9fd9e93b31857ebcf95da2dcf3f0db618a",
+  "returncode": 0,
+  "stage": "disagreement_continuity_audit"
+}

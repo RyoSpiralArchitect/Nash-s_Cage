@@ -1,0 +1,11 @@
+{
+  "elapsed_seconds": 0.131422,
+  "files": {
+    "records.jsonl.gz": "b84db42af2763c8038d347001459e067db9740345761c887c4a3a23b123cedfa",
+    "registration.json": "0d822e64988c269a39004e7fa18329e24be25bf01ab4543a0111d13735900914",
+    "summary.json": "fdf68ad74d0e91e018c8bb7ca2c50362b777ff766b1f04d8618de2fd7c49815f"
+  },
+  "records": 3240,
+  "status": "COMPLETE",
+  "study": "shared_setup"
+}

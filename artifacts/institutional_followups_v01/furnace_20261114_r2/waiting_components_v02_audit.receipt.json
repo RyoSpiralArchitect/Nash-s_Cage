@@ -1,0 +1,22 @@
+{
+  "command": [
+    "timeout",
+    "-k",
+    "10s",
+    "1800s",
+    "/usr/bin/python3",
+    "experiments/institutional_followups_v01/audit.py",
+    "--out",
+    "/home/ryospiralarchitect/nash-cage-runs/20261114-followups/repo/artifacts/waiting_components_v02/enumeration_20261114_r2"
+  ],
+  "disk_free_bytes": 18211676160,
+  "elapsed_seconds": 29.709045,
+  "finished_utc": "2026-11-14T14:16:52.964781+00:00",
+  "log_sha256": "9d534ec8b1ef5aa993cd495c699b8d5dd9a6f8e7ca5afae900e786c6016c0b60",
+  "max_file_mib": 2048,
+  "max_memory_mib": 2048,
+  "max_seconds": 1800,
+  "returncode": 0,
+  "stage": "waiting_components_v02_audit",
+  "started_utc": "2026-11-14T14:16:23.255764+00:00"
+}

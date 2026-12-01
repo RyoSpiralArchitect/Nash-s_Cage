@@ -1,0 +1,260 @@
+{
+  "axis_orders": {
+    "delivery_reservation": [
+      "B",
+      "w",
+      "D",
+      "L",
+      "q",
+      "assistance",
+      "capacity"
+    ],
+    "disagreement_continuity": [
+      "B",
+      "F",
+      "funding_at",
+      "agreement_at",
+      "D",
+      "authorized",
+      "capacity",
+      "setup"
+    ],
+    "shared_setup": [
+      "H",
+      "wealth",
+      "liquidity",
+      "D",
+      "capacity",
+      "coordination"
+    ]
+  },
+  "closure": {
+    "docs/research/2026-12-01-cop31-continuity/ANALYSIS.ja.md": "531be5b3b74a3db38112261714fdd825b7f11edacff9a51289e2c95d8724e199",
+    "docs/research/2026-12-01-cop31-continuity/DESIGN.ja.md": "e1eda9d1a3cef38b789bd4fb1fe514a5d9a99fcba7563344ff3f3974aec38878",
+    "docs/research/2026-12-01-cop31-continuity/PREPARATION.ja.md": "e55f700014d262aa06203527bb5b44c6229bacf070a1121083db0ddd4a266473",
+    "docs/research/2026-12-01-cop31-continuity/SOURCES.ja.md": "f03fc17944458072a0c84998d36bf3d3c7867330cd7350d757a504c1a125c9e8",
+    "experiments/access_capacity_v01/model.py": "e847056b52917a497ce9078711069618ff349fb5f81c3d7175beb5b60ca3ee2a",
+    "experiments/protection_triad_v01/audit.py": "53583b82bc44d08c4741146a8662cc15d61a5a382c349ec4fd8306506d3c3ae6",
+    "experiments/protection_triad_v01/common.py": "997cbbb789496b7a7c4b8b0fa4c7c7b80007da01138ad3093a80a37e03ef0bbb",
+    "experiments/protection_triad_v01/delivery_reservation.py": "ca73269e1080d919ad2ece3c7464101e68f99980176feb812d99e07ee00073ae",
+    "experiments/protection_triad_v01/disagreement_continuity.py": "3b8c51e9aac1b79eaaf26eade394bae0df731d98d099fbddc709a3c9e7731574",
+    "experiments/protection_triad_v01/execute_furnace.py": "855afc44fa85a32eee450d254bb59b0ff9c4fb72d8f98c8ab24a76beed9f968d",
+    "experiments/protection_triad_v01/plan.json": "58ab9da07b24c4b3da99e3dc1289416aaba11dec60ea21cd523783d30c4bc8ba",
+    "experiments/protection_triad_v01/run.py": "0a7d5c25def93bb57282fc26a8c13da83c0a730f44d2f565dfae3ca90ed2ddea",
+    "experiments/protection_triad_v01/shared_setup.py": "2aef9cc576d88e752bc565c018bd9bb63bfe1c00152de8a11d4c2aadd1e7c567",
+    "experiments/protection_triad_v01/test_audit.py": "d47a44fe6c97d2086e6088dbafa5101d19d5a96279ede8aac8dbe6a8753c8a3a",
+    "experiments/protection_triad_v01/test_models.py": "effdfe29928db962c540554d330a4d28315676801b99f76ea29b7107744ed602"
+  },
+  "development_exposure": "Hand fixtures and legacy-baseline qualification; no confirmatory real-world claims.",
+  "no_new_arm_enumeration_before_registration": true,
+  "plan": {
+    "bounds": {
+      "cpu_seconds": 180,
+      "cpus": 1,
+      "file_mib": 128,
+      "gpu": false,
+      "memory_mib": 512,
+      "min_free_gib": 2,
+      "nice": 19,
+      "total_output_mib": 512,
+      "wall_seconds": 300
+    },
+    "claim": "F0_UNCALIBRATED_FINITE_INPUT_CONTRACTS",
+    "contrasts": [
+      [
+        "10",
+        "00"
+      ],
+      [
+        "11",
+        "01"
+      ],
+      [
+        "01",
+        "00"
+      ],
+      [
+        "11",
+        "10"
+      ],
+      [
+        "11",
+        "00"
+      ],
+      [
+        "label",
+        "00"
+      ]
+    ],
+    "date_jst": "2026-12-01",
+    "horizon": 8,
+    "orders": [
+      "primary",
+      "reverse"
+    ],
+    "pre_enumeration": "Hand fixtures and complete 576-pair legacy baseline qualification are development/engineering checks, not held-out evidence.",
+    "profiles": {
+      "00": [
+        0,
+        0
+      ],
+      "01": [
+        0,
+        1
+      ],
+      "10": [
+        1,
+        0
+      ],
+      "11": [
+        1,
+        1
+      ],
+      "label": [
+        0,
+        0
+      ]
+    },
+    "readout": "All paired increases/decreases/ties per metric and order; first witnesses; person-specific ordinary-service losses. No p-values, population weights, winner selection, or tuning.",
+    "stop": "Any test, qualification, source, ledger, replay, audit, or resource failure stops the campaign. Preserve partials; no automatic retry or expanded ceiling.",
+    "studies": {
+      "delivery_reservation": {
+        "axes": {
+          "B": [
+            6,
+            10
+          ],
+          "D": [
+            3,
+            5,
+            7
+          ],
+          "L": [
+            1,
+            3
+          ],
+          "assistance": [
+            0,
+            1
+          ],
+          "capacity": [
+            "base",
+            "ready",
+            "delayed"
+          ],
+          "q": [
+            1,
+            3
+          ],
+          "w": [
+            1,
+            2
+          ]
+        },
+        "factors": [
+          "cash_reservation",
+          "time_booking"
+        ],
+        "records": 2880,
+        "worlds": 288
+      },
+      "disagreement_continuity": {
+        "axes": {
+          "B": [
+            4,
+            6,
+            8
+          ],
+          "D": [
+            3,
+            5,
+            7
+          ],
+          "F": [
+            0,
+            2,
+            4
+          ],
+          "agreement_at": [
+            1,
+            4,
+            9
+          ],
+          "authorized": [
+            0,
+            2,
+            4
+          ],
+          "capacity": [
+            1,
+            2
+          ],
+          "funding_at": [
+            1,
+            4,
+            9
+          ],
+          "setup": [
+            0,
+            1
+          ]
+        },
+        "factors": [
+          "split_gate",
+          "cash_reservation"
+        ],
+        "records": 29160,
+        "worlds": 2916
+      },
+      "shared_setup": {
+        "axes": {
+          "D": [
+            2,
+            4,
+            6
+          ],
+          "H": [
+            1,
+            2,
+            4
+          ],
+          "capacity": [
+            1,
+            2
+          ],
+          "coordination": [
+            0,
+            1
+          ],
+          "liquidity": [
+            "equal",
+            "first",
+            "last"
+          ],
+          "wealth": [
+            1,
+            2,
+            3
+          ]
+        },
+        "factors": [
+          "shared_setup",
+          "pooled_liquidity"
+        ],
+        "records": 3240,
+        "worlds": 324
+      }
+    },
+    "version": "protection_triad_v01"
+  },
+  "profile_order": [
+    "00",
+    "10",
+    "01",
+    "11",
+    "label"
+  ],
+  "registered_utc": "2026-12-01T05:54:51.433697+00:00",
+  "run_id": "20261201_r1",
+  "source_commit": "45ca4145c398609a6911fbe011f29c9bc5936715"
+}
