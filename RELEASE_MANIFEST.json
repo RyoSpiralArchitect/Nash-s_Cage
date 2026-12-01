@@ -402,18 +402,18 @@
     },
     "paper/nashs_cage_rvcim_v0_8.tex": {
       "role": "research revision manuscript v0.8 TeX",
-      "bytes": 137083,
-      "sha256": "a61f1b696b325a21e796b3bed5c9e2f3eefc5fd5bfc836e1a4897c761cd93e58"
+      "bytes": 137284,
+      "sha256": "6cc6eddfc6b1ed48a8bb53867291e4b4953734d7012c61b15819847f9e769bf3"
     },
     "paper/nashs_cage_rvcim_v0_8.pdf": {
       "role": "research revision manuscript v0.8 PDF",
-      "bytes": 315713,
-      "sha256": "2c0696befc6d6280232f0e778c0ff7c2c04fbd32fec4d65ceed0bccfe0b6f8f0"
+      "bytes": 316958,
+      "sha256": "3d09c2f2c4a234f5b2218ea33206750415142554da7541ed10b6366522020741"
     },
     "paper/references_v0_8.bib": {
       "role": "bibliography for research revision manuscript v0.8",
-      "bytes": 28359,
-      "sha256": "dbb92e233ddf9585b98ea5056ccdef80e7fea8fec9ce58aab949e164c0536a96"
+      "bytes": 29215,
+      "sha256": "3f39e308eff1bb669f2dcd1ce39377b22a017cd2ad0cbbe26b86428c50419652"
     }
   }
 }
