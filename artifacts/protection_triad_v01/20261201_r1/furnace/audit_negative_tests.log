@@ -1,0 +1,10 @@
+test_corrupted_metrics_rejected (__main__.AuditTests.test_corrupted_metrics_rejected) ... ok
+test_deleted_payment_rejected (__main__.AuditTests.test_deleted_payment_rejected) ... ok
+test_double_work_rejected (__main__.AuditTests.test_double_work_rejected) ... ok
+test_ledger_conservation_tamper_rejected (__main__.AuditTests.test_ledger_conservation_tamper_rejected) ... ok
+test_small_fixture_ledger_and_summary (__main__.AuditTests.test_small_fixture_ledger_and_summary) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK

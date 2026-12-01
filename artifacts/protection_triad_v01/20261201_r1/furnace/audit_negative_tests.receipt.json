@@ -1,0 +1,26 @@
+{
+  "bounds": {
+    "cpu_seconds": 180,
+    "cpus": 1,
+    "file_mib": 128,
+    "gpu": false,
+    "memory_mib": 512,
+    "min_free_gib": 2,
+    "nice": 19,
+    "total_output_mib": 512,
+    "wall_seconds": 300
+  },
+  "bytes": 4302,
+  "command": [
+    "/usr/bin/python3",
+    "experiments/protection_triad_v01/test_audit.py",
+    "-v"
+  ],
+  "finished_utc": "2026-12-01T05:55:42.001290+00:00",
+  "log_sha256": "e47392514bc9197d00b182406f6583a7086b08ad49b0c53a901eca35c2d61440",
+  "returncode": 0,
+  "seconds": 0.204403,
+  "stage": "audit_negative_tests",
+  "started_utc": "2026-12-01T05:55:41.796894+00:00",
+  "stop_reason": null
+}

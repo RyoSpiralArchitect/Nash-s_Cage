@@ -1,0 +1,31 @@
+test_corrupted_metrics_rejected (test_audit.AuditTests.test_corrupted_metrics_rejected) ... ok
+test_deleted_payment_rejected (test_audit.AuditTests.test_deleted_payment_rejected) ... ok
+test_double_work_rejected (test_audit.AuditTests.test_double_work_rejected) ... ok
+test_ledger_conservation_tamper_rejected (test_audit.AuditTests.test_ledger_conservation_tamper_rejected) ... ok
+test_small_fixture_ledger_and_summary (test_audit.AuditTests.test_small_fixture_ledger_and_summary) ... ok
+test_cash_rejects_overdraft (test_models.Models.test_cash_rejects_overdraft) ... ok
+test_catalogue_arithmetic (test_models.Models.test_catalogue_arithmetic) ... ok
+test_continuity_future_money_not_spendable (test_models.Models.test_continuity_future_money_not_spendable) ... ok
+test_continuity_idle_reserve_retained (test_models.Models.test_continuity_idle_reserve_retained) ... ok
+test_continuity_immediate_agreement_control (test_models.Models.test_continuity_immediate_agreement_control) ... ok
+test_continuity_no_unauthorized_action (test_models.Models.test_continuity_no_unauthorized_action) ... ok
+test_continuity_unaffordable_split_preserves_old_route (test_models.Models.test_continuity_unaffordable_split_preserves_old_route) ... ok
+test_continuity_zero_authority_control (test_models.Models.test_continuity_zero_authority_control) ... ok
+test_invalid_inputs (test_models.Models.test_invalid_inputs) ... ok
+test_label_control (test_models.Models.test_label_control) ... ok
+test_legacy_baseline_qualification (test_models.Models.test_legacy_baseline_qualification) ... ok
+test_reservation_deny_releases (test_models.Models.test_reservation_deny_releases) ... ok
+test_reservation_hand_trace (test_models.Models.test_reservation_hand_trace) ... ok
+test_reservation_nonanticipation_prefix (test_models.Models.test_reservation_nonanticipation_prefix) ... ok
+test_reservation_ordinary_slots (test_models.Models.test_reservation_ordinary_slots) ... ok
+test_reservation_unsubmitted_in_denominator (test_models.Models.test_reservation_unsubmitted_in_denominator) ... ok
+test_shared_all_payers_gate (test_models.Models.test_shared_all_payers_gate) ... ok
+test_shared_coordination_paid_and_delayed (test_models.Models.test_shared_coordination_paid_and_delayed) ... ok
+test_shared_fractional_cost_no_rounding (test_models.Models.test_shared_fractional_cost_no_rounding) ... ok
+test_shared_pool_cost_incidence_visible (test_models.Models.test_shared_pool_cost_incidence_visible) ... ok
+test_shared_singleton_control (test_models.Models.test_shared_singleton_control) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.045s
+
+OK

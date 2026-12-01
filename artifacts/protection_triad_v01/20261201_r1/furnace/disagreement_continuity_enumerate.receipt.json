@@ -1,0 +1,32 @@
+{
+  "bounds": {
+    "cpu_seconds": 180,
+    "cpus": 1,
+    "file_mib": 128,
+    "gpu": false,
+    "memory_mib": 512,
+    "min_free_gib": 2,
+    "nice": 19,
+    "total_output_mib": 512,
+    "wall_seconds": 300
+  },
+  "bytes": 1285893,
+  "command": [
+    "/usr/bin/python3",
+    "experiments/protection_triad_v01/run.py",
+    "run",
+    "--study",
+    "disagreement_continuity",
+    "--registration",
+    "/home/ryospiralarchitect/nash-cage-runs/20261201-protection-triad/registration_20261201_r1.json",
+    "--out",
+    "/home/ryospiralarchitect/nash-cage-runs/20261201-protection-triad/repo/artifacts/protection_triad_v01/20261201_r1/disagreement_continuity"
+  ],
+  "finished_utc": "2026-12-01T05:55:45.259103+00:00",
+  "log_sha256": "ed13c8277fdba85c31ff528bc4fb9a853fbc1854157253841382d0d5da91233d",
+  "returncode": 0,
+  "seconds": 1.613238,
+  "stage": "disagreement_continuity_enumerate",
+  "started_utc": "2026-12-01T05:55:43.645900+00:00",
+  "stop_reason": null
+}

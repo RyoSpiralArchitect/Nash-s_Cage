@@ -1,0 +1,325 @@
+{
+  "definition": "11 versus 00; target_on_time increases, at least one previously timely ordinary case loses timely service, ordinary total does not fall.",
+  "status": "POSTHOC_DESCRIPTIVE",
+  "studies": {
+    "delivery_reservation": {
+      "orders": {
+        "primary": {
+          "first": null,
+          "masked_loss": 0,
+          "pairs": 288
+        },
+        "reverse": {
+          "first": null,
+          "masked_loss": 0,
+          "pairs": 288
+        }
+      },
+      "records_sha256": "d0fc5562b6cd6f25070bbc02b2f5f5813432f2ea86ce0d6827d60c3f8d20aeec"
+    },
+    "disagreement_continuity": {
+      "orders": {
+        "primary": {
+          "first": null,
+          "masked_loss": 0,
+          "pairs": 2916
+        },
+        "reverse": {
+          "first": null,
+          "masked_loss": 0,
+          "pairs": 2916
+        }
+      },
+      "records_sha256": "5803560f5219a2d0c2d0706c6a0186802dc5a14c2ace8bf310b9c74443d8db36"
+    },
+    "shared_setup": {
+      "orders": {
+        "primary": {
+          "first": {
+            "baseline": {
+              "F0": {
+                "applied": true,
+                "deadline": 0,
+                "decision": null,
+                "delivered": 0,
+                "eligible": true,
+                "group": "floor",
+                "review_end": null,
+                "review_start": null
+              },
+              "F1": {
+                "applied": true,
+                "deadline": 0,
+                "decision": null,
+                "delivered": 0,
+                "eligible": true,
+                "group": "floor",
+                "review_end": null,
+                "review_start": null
+              },
+              "R0": {
+                "applied": true,
+                "deadline": 8,
+                "decision": null,
+                "delivered": null,
+                "eligible": true,
+                "group": "ordinary",
+                "review_end": null,
+                "review_start": null
+              },
+              "R1": {
+                "applied": true,
+                "deadline": 8,
+                "decision": null,
+                "delivered": 8,
+                "eligible": true,
+                "group": "ordinary",
+                "review_end": null,
+                "review_start": null
+              },
+              "T0": {
+                "applied": true,
+                "deadline": 2,
+                "decision": null,
+                "delivered": null,
+                "eligible": true,
+                "group": "target",
+                "review_end": null,
+                "review_start": null
+              },
+              "T1": {
+                "applied": true,
+                "deadline": 2,
+                "decision": null,
+                "delivered": 1,
+                "eligible": true,
+                "group": "target",
+                "review_end": null,
+                "review_start": null
+              }
+            },
+            "combined": {
+              "F0": {
+                "applied": true,
+                "deadline": 0,
+                "decision": null,
+                "delivered": 0,
+                "eligible": true,
+                "group": "floor",
+                "review_end": null,
+                "review_start": null
+              },
+              "F1": {
+                "applied": true,
+                "deadline": 0,
+                "decision": null,
+                "delivered": 0,
+                "eligible": true,
+                "group": "floor",
+                "review_end": null,
+                "review_start": null
+              },
+              "R0": {
+                "applied": true,
+                "deadline": 8,
+                "decision": null,
+                "delivered": 8,
+                "eligible": true,
+                "group": "ordinary",
+                "review_end": null,
+                "review_start": null
+              },
+              "R1": {
+                "applied": true,
+                "deadline": 8,
+                "decision": null,
+                "delivered": null,
+                "eligible": true,
+                "group": "ordinary",
+                "review_end": null,
+                "review_start": null
+              },
+              "T0": {
+                "applied": true,
+                "deadline": 2,
+                "decision": null,
+                "delivered": 1,
+                "eligible": true,
+                "group": "target",
+                "review_end": null,
+                "review_start": null
+              },
+              "T1": {
+                "applied": true,
+                "deadline": 2,
+                "decision": null,
+                "delivered": 2,
+                "eligible": true,
+                "group": "target",
+                "review_end": null,
+                "review_start": null
+              }
+            },
+            "lost": [
+              "R1"
+            ],
+            "world": {
+              "D": 2,
+              "H": 2,
+              "capacity": 1,
+              "coordination": 0,
+              "liquidity": "last",
+              "wealth": 3
+            },
+            "world_id": "w0204"
+          },
+          "masked_loss": 17,
+          "pairs": 324
+        },
+        "reverse": {
+          "first": {
+            "baseline": {
+              "F0": {
+                "applied": true,
+                "deadline": 0,
+                "decision": null,
+                "delivered": 0,
+                "eligible": true,
+                "group": "floor",
+                "review_end": null,
+                "review_start": null
+              },
+              "F1": {
+                "applied": true,
+                "deadline": 0,
+                "decision": null,
+                "delivered": 0,
+                "eligible": true,
+                "group": "floor",
+                "review_end": null,
+                "review_start": null
+              },
+              "R0": {
+                "applied": true,
+                "deadline": 8,
+                "decision": null,
+                "delivered": 8,
+                "eligible": true,
+                "group": "ordinary",
+                "review_end": null,
+                "review_start": null
+              },
+              "R1": {
+                "applied": true,
+                "deadline": 8,
+                "decision": null,
+                "delivered": null,
+                "eligible": true,
+                "group": "ordinary",
+                "review_end": null,
+                "review_start": null
+              },
+              "T0": {
+                "applied": true,
+                "deadline": 2,
+                "decision": null,
+                "delivered": 1,
+                "eligible": true,
+                "group": "target",
+                "review_end": null,
+                "review_start": null
+              },
+              "T1": {
+                "applied": true,
+                "deadline": 2,
+                "decision": null,
+                "delivered": null,
+                "eligible": true,
+                "group": "target",
+                "review_end": null,
+                "review_start": null
+              }
+            },
+            "combined": {
+              "F0": {
+                "applied": true,
+                "deadline": 0,
+                "decision": null,
+                "delivered": 0,
+                "eligible": true,
+                "group": "floor",
+                "review_end": null,
+                "review_start": null
+              },
+              "F1": {
+                "applied": true,
+                "deadline": 0,
+                "decision": null,
+                "delivered": 0,
+                "eligible": true,
+                "group": "floor",
+                "review_end": null,
+                "review_start": null
+              },
+              "R0": {
+                "applied": true,
+                "deadline": 8,
+                "decision": null,
+                "delivered": null,
+                "eligible": true,
+                "group": "ordinary",
+                "review_end": null,
+                "review_start": null
+              },
+              "R1": {
+                "applied": true,
+                "deadline": 8,
+                "decision": null,
+                "delivered": 8,
+                "eligible": true,
+                "group": "ordinary",
+                "review_end": null,
+                "review_start": null
+              },
+              "T0": {
+                "applied": true,
+                "deadline": 2,
+                "decision": null,
+                "delivered": 2,
+                "eligible": true,
+                "group": "target",
+                "review_end": null,
+                "review_start": null
+              },
+              "T1": {
+                "applied": true,
+                "deadline": 2,
+                "decision": null,
+                "delivered": 1,
+                "eligible": true,
+                "group": "target",
+                "review_end": null,
+                "review_start": null
+              }
+            },
+            "lost": [
+              "R0"
+            ],
+            "world": {
+              "D": 2,
+              "H": 2,
+              "capacity": 1,
+              "coordination": 0,
+              "liquidity": "first",
+              "wealth": 3
+            },
+            "world_id": "w0192"
+          },
+          "masked_loss": 17,
+          "pairs": 324
+        }
+      },
+      "records_sha256": "b84db42af2763c8038d347001459e067db9740345761c887c4a3a23b123cedfa"
+    }
+  }
+}

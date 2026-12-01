@@ -1,0 +1,11 @@
+{
+  "elapsed_seconds": 0.251555,
+  "files": {
+    "records.jsonl.gz": "d0fc5562b6cd6f25070bbc02b2f5f5813432f2ea86ce0d6827d60c3f8d20aeec",
+    "registration.json": "0d822e64988c269a39004e7fa18329e24be25bf01ab4543a0111d13735900914",
+    "summary.json": "5b75b1277b7232c3d26b73b584b871f949f19cc0ca3ece26ca3222f13295a087"
+  },
+  "records": 2880,
+  "status": "COMPLETE",
+  "study": "delivery_reservation"
+}

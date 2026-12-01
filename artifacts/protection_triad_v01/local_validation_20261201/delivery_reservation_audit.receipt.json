@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+    "experiments/protection_triad_v01/audit.py",
+    "--out",
+    "/Users/ryohiga/SpiralReality/Nash-s_Cage/artifacts/protection_triad_v01/20261201_r1/delivery_reservation"
+  ],
+  "elapsed_seconds": 0.1676977919996716,
+  "log_sha256": "c243847ac1ad77a11ce5a71be9a26f881bae8fad9b069d7eb6afc872868c9820",
+  "returncode": 0,
+  "stage": "delivery_reservation_audit"
+}

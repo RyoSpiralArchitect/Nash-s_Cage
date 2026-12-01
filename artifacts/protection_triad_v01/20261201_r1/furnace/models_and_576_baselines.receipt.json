@@ -1,0 +1,26 @@
+{
+  "bounds": {
+    "cpu_seconds": 180,
+    "cpus": 1,
+    "file_mib": 128,
+    "gpu": false,
+    "memory_mib": 512,
+    "min_free_gib": 2,
+    "nice": 19,
+    "total_output_mib": 512,
+    "wall_seconds": 300
+  },
+  "bytes": 3090,
+  "command": [
+    "/usr/bin/python3",
+    "experiments/protection_triad_v01/test_models.py",
+    "-v"
+  ],
+  "finished_utc": "2026-12-01T05:55:41.795634+00:00",
+  "log_sha256": "90f4c72f7f595484eee02f1db0af3d2a7e6a5eb4f7336287b9f22c4cbfa0fdbf",
+  "returncode": 0,
+  "seconds": 0.203018,
+  "stage": "models_and_576_baselines",
+  "started_utc": "2026-12-01T05:55:41.592648+00:00",
+  "stop_reason": null
+}
