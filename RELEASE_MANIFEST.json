@@ -27,8 +27,8 @@
     },
     "Makefile": {
       "role": "verification and experiment orchestration",
-      "bytes": 5962,
-      "sha256": "b78e175a130a2f6085c7be7aeb58d94d4f0a45b01b0962fa0e9b452ca65ed5e2"
+      "bytes": 6199,
+      "sha256": "5f99b84669f7af0012c8dd6c8606000db1d31380b6fad967cf462c386032face"
     },
     "artifacts/feasibility_v03/comparison.md": {
       "bytes": 2943,
@@ -312,8 +312,8 @@
     },
     "tools/tests/test_verify_release.py": {
       "role": "release-verifier contract tests",
-      "bytes": 32964,
-      "sha256": "1e14eebe258de51620d8446504b75ef3fefcba5ad4aa48c84aa67ad98bf25452"
+      "bytes": 33166,
+      "sha256": "b7480eb846292d215abccd7de15c17615dd72c6c71cd295d95e531304e96ae25"
     },
     "tools/verify_reference_replay.py": {
       "bytes": 6147,
@@ -322,8 +322,8 @@
     },
     "tools/verify_release.py": {
       "role": "fail-closed release-tree verifier",
-      "bytes": 37987,
-      "sha256": "5bd7e73b48138c4ffc68d5920c7c25a29dc30e11f0dffc8ed01bc36560547f87"
+      "bytes": 38440,
+      "sha256": "443666d0f6d0e43da0a06208ce52ea4c95a060709ef5638243892d7a581b6600"
     },
     "paper/nashs_cage_rvcim_v0_3.tex": {
       "role": "research revision manuscript v0.3 TeX",
@@ -399,6 +399,21 @@
       "role": "bibliography for research revision manuscript v0.7",
       "bytes": 26125,
       "sha256": "720c5db5a74e79cf49b5e46db8791f2b8cde74e5882044d34327f4a87866d170"
+    },
+    "paper/nashs_cage_rvcim_v0_8.tex": {
+      "role": "research revision manuscript v0.8 TeX",
+      "bytes": 137083,
+      "sha256": "a61f1b696b325a21e796b3bed5c9e2f3eefc5fd5bfc836e1a4897c761cd93e58"
+    },
+    "paper/nashs_cage_rvcim_v0_8.pdf": {
+      "role": "research revision manuscript v0.8 PDF",
+      "bytes": 315713,
+      "sha256": "2c0696befc6d6280232f0e778c0ff7c2c04fbd32fec4d65ceed0bccfe0b6f8f0"
+    },
+    "paper/references_v0_8.bib": {
+      "role": "bibliography for research revision manuscript v0.8",
+      "bytes": 28359,
+      "sha256": "dbb92e233ddf9585b98ea5056ccdef80e7fea8fec9ce58aab949e164c0536a96"
     }
   }
 }

@@ -14,8 +14,10 @@ The catalogue distinguishes prior contributions, study limitations, what we actu
 and this project's interpretations. It includes existing institutional practices and critical
 literature, not only supporting papers. Adding sources does not advance the F0 claim level.
 
-The current [manuscript v0.7](paper/nashs_cage_rvcim_v0_7.pdf) adds a short reading
-of the [project-clock assay](docs/research/2026-12-01-portfolio-clock/RESULTS.ja.md).
+The current [manuscript v0.8](paper/nashs_cage_rvcim_v0_8.pdf) adds a
+[post-conference reading of COP31](docs/research/2026-12-02-manuscript-v08/README.ja.md):
+non-adoption of a cover proposal, existing authority, finance, and actual delivery
+are distinct. It retains the [project-clock assay](docs/research/2026-12-01-portfolio-clock/RESULTS.ja.md).
 Real public project IDs and administrative dates drive a synthetic queue. Reusing
 released delivery slots can advance some cases while delaying reviews for others.
 The [follow-up audit](docs/research/2026-12-01-portfolio-clock/FOLLOWUP.ja.md)
@@ -23,9 +25,9 @@ distinguishes recorded dates, simulated deadline transitions, and the narrower
 hypothesis about staff capacity shared between stages. It estimates neither real
 institutional effects nor actual protection of recipients.
 
-Earlier manuscripts v0.1--v0.6, theory, designs, and frozen outcomes are preserved.
-The [v0.7 source](paper/nashs_cage_rvcim_v0_7.tex) and
-[revision record](docs/research/2026-12-01-manuscript-v07/README.ja.md) locate the
+Earlier manuscripts v0.1--v0.7, theory, designs, and frozen outcomes are preserved.
+The [v0.8 source](paper/nashs_cage_rvcim_v0_8.tex) and
+[verification record](docs/research/2026-12-02-manuscript-v08/VALIDATION.ja.md) locate the
 changes. The waiting and project-clock assays have separate CI replay and recount
 jobs, in addition to the root `make verify` release checks.
 
