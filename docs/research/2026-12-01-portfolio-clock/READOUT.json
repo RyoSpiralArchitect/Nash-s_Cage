@@ -1,0 +1,480 @@
+{
+  "descriptive_third_difference_positive_zero_negative": [
+    23,
+    228,
+    21
+  ],
+  "diagnostics": {
+    "000": {
+      "delivered": 29174,
+      "denied": 9527,
+      "free_cash": 75936,
+      "moved": 0,
+      "never_reviewed": 112523,
+      "reviews": 38701,
+      "spent_floor": 16592,
+      "spent_setup": 38701,
+      "supplied_slots": 99552,
+      "used_slots": 84467
+    },
+    "001": {
+      "delivered": 29059,
+      "denied": 9501,
+      "free_cash": 76333,
+      "moved": 17622,
+      "never_reviewed": 112664,
+      "reviews": 38560,
+      "spent_floor": 16592,
+      "spent_setup": 38560,
+      "supplied_slots": 99552,
+      "used_slots": 84211
+    },
+    "010": {
+      "delivered": 29751,
+      "denied": 9704,
+      "free_cash": 73851,
+      "moved": 0,
+      "never_reviewed": 111769,
+      "reviews": 39455,
+      "spent_floor": 16592,
+      "spent_setup": 39455,
+      "supplied_slots": 99552,
+      "used_slots": 85798
+    },
+    "011": {
+      "delivered": 29663,
+      "denied": 9684,
+      "free_cash": 74155,
+      "moved": 20106,
+      "never_reviewed": 111877,
+      "reviews": 39347,
+      "spent_floor": 16592,
+      "spent_setup": 39347,
+      "supplied_slots": 99552,
+      "used_slots": 85602
+    },
+    "100": {
+      "delivered": 29670,
+      "denied": 9673,
+      "free_cash": 77605,
+      "moved": 0,
+      "never_reviewed": 111881,
+      "reviews": 39343,
+      "spent_floor": 16592,
+      "spent_setup": 35894,
+      "supplied_slots": 99552,
+      "used_slots": 85605
+    },
+    "101": {
+      "delivered": 29554,
+      "denied": 9652,
+      "free_cash": 78011,
+      "moved": 18050,
+      "never_reviewed": 112018,
+      "reviews": 39206,
+      "spent_floor": 16592,
+      "spent_setup": 35741,
+      "supplied_slots": 99552,
+      "used_slots": 85352
+    },
+    "110": {
+      "delivered": 30257,
+      "denied": 9854,
+      "free_cash": 75522,
+      "moved": 0,
+      "never_reviewed": 111113,
+      "reviews": 40111,
+      "spent_floor": 16592,
+      "spent_setup": 36622,
+      "supplied_slots": 99552,
+      "used_slots": 86960
+    },
+    "111": {
+      "delivered": 30162,
+      "denied": 9835,
+      "free_cash": 75924,
+      "moved": 20655,
+      "never_reviewed": 111227,
+      "reviews": 39997,
+      "spent_floor": 16592,
+      "spent_setup": 36429,
+      "supplied_slots": 99552,
+      "used_slots": 86751
+    }
+  },
+  "first_registered_witnesses": {
+    "111-000:gain": {
+      "arms": {
+        "000": {
+          "events": [
+            [
+              1,
+              "arrive",
+              "P001157",
+              4
+            ],
+            [
+              4,
+              "review_book",
+              "P001157",
+              1,
+              6
+            ],
+            [
+              5,
+              "approved",
+              "P001157"
+            ],
+            [
+              6,
+              "delivered",
+              "P001157"
+            ]
+          ],
+          "week": 6
+        },
+        "111": {
+          "events": [
+            [
+              1,
+              "arrive",
+              "P001157",
+              4
+            ],
+            [
+              4,
+              "review_book",
+              "P001157",
+              1,
+              6
+            ],
+            [
+              5,
+              "approved",
+              "P001157"
+            ],
+            [
+              5,
+              "pull_forward",
+              "P001157",
+              6
+            ],
+            [
+              5,
+              "delivered",
+              "P001157"
+            ]
+          ],
+          "week": 5
+        }
+      },
+      "arrival": 1,
+      "deadline": 5,
+      "id": "P001157",
+      "liquidity": 8,
+      "reverse": 0,
+      "slots": 4,
+      "year": 1990
+    },
+    "111-000:loss": {
+      "arms": {
+        "000": {
+          "events": [
+            [
+              4,
+              "arrive",
+              "P007709",
+              4
+            ],
+            [
+              6,
+              "review_book",
+              "P007709",
+              1,
+              8
+            ],
+            [
+              7,
+              "approved",
+              "P007709"
+            ],
+            [
+              8,
+              "delivered",
+              "P007709"
+            ]
+          ],
+          "week": 8
+        },
+        "111": {
+          "events": [
+            [
+              4,
+              "arrive",
+              "P007709",
+              4
+            ],
+            [
+              7,
+              "review_book",
+              "P007709",
+              1,
+              9
+            ],
+            [
+              8,
+              "approved",
+              "P007709"
+            ],
+            [
+              9,
+              "delivered",
+              "P007709"
+            ]
+          ],
+          "week": 9
+        }
+      },
+      "arrival": 4,
+      "deadline": 8,
+      "id": "P007709",
+      "liquidity": 8,
+      "reverse": 0,
+      "slots": 8,
+      "year": 1990
+    },
+    "111-110:gain": {
+      "arms": {
+        "110": {
+          "events": [
+            [
+              1,
+              "arrive",
+              "P001157",
+              4
+            ],
+            [
+              4,
+              "review_book",
+              "P001157",
+              1,
+              6
+            ],
+            [
+              5,
+              "approved",
+              "P001157"
+            ],
+            [
+              6,
+              "delivered",
+              "P001157"
+            ]
+          ],
+          "week": 6
+        },
+        "111": {
+          "events": [
+            [
+              1,
+              "arrive",
+              "P001157",
+              4
+            ],
+            [
+              4,
+              "review_book",
+              "P001157",
+              1,
+              6
+            ],
+            [
+              5,
+              "approved",
+              "P001157"
+            ],
+            [
+              5,
+              "pull_forward",
+              "P001157",
+              6
+            ],
+            [
+              5,
+              "delivered",
+              "P001157"
+            ]
+          ],
+          "week": 5
+        }
+      },
+      "arrival": 1,
+      "deadline": 5,
+      "id": "P001157",
+      "liquidity": 8,
+      "reverse": 0,
+      "slots": 4,
+      "year": 1990
+    },
+    "111-110:loss": {
+      "arms": {
+        "110": {
+          "events": [
+            [
+              4,
+              "arrive",
+              "P002949",
+              4
+            ],
+            [
+              6,
+              "review_book",
+              "P002949",
+              1,
+              8
+            ],
+            [
+              7,
+              "approved",
+              "P002949"
+            ],
+            [
+              8,
+              "delivered",
+              "P002949"
+            ]
+          ],
+          "week": 8
+        },
+        "111": {
+          "events": [
+            [
+              4,
+              "arrive",
+              "P002949",
+              4
+            ],
+            [
+              7,
+              "review_book",
+              "P002949",
+              1,
+              9
+            ],
+            [
+              8,
+              "approved",
+              "P002949"
+            ],
+            [
+              9,
+              "delivered",
+              "P002949"
+            ]
+          ],
+          "week": 9
+        }
+      },
+      "arrival": 4,
+      "deadline": 8,
+      "id": "P002949",
+      "liquidity": 8,
+      "reverse": 0,
+      "slots": 4,
+      "year": 1990
+    }
+  },
+  "posthoc_111_minus_110_by_recorded_date": {
+    "june30": {
+      "both": 3,
+      "gained": 1,
+      "n": 24848,
+      "neither": 24844
+    },
+    "other_dates": {
+      "both": 2996,
+      "gained": 772,
+      "lost": 87,
+      "n": 126376,
+      "neither": 122521
+    }
+  },
+  "registered_comparisons": {
+    "111-000": {
+      "by_resources": {
+        "16/4": {
+          "gained": 296,
+          "lost": 5
+        },
+        "16/8": {
+          "gained": 1035,
+          "lost": 1
+        },
+        "8/4": {
+          "gained": 291,
+          "lost": 3
+        },
+        "8/8": {
+          "gained": 613,
+          "lost": 9
+        }
+      },
+      "cells_loss": 16,
+      "net_gain_tie_loss": [
+        270,
+        2,
+        0
+      ],
+      "nondecrease_with_loss": 16,
+      "totals": {
+        "after": 3772,
+        "before": 1555,
+        "both": 1537,
+        "gained": 2235,
+        "lost": 18,
+        "n": 151224,
+        "neither": 147434
+      },
+      "unique_gained": 907,
+      "unique_lost": 14
+    },
+    "111-110": {
+      "by_resources": {
+        "16/4": {
+          "gained": 73,
+          "lost": 23
+        },
+        "16/8": {
+          "gained": 351,
+          "lost": 31
+        },
+        "8/4": {
+          "gained": 80,
+          "lost": 25
+        },
+        "8/8": {
+          "gained": 269,
+          "lost": 8
+        }
+      },
+      "cells_loss": 66,
+      "net_gain_tie_loss": [
+        203,
+        56,
+        13
+      ],
+      "nondecrease_with_loss": 53,
+      "totals": {
+        "after": 3772,
+        "before": 3086,
+        "both": 2999,
+        "gained": 773,
+        "lost": 87,
+        "n": 151224,
+        "neither": 147365
+      },
+      "unique_gained": 455,
+      "unique_lost": 62
+    }
+  }
+}
