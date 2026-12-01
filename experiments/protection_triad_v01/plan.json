@@ -1,0 +1,33 @@
+{
+  "version": "protection_triad_v01",
+  "claim": "F0_UNCALIBRATED_FINITE_INPUT_CONTRACTS",
+  "date_jst": "2026-12-01",
+  "horizon": 8,
+  "orders": ["primary", "reverse"],
+  "profiles": {"00": [0, 0], "10": [1, 0], "01": [0, 1], "11": [1, 1], "label": [0, 0]},
+  "contrasts": [["10", "00"], ["11", "01"], ["01", "00"], ["11", "10"], ["11", "00"], ["label", "00"]],
+  "bounds": {"wall_seconds": 300, "cpu_seconds": 180, "memory_mib": 512, "file_mib": 128, "total_output_mib": 512, "min_free_gib": 2, "cpus": 1, "nice": 19, "gpu": false},
+  "studies": {
+    "shared_setup": {
+      "axes": {"H": [1, 2, 4], "wealth": [1, 2, 3], "liquidity": ["equal", "first", "last"], "D": [2, 4, 6], "capacity": [1, 2], "coordination": [0, 1]},
+      "worlds": 324,
+      "records": 3240,
+      "factors": ["shared_setup", "pooled_liquidity"]
+    },
+    "delivery_reservation": {
+      "axes": {"B": [6, 10], "w": [1, 2], "D": [3, 5, 7], "L": [1, 3], "q": [1, 3], "assistance": [0, 1], "capacity": ["base", "ready", "delayed"]},
+      "worlds": 288,
+      "records": 2880,
+      "factors": ["cash_reservation", "time_booking"]
+    },
+    "disagreement_continuity": {
+      "axes": {"B": [4, 6, 8], "F": [0, 2, 4], "funding_at": [1, 4, 9], "agreement_at": [1, 4, 9], "D": [3, 5, 7], "authorized": [0, 2, 4], "capacity": [1, 2], "setup": [0, 1]},
+      "worlds": 2916,
+      "records": 29160,
+      "factors": ["split_gate", "cash_reservation"]
+    }
+  },
+  "readout": "All paired increases/decreases/ties per metric and order; first witnesses; person-specific ordinary-service losses. No p-values, population weights, winner selection, or tuning.",
+  "pre_enumeration": "Hand fixtures and complete 576-pair legacy baseline qualification are development/engineering checks, not held-out evidence.",
+  "stop": "Any test, qualification, source, ledger, replay, audit, or resource failure stops the campaign. Preserve partials; no automatic retry or expanded ceiling."
+}
