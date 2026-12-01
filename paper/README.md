@@ -2,14 +2,14 @@
 
 This directory contains an operator-attested preserved v0.1 manuscript and an operator-attested regenerated v0.2 executability revision. The repository distinguishes those attestations from identities independently anchored in repository history.
 
-The current research manuscript is **v0.6 (13 November 2026)**:
-[`nashs_cage_rvcim_v0_6.pdf`](nashs_cage_rvcim_v0_6.pdf),
-[TeX](nashs_cage_rvcim_v0_6.tex), and [dedicated bibliography](references_v0_6.bib).
-It preserves v0.1--v0.5 and all frozen outcomes, adds COP31 agency/hope source reading,
-integrates access, capacity, and remedy theory, and specifies another unexecuted study.
-Hope, intention, feasible action, delivery, and restoration are distinct claims.
-No new research experiment is run; real institutional effects remain untested.
-See the [revision and validation record](../docs/research/2026-11-13-manuscript-v06/README.ja.md).
+The current research manuscript is **v0.7 (1 December 2026)**:
+[`nashs_cage_rvcim_v0_7.pdf`](nashs_cage_rvcim_v0_7.pdf),
+[TeX](nashs_cage_rvcim_v0_7.tex), and [dedicated bibliography](references_v0_7.bib).
+It preserves v0.1--v0.6 and the frozen studies, and adds the project-clock
+counterexample and a narrower candidate about shared review/delivery capacity.
+The queue uses observed administrative inputs and synthetic outcomes. It
+does not identify real institutional effects. See the
+[revision and validation record](../docs/research/2026-12-01-manuscript-v07/README.ja.md).
 The historical provenance discussion below concerns v0.1/v0.2, not a new attestation of their origin.
 
 ## Files
@@ -40,7 +40,7 @@ From the repository root:
 make paper
 ```
 
-This builds v0.6. Use `make paper-v05`, `make paper-v04`, `make paper-v03`, or `make paper-v02` for the preserved research revisions.
+This builds v0.7. Use `make paper-v06`, `make paper-v05`, `make paper-v04`, `make paper-v03`, or `make paper-v02` for the preserved research revisions.
 The direct command below is specifically the historical v0.2 build.
 
 Or directly:
