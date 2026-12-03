@@ -72,7 +72,14 @@ def main():
         run(target, "audit/compare.py")
         require(digest(target / "audit/mask-recount.csv") == digest(ROOT / "audit/mask-recount.csv"),
                 "full independent CSV bytes")
-        require(obj(target / "audit/verified.json") == audit, "independent comparison")
+        # Frozen compare.py spells its digest keys using str(relative_path):
+        # POSIX separators in the archive, native separators on Windows.
+        # Translate only expected path labels; compare every field and digest.
+        native_hashes = {str(pathlib.Path(*pathlib.PurePosixPath(k).parts)): v
+                         for k, v in audit["sha256"].items()}
+        require(len(native_hashes) == len(audit["sha256"]), "unique audit paths")
+        require(obj(target / "audit/verified.json") == dict(audit, sha256=native_hashes),
+                "independent comparison (native path labels)")
         require(audit["status"] == "PASS" and audit["exact_fraction_values_compared"] == 891,
                 "audit decision")
     print("PASS: stored digests; exact primary replay; 33 cells x 27 independent values; original files unchanged.")
