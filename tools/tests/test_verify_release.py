@@ -10,6 +10,15 @@ from tools import verify_reference_replay, verify_release
 
 
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
+RESEARCH_MANUSCRIPT_FILES = {
+    f"paper/{name}"
+    for version in range(3, 10)
+    for name in (
+        f"nashs_cage_rvcim_v0_{version}.tex",
+        f"nashs_cage_rvcim_v0_{version}.pdf",
+        f"references_v0_{version}.bib",
+    )
+}
 SUSTAINED_REQUIRED_FILES = (
     "simulation/sustained.py",
     "simulation/tests/test_sustained.py",
@@ -69,8 +78,9 @@ class ReleaseVerificationTests(unittest.TestCase):
         )
         self.assertEqual([], failures)
 
-    def test_release_closure_has_exactly_seventy_nine_records(self) -> None:
-        self.assertEqual(79, len(verify_release.REQUIRED_FILES))
+    def test_release_closure_has_exactly_eighty_two_records(self) -> None:
+        self.assertEqual(82, len(verify_release.REQUIRED_FILES))
+        self.assertLessEqual(RESEARCH_MANUSCRIPT_FILES, verify_release.REQUIRED_FILES)
         self.assertEqual(
             verify_release.REQUIRED_FILES,
             frozenset(verify_release.EXPECTED_ROLES),
@@ -86,7 +96,7 @@ class ReleaseVerificationTests(unittest.TestCase):
         )
 
     def test_each_research_manuscript_file_is_required(self) -> None:
-        for relative in verify_release.MANUSCRIPT_V03_ROLES | verify_release.MANUSCRIPT_V04_ROLES | verify_release.MANUSCRIPT_V05_ROLES | verify_release.MANUSCRIPT_V06_ROLES | verify_release.MANUSCRIPT_V07_ROLES | verify_release.MANUSCRIPT_V08_ROLES:
+        for relative in sorted(RESEARCH_MANUSCRIPT_FILES):
             with self.subTest(relative=relative), tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
                 manifest = self.copy_release(root)
@@ -95,7 +105,7 @@ class ReleaseVerificationTests(unittest.TestCase):
                 self.assertIn(f"{relative}: missing regular file", failures)
 
     def test_each_research_manuscript_hash_is_checked(self) -> None:
-        for relative in verify_release.MANUSCRIPT_V03_ROLES | verify_release.MANUSCRIPT_V04_ROLES | verify_release.MANUSCRIPT_V05_ROLES | verify_release.MANUSCRIPT_V06_ROLES | verify_release.MANUSCRIPT_V07_ROLES | verify_release.MANUSCRIPT_V08_ROLES:
+        for relative in sorted(RESEARCH_MANUSCRIPT_FILES):
             with self.subTest(relative=relative), tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
                 manifest = self.copy_release(root)
@@ -108,7 +118,7 @@ class ReleaseVerificationTests(unittest.TestCase):
                 )
 
     def test_each_research_manuscript_manifest_record_is_required(self) -> None:
-        for relative in verify_release.MANUSCRIPT_V03_ROLES | verify_release.MANUSCRIPT_V04_ROLES | verify_release.MANUSCRIPT_V05_ROLES | verify_release.MANUSCRIPT_V06_ROLES | verify_release.MANUSCRIPT_V07_ROLES | verify_release.MANUSCRIPT_V08_ROLES:
+        for relative in sorted(RESEARCH_MANUSCRIPT_FILES):
             with self.subTest(relative=relative), tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
                 manifest_path = self.copy_release(root)
@@ -123,7 +133,8 @@ class ReleaseVerificationTests(unittest.TestCase):
 
     def test_manuscript_make_targets_and_output_destination_are_checked(self) -> None:
         for old, new, target in (
-            (" nashs_cage_rvcim_v0_8.tex", " nashs_cage_rvcim_v0_7.tex", "paper"),
+            (" nashs_cage_rvcim_v0_9.tex", " nashs_cage_rvcim_v0_8.tex", "paper"),
+            (" nashs_cage_rvcim_v0_8.tex", " nashs_cage_rvcim_v0_7.tex", "paper-v08"),
             (" nashs_cage_rvcim_v0_7.tex", " nashs_cage_rvcim_v0_6.tex", "paper-v07"),
             (" nashs_cage_rvcim_v0_6.tex", " nashs_cage_rvcim_v0_5.tex", "paper-v06"),
             (" nashs_cage_rvcim_v0_5.tex", " nashs_cage_rvcim_v0_4.tex", "paper-v05"),

@@ -208,6 +208,13 @@ MANUSCRIPT_V08_ROLES = {
 }
 REQUIRED_FILES = REQUIRED_FILES | frozenset(MANUSCRIPT_V08_ROLES)
 EXPECTED_ROLES.update(MANUSCRIPT_V08_ROLES)
+MANUSCRIPT_V09_ROLES = {
+    "paper/nashs_cage_rvcim_v0_9.tex": "research revision manuscript v0.9 TeX",
+    "paper/nashs_cage_rvcim_v0_9.pdf": "research revision manuscript v0.9 PDF",
+    "paper/references_v0_9.bib": "bibliography for research revision manuscript v0.9",
+}
+REQUIRED_FILES = REQUIRED_FILES | frozenset(MANUSCRIPT_V09_ROLES)
+EXPECTED_ROLES.update(MANUSCRIPT_V09_ROLES)
 PDF_FILES = frozenset(relative for relative in REQUIRED_FILES if relative.endswith(".pdf"))
 TEXT_FILES = REQUIRED_FILES - PDF_FILES
 EXECUTABLE_GLOBS = (
@@ -514,7 +521,8 @@ def verify_operational_semantics(root: Path) -> list[str]:
     makefile = texts.get("Makefile")
     if makefile is not None:
         for target, version in (
-            ("paper", "0_8"), ("paper-v07", "0_7"), ("paper-v06", "0_6"),
+            ("paper", "0_9"), ("paper-v08", "0_8"),
+            ("paper-v07", "0_7"), ("paper-v06", "0_6"),
             ("paper-v05", "0_5"), ("paper-v04", "0_4"), ("paper-v03", "0_3"),
             ("paper-v02", "0_2"),
         ):

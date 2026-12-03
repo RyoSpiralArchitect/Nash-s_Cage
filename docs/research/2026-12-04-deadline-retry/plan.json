@@ -1,0 +1,98 @@
+{
+  "id": "NC-DEADLINE-RETRY-01",
+  "version": 1,
+  "eligible": 8,
+  "types": [
+    "F",
+    "R",
+    "N"
+  ],
+  "policies": [
+    "breadth",
+    "reserve"
+  ],
+  "budgets": [
+    6,
+    8,
+    10
+  ],
+  "reserve_slots": 2,
+  "profiles": {
+    "front_easy": {
+      "p_first_quarters": [
+        3,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "q_retry_quarters": 2
+    },
+    "front_hard": {
+      "p_first_quarters": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      "q_retry_quarters": 2
+    },
+    "flat": {
+      "p_first_quarters": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "q_retry_quarters": 2
+    }
+  },
+  "homogeneous_sensitivity_quarters": {
+    "p": [
+      1,
+      2,
+      3
+    ],
+    "q": [
+      1,
+      2,
+      3
+    ]
+  },
+  "primary": {
+    "budget": 8,
+    "profiles": [
+      "front_easy",
+      "flat",
+      "front_hard"
+    ],
+    "estimand": "E[actual unique households reserve minus breadth] among eight eligible at start",
+    "criterion": "support uniform improvement only if all three primary differences strictly positive; mixed signs => order-dependent; no tuning"
+  },
+  "recording_expected_probability": {
+    "perfect": [
+      "1",
+      "1"
+    ],
+    "uniform": [
+      "1/3",
+      "1/3"
+    ],
+    "stage_biased": [
+      "1/3",
+      "1"
+    ]
+  },
+  "repeat": "exact product enumeration; no fitted parameters; no additional scenarios after launch"
+}

@@ -21,14 +21,14 @@
       "sha256": "e0a3ea0c979e9e4000895025067da9a2374b13254109bfb46cca0b03abe82d63"
     },
     ".github/workflows/verify.yml": {
-      "bytes": 11045,
+      "bytes": 11472,
       "role": "read-only cross-platform verification workflow",
-      "sha256": "25d7910ada6bf2704ef4e5605241ed96eca2f0db21bc1331f4b19346a82192d1"
+      "sha256": "9c873aca9cb1591b5d11cbf904f7200e55afc56549121bb737e190b996ea0af3"
     },
     "Makefile": {
       "role": "verification and experiment orchestration",
-      "bytes": 6199,
-      "sha256": "5f99b84669f7af0012c8dd6c8606000db1d31380b6fad967cf462c386032face"
+      "bytes": 6436,
+      "sha256": "19822a069107d9851fb3d8d35e8a8ee8163828aec47974d944da7be1bb12dac8"
     },
     "artifacts/feasibility_v03/comparison.md": {
       "bytes": 2943,
@@ -312,8 +312,8 @@
     },
     "tools/tests/test_verify_release.py": {
       "role": "release-verifier contract tests",
-      "bytes": 33166,
-      "sha256": "b7480eb846292d215abccd7de15c17615dd72c6c71cd295d95e531304e96ae25"
+      "bytes": 33002,
+      "sha256": "79817c2baccee9463f6411c4b2ae2248e4d8fbb3c5d694e9364d00cef4e351f6"
     },
     "tools/verify_reference_replay.py": {
       "bytes": 6147,
@@ -322,8 +322,8 @@
     },
     "tools/verify_release.py": {
       "role": "fail-closed release-tree verifier",
-      "bytes": 38440,
-      "sha256": "443666d0f6d0e43da0a06208ce52ea4c95a060709ef5638243892d7a581b6600"
+      "bytes": 38858,
+      "sha256": "17f6cb889501b7048afcaec79c0874b68634146c1987bc5571fb7e4484a51ee9"
     },
     "paper/nashs_cage_rvcim_v0_3.tex": {
       "role": "research revision manuscript v0.3 TeX",
@@ -414,6 +414,21 @@
       "role": "bibliography for research revision manuscript v0.8",
       "bytes": 29215,
       "sha256": "3f39e308eff1bb669f2dcd1ce39377b22a017cd2ad0cbbe26b86428c50419652"
+    },
+    "paper/nashs_cage_rvcim_v0_9.tex": {
+      "role": "research revision manuscript v0.9 TeX",
+      "bytes": 149173,
+      "sha256": "e1fa8f36e68c9028a0316737d19a029f60525573be6d3334a83781b7077955af"
+    },
+    "paper/nashs_cage_rvcim_v0_9.pdf": {
+      "role": "research revision manuscript v0.9 PDF",
+      "bytes": 341633,
+      "sha256": "bdf2dd09ac255f11afeb67da02f092d9000120c9a991a84d2e75e0d53af64d57"
+    },
+    "paper/references_v0_9.bib": {
+      "role": "bibliography for research revision manuscript v0.9",
+      "bytes": 34160,
+      "sha256": "086eeb9779181ea268c773d1b84c516e24b5e663046c2bc2c1f5c9a62a661395"
     }
   }
 }

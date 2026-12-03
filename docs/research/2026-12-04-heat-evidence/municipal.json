@@ -1,0 +1,53 @@
+{
+  "2025-08-31": {
+    "delivered": 34639,
+    "eligible": 37501,
+    "survey": 22197,
+    "survey_given_delivery_pct": 64.081,
+    "survey_given_eligible_pct": 59.19
+  },
+  "2025-08-tokyo_context_only": {
+    "absolute_selected": 0,
+    "alert_prev17_days": 18,
+    "anomaly_dates": [
+      "2025-08-08",
+      "2025-08-31"
+    ],
+    "n_days": 31,
+    "observed_daily_household_contacts": null
+  },
+  "2026-09-18": {
+    "applications": [
+      83,
+      113
+    ],
+    "awards": [
+      61,
+      104
+    ],
+    "ordinary_direct_installs": null,
+    "ordinary_vendor_claims": 36,
+    "welfare_planned": 10,
+    "welfare_reported_installations": 82
+  },
+  "FY2025": {
+    "approx_households_outreach": 166,
+    "deliveries_round1_round2_total": [
+      34936,
+      34576,
+      69512
+    ],
+    "reporting_delta_round1": [
+      297,
+      130
+    ],
+    "support_connections_exact": null,
+    "surveys_round1_round2_total": [
+      22327,
+      20317,
+      42644
+    ]
+  },
+  "analysis": "descriptive and conditional partial identification; not a causal effect",
+  "snapshot_jst": "2026-12-04"
+}
