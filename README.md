@@ -14,21 +14,34 @@ The catalogue distinguishes prior contributions, study limitations, what we actu
 and this project's interpretations. It includes existing institutional practices and critical
 literature, not only supporting papers. Adding sources does not advance the F0 claim level.
 
-The current [manuscript v0.8](paper/nashs_cage_rvcim_v0_8.pdf) adds a
-[post-conference reading of COP31](docs/research/2026-12-02-manuscript-v08/README.ja.md):
-non-adoption of a cover proposal, existing authority, finance, and actual delivery
-are distinct. It retains the [project-clock assay](docs/research/2026-12-01-portfolio-clock/RESULTS.ja.md).
-Real public project IDs and administrative dates drive a synthetic queue. Reusing
+The current [manuscript v0.9](paper/nashs_cage_rvcim_v0_9.pdf) asks whose first
+contact misses its deadline when a follow-up gets priority. The heat records
+distinguish a warning, an attempted contact, a response, and documented delivery.
+They do not tell us who would have answered a call that was never made. A paired
+eight-household experiment holds time and response types fixed across policies:
+changing the queue order can reverse the effect of retry priority on timely
+contact. If retries are documented more often than first contacts, the record can
+improve even as fewer households are reached. These are synthetic counterexamples,
+not local response estimates or recommendations for allocating visits.
+See the [revision guide](docs/research/2026-12-04-manuscript-v09/README.ja.md),
+[heat evidence](docs/research/2026-12-04-heat-evidence/), and
+[manuscript source](paper/nashs_cage_rvcim_v0_9.tex).
+To replay and independently recount the [deadline experiment](docs/research/2026-12-04-deadline-retry/README.ja.md),
+run `python3 docs/research/2026-12-04-deadline-retry/verify.py` from the repository root.
+
+The [v0.8 post-conference reading of COP31](docs/research/2026-12-02-manuscript-v08/README.ja.md)
+distinguishes non-adoption of a cover proposal, existing authority, finance, and
+actual delivery. In its [project-clock assay](docs/research/2026-12-01-portfolio-clock/RESULTS.ja.md),
+real public project IDs and administrative dates drive a synthetic queue. Reusing
 released delivery slots can advance some cases while delaying reviews for others.
 The [follow-up audit](docs/research/2026-12-01-portfolio-clock/FOLLOWUP.ja.md)
 distinguishes recorded dates, simulated deadline transitions, and the narrower
 hypothesis about staff capacity shared between stages. It estimates neither real
 institutional effects nor actual protection of recipients.
 
-Earlier manuscripts v0.1--v0.7, theory, designs, and frozen outcomes are preserved.
-The [v0.8 source](paper/nashs_cage_rvcim_v0_8.tex) and
-[verification record](docs/research/2026-12-02-manuscript-v08/VALIDATION.ja.md) locate the
-changes. The waiting and project-clock assays have separate CI replay and recount
+Earlier manuscripts v0.1--v0.8, theory, designs, and frozen outcomes are preserved.
+The [v0.8 verification record](docs/research/2026-12-02-manuscript-v08/VALIDATION.ja.md)
+describes that version. The waiting and project-clock assays have separate CI replay and recount
 jobs, in addition to the root `make verify` release checks.
 
 ## Start in one minute

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "exact_fraction_values_compared": 891,
+  "cells": 33,
+  "distinct_worlds_per_cell": 6561,
+  "probability_mass_per_cell": "4294967296/4294967296",
+  "decision": "order_dependent",
+  "negative_actual_but_positive_stage_biased_recording_cells": 6,
+  "effect_identity_all_33": "delta_actual = (q - p_of_displaced_late_firsts) * expected_extra_retries",
+  "sha256": {
+    "plan.json": "404cc49298d02ea01784f64f33ac99a6c6575668c44cbdf17a53ea0df5dd9282",
+    "freeze.json": "075b8a8853fe0a7c67697ac5a8b6722b0bbd1420eaf0345db1e30eeb6be92c71",
+    "run/cells.csv": "c47c59e5af90e02cca59a1ffef6382856eec4f066b3964a493a88373ff496724",
+    "run/receipt.json": "8d405e8738b7747e8fce30bbfd5971024482e3bec500b3c42bef56eedc9c60ee",
+    "audit/independent.py": "1d6267bc0a360f1af82b67f3a4657b295ee746c699f912c1f3f48e24e08468b4",
+    "audit/compare.py": "e45b7d1a08685705754f26842c8abcfb6b879fabb797919c8869d041e8526b1e",
+    "audit/mask-recount.csv": "7a7f189cc82efcaf7075ca17f82d55101ce3dce878c801647e72c01467d8e220"
+  }
+}

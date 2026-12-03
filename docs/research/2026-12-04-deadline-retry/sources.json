@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "deadline-order",
+      "title": "未連絡優先と再連絡優先での実到達の差",
+      "queries": [
+        {
+          "id": "exhaustive-pairs",
+          "source": {
+            "label": "事前に固定した合成実験 NC-DEADLINE-RETRY-01",
+            "files": [
+              {
+                "label": "DESIGN.ja.md"
+              },
+              {
+                "label": "plan.json"
+              },
+              {
+                "label": "run/cells.csv"
+              }
+            ],
+            "filters": [
+              "勤務開始時の対象：8世帯",
+              "主比較：期限まで8枠、うち最後の2枠のみ優先順を変更"
+            ],
+            "caveats": [
+              "現実の自治体から推定した数ではない。1試行の長さが同じで、再応答確率が時刻に依存しない合成世界での期待値。"
+            ]
+          },
+          "methods": [
+            {
+              "language": "calculation",
+              "code": "各世帯の型は F, R, N。各順列の重みは ∏ P(型)。E[到達差]=Σ 重み×(再試行優先で到達した固有世帯数−未連絡優先で到達した固有世帯数)。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "observation",
+      "title": "本人応答と記録との差",
+      "queries": [
+        {
+          "id": "stage-mask",
+          "source": {
+            "label": "同じ勤務結果に対して記録だけを変更",
+            "files": [
+              {
+                "label": "run/cells.csv"
+              }
+            ],
+            "metricDefinitions": [
+              {
+                "label": "記録件数",
+                "definition": "期限前の実応答のうち記録される期待件数。実応答以外は成功として記録しない。"
+              }
+            ],
+            "caveats": [
+              "初回1/3、再応答1は仮定で、現実の記録漏れ率ではない。"
+            ]
+          },
+          "methods": [
+            {
+              "language": "calculation",
+              "code": "E[記録件数] = E[初回での応答] / 3 + E[再連絡での応答]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

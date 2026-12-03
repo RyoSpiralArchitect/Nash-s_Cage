@@ -1,0 +1,10 @@
+{
+  "registered_at_utc": "2026-12-03T16:14:28.508404+00:00",
+  "scope": "local pre-run content seal; not independent timestamping",
+  "sha256": {
+    "DESIGN.ja.md": "ad57b6351fec1e0685671a6591d6fa3e1b2e56cc5eab4da789f797100322507e",
+    "freeze.py": "a976e452315902caf52dcca04bff0ed00b333f30a5756bdb375165e4b23da7e8",
+    "plan.json": "404cc49298d02ea01784f64f33ac99a6c6575668c44cbdf17a53ea0df5dd9282",
+    "run.py": "0a7412545e73812ab88e42c8dce0c4db4e6d14184708a242dac987b3f1d169e8"
+  }
+}

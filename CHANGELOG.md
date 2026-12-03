@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased — research manuscript v0.9 — 2026-12-04
+
+- Connects heat-warning comparisons and municipal outreach records to a
+  deadline question: which first contact does a repeat attempt displace?
+- Separates documented successes from timely household responses in a paired,
+  finite synthetic experiment. It identifies possible sign reversals, not a
+  local program effect. Earlier manuscripts and frozen results are unchanged.
+- Sets `make paper` to v0.9 and retains `make paper-v08` for v0.8.
+
 ## Unreleased - v0.3 experimental first path - 2026-09-04
 
 - preserved the v0.2 engine, configuration, manuscripts and reference outputs

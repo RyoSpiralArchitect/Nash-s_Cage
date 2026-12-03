@@ -1,0 +1,157 @@
+{
+  "compact_sha256": {
+    "forecast-outcomes.csv": "fdb58c075bb5033043110a1185d4eb800524632e3f9b7b842bf2e292be95a39f",
+    "grid-days.csv": "0ee18f6ae469b61ffe871c431f2813700c4a19bef944487adaa8b67127d866aa",
+    "health-contrasts.csv": "e153f49f5d5f35a7ca99910202d3af99bb2fb12708d4c7f1ef84b92071fa61eb",
+    "municipal.json": "83331d01233300c1e7268f7c6ba842bf246e9e85f98be3d68e27dee85a3f351d",
+    "stations.csv": "f47f57480367f95b9bf215f3e3fe9b6dfbee84721ae9ef7348945940a3214fb3",
+    "tie-orders.csv": "21a20f58747664d269baecf93f81b0f11a6eef0270a331426738867bc1e58a8d"
+  },
+  "description": "Hash of original local byte streams used for compact extraction and of the published compact files (not an external attestation). Scope of full source replay is described in README.ja.md.",
+  "original_input_records": {
+    "forecast/audit/verified.json": {
+      "bytes": 632,
+      "sha256": "9a7d01e08af2d84a1a0589b7a3d7fafc914b0c5f7540620f4f6726cf27367894"
+    },
+    "forecast/forecast/RECEIPT.json": {
+      "bytes": 916,
+      "sha256": "bb187b15f4659bbe9532756f733cda9cf28bb6e3b3edeeb3fde13435396d694d"
+    },
+    "forecast/forecast_spot/RESULT.json": {
+      "bytes": 6647,
+      "sha256": "7244aba893030a72b9f4c75adb33bf71a8b1b374412a7c74ca6ede33f17fb980"
+    },
+    "forecast/japan_health/baseline-receipt.json": {
+      "bytes": 1507,
+      "sha256": "30052f9f071a2f28b0712ad9747db302510f38759ee0d944413daf37bb57beb5"
+    },
+    "forecast/japan_health/receipt.json": {
+      "bytes": 2469,
+      "sha256": "d9f62e059ba57078445e421188bf366675e739b38b3b00cf8dfd59a2f5432dae"
+    },
+    "forecast/memberships.csv": {
+      "bytes": 154434,
+      "sha256": "d27339afd8bbfadc249fffdb49c681244153f7d26fcbb11c18033624a8b91c13"
+    },
+    "forecast/normals/receipt.json": {
+      "bytes": 770,
+      "sha256": "61658bda6a52c7d44cbff1e2ee7f4d0b7937f5bdab5a75802bce1bfe1a4e18be"
+    },
+    "forecast/outcome-joined.csv": {
+      "bytes": 139188,
+      "sha256": "45d63e0067cd85d26429644f0d0fd8ff51f75ed058785630657e3e5c1251bed6"
+    },
+    "forecast/tie/conventions.csv": {
+      "bytes": 36094,
+      "sha256": "8b984dca75a0d61a414be9f9c14ebcec8371ed2c9d2f403e3fdf91952b344669"
+    },
+    "global/global-audit.json": {
+      "bytes": 4914,
+      "sha256": "333e77cf64f29b5b849e2fd9466a6dce39bee18875229a6272e7d97938534f9f"
+    },
+    "global/global-days.jsonl": {
+      "bytes": 1550669,
+      "sha256": "cfc79227eb22a6431fbea4998b64ee8824c461325251a26d66367180fd0c5e51"
+    },
+    "global/grid/ACQUIRED.json": {
+      "bytes": 50302,
+      "sha256": "acf13b181d12aa36f38628c9473f9e519b209c7f714d011af37cf97b8df79a81"
+    },
+    "global/grid/AUDIT.json": {
+      "bytes": 1353,
+      "sha256": "a34ffba995eeb38623898ce731759261bdd571ce871fb7235d3063210e85e99c"
+    },
+    "global/japan/stations.jsonl": {
+      "bytes": 783197,
+      "sha256": "6e62a379e7d5d735f889b455a422749b766937a3e3599194a320272dfec33cd9"
+    },
+    "global/outcomes/RESULT.json": {
+      "bytes": 98179,
+      "sha256": "539ea9540d64a4fbfc37d48ca183c3f10a51b059beddb18e9607800c8b5e65d3"
+    },
+    "global/uk/RESULT.json": {
+      "bytes": 92312,
+      "sha256": "5c2b3e5395668e4d613354958bc16cb0ae013c56e04ff3842cb4e02692386a77"
+    },
+    "jma/max.html": {
+      "bytes": 593235,
+      "sha256": "903f43e2acafa6c5874f00c572c4089bcda114827d62d085a1c93e973fa77033"
+    },
+    "jma/min.html": {
+      "bytes": 591764,
+      "sha256": "cc94f917932fc6f37707648aca0be0871e7289b520080db8dd487edf954ab2f0"
+    },
+    "municipal/ac_followup/pdf/2026.09.17t1.pdf": {
+      "bytes": 638247,
+      "sha256": "7a890aa0e16414575a08c5e073465f7c4381f9c35b1a86da2a4320d16f961b22"
+    },
+    "municipal/ac_followup/pdf/2026.09.18t2.pdf": {
+      "bytes": 647386,
+      "sha256": "293a53ad16d09a4321b7e50e31738a421a241b00253b33e51a12749d300efdc9"
+    },
+    "municipal/kanto/raw/final-fy25.pdf": {
+      "bytes": 2919808,
+      "sha256": "5496c0c1ac541cc7a7c31cc6601d6d6c0c6e762403cf7674921073966694c57b"
+    },
+    "municipal/kanto/raw/jun08.html": {
+      "bytes": 302228,
+      "sha256": "26f0f656adcbae942944ccdb9f3ebe854660768c024947416c2413c40cb3a823"
+    },
+    "municipal/kanto/raw/oct03.html": {
+      "bytes": 876875,
+      "sha256": "9df1f1004035707b80bffff68d7754d6caab76e6b7c6985aa4d1b5148997f6e0"
+    },
+    "municipal/primary/shinagawa-2026-budget.pdf": {
+      "bytes": 796620,
+      "sha256": "747bf67fbc34d47c9738d1afe0882ae26c62817f52b6b856b37b4718528991a4"
+    },
+    "municipal/primary/shinagawa-2026-process.html": {
+      "bytes": 59969,
+      "sha256": "b6ebd3861fbf67fbd67a524fc3b596d41fd61416b03f5ee86bc7af130a37917c"
+    },
+    "municipal/recount.json": {
+      "bytes": 2663,
+      "sha256": "ab4cd8beb8aeb391a2bdfcc7bbc08dbe744b9d939510a8590f38d3503c181298"
+    }
+  },
+  "source_details": {
+    "august_transports": 31526,
+    "chicago": {
+      "sha256": "50ec4af41eef4efb40c51338c6c73fd4fff4a92ce6e9d21a6f24ed74deaa68af",
+      "source": "https://gasparrini.r-universe.dev/dlnm/data/chicagoNMMAPS/csv"
+    },
+    "cpc_2026_input_end": {
+      "tmax": "2026-12-01",
+      "tmin": "2026-12-01"
+    },
+    "cpc_acquisition_response_count": 146,
+    "cpc_provider": "https://psl.noaa.gov/data/gridded/data.cpc.globaltemp.html",
+    "fdma_and_population": [
+      {
+        "file": "fdma_r7.xlsx",
+        "sha256": "d7e0c764f0b1f83fbfdb62afcdd105701811bb9b5f96f0ba8ab673edddf49316",
+        "url": "https://www.fdma.go.jp/disaster/heatstroke/items/heatstroke003_data_r7.xlsx"
+      },
+      {
+        "file": "population_2024.xlsx",
+        "sha256": "4bbcba2889137e0918cf8beb6523c4cee630df04b9cc36a233cac54f4f905d3c",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040268913&fileKind=4"
+      },
+      {
+        "file": "population_age_2024.xlsx",
+        "sha256": "407978aa3984b049d1ae6c67d7c533b8615f56ccb76e8efa325ff79772924bb7",
+        "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040268919&fileKind=4"
+      }
+    ],
+    "japan_forecast_archive_commit": "583d56ba3a11cd999f955840ec29d772c8656230",
+    "japan_normals": {
+      "bytes": 26836835,
+      "sha256": "9f13e100a66a47c68216f4f5bdbdbcb69e83b59214780db4ddee0778143c2901",
+      "url": "https://www.data.jma.go.jp/stats/data/mdrr/normal/2020/data/normal_amedas_daily.zip"
+    },
+    "uk": {
+      "sha256_source": "6f7b1471e641ed3b403b4d912388e57c1007fb91c3329b525fb1f689e31f29c4",
+      "source_commit": "7c3e03c425529d2f210b1659a01bbc582448b9c0"
+    }
+  }
+}

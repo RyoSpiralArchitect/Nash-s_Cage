@@ -1,0 +1,2 @@
+# Original independent CSV has CRLF; its byte digest is in audit/verified.json.
+audit/mask-recount.csv -text !eol whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
