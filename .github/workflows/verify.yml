@@ -122,6 +122,12 @@ jobs:
         run: python experiments/heat_institution_v01/run.py verify --out artifacts/heat_institution_v01/evaluation --replay --processes 2 --input-revision r01
       - name: Reconstruct public audit
         run: python experiments/heat_public_audit_v01/run.py --out artifacts/heat_public_audit_v01/analysis-r02 --verify --input-revision r02
+      - name: Check the v0.9 heat evidence excerpts offline
+        run: python -I -B docs/research/2026-12-04-heat-evidence/verify.py
+      - name: Replay the v0.9 deadline-retry assay and independent recount
+        run: python -I -B docs/research/2026-12-04-deadline-retry/verify.py
+      - name: Check the post-hoc v0.9 review calculations
+        run: python -I -B docs/research/2026-12-04-manuscript-v09/verify_review.py
 
   cross-domain:
     name: Frozen cross-domain audit (Python ${{ matrix.python-version }})

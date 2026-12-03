@@ -21,9 +21,9 @@
       "sha256": "e0a3ea0c979e9e4000895025067da9a2374b13254109bfb46cca0b03abe82d63"
     },
     ".github/workflows/verify.yml": {
-      "bytes": 11045,
+      "bytes": 11472,
       "role": "read-only cross-platform verification workflow",
-      "sha256": "25d7910ada6bf2704ef4e5605241ed96eca2f0db21bc1331f4b19346a82192d1"
+      "sha256": "9c873aca9cb1591b5d11cbf904f7200e55afc56549121bb737e190b996ea0af3"
     },
     "Makefile": {
       "role": "verification and experiment orchestration",
@@ -417,13 +417,13 @@
     },
     "paper/nashs_cage_rvcim_v0_9.tex": {
       "role": "research revision manuscript v0.9 TeX",
-      "bytes": 150932,
-      "sha256": "f14550c430a9ada43d17ba92ea70ed90354c1b3e9a5db64b3ca36761da5deb7c"
+      "bytes": 149160,
+      "sha256": "83d65d73aade15004f7bd1c35ae6ed3ad0f2269f49c18444b3fcfcb56c902313"
     },
     "paper/nashs_cage_rvcim_v0_9.pdf": {
       "role": "research revision manuscript v0.9 PDF",
-      "bytes": 343209,
-      "sha256": "df2f83e864ea32e8ad4e2766240b35465d89aa73b79bfd532bc6a0d6390ca1bf"
+      "bytes": 341620,
+      "sha256": "9b383daf70c4ae568c3f8fc5f0aa4c5b901ee7820e96b16d135a44f862a98a0d"
     },
     "paper/references_v0_9.bib": {
       "role": "bibliography for research revision manuscript v0.9",
